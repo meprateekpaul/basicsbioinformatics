@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![Notebooks: 59](https://img.shields.io/badge/Jupyter%20Notebooks-59%20Tested-cyan.svg)](Concepts_of_Bioinformatics/notebooks/)
-[![Slides: 240](https://img.shields.io/badge/Interactive%20Slides-240%20Decks-violet.svg)](https://meprateekpaul.github.io/conceptsbio.html#lectures)
+[![Slides: 30 Decks / 240 Slides](https://img.shields.io/badge/Interactive%20Slides-30%20Decks%20(240%20Slides)-violet.svg)](https://meprateekpaul.github.io/conceptsbio.html#lectures)
 
 Comprehensive undergraduate and graduate university curricula in computational biology, sequence analysis, structural bioinformatics, molecular dynamics, immunoinformatics, and precision genomics.
 
@@ -32,10 +32,10 @@ Every course is organized into its own dedicated folder containing complete theo
 |:---:|:---:|:---|:---:|:---:|:---|
 | **Sem II** | `CBBI-501` | [**Concepts_of_Bioinformatics/**](Concepts_of_Bioinformatics/)<br>• [30 Theory Notes](Concepts_of_Bioinformatics/lectures/)<br>• [30 Slide Decks](Concepts_of_Bioinformatics/slides/)<br>• [59 Notebooks](Concepts_of_Bioinformatics/notebooks/)<br>• [15 Practicals](Concepts_of_Bioinformatics/practicals/)<br>• [Interactive Portal](https://meprateekpaul.github.io/conceptsbio.html) | **3 (2-0-1)** | **100% COMPLETE & VERIFIED** | **30 Lectures**, **15 Practicals**, **59 Jupyter Notebooks**, **25 Assessment Suites**, **240 Interactive In-Browser Slides & Notes**, Capstone Mini-Project, and Central *HBB* Thread. |
 | **Sem III** | `CBBI-504` | [**Basics_of_Genomics_and_Proteomics/**](Basics_of_Genomics_and_Proteomics/) | **3 (2-0-1)** | **Course Plan Ready** | 30 Lectures across 4 Units, 10 Practicals, 2D-PAGE, Mass Spectrometry, Gene Finding, Synteny, and Expression Profiling. |
-| **Sem IV** | `CBBI-507` | [**Computational_Analysis_of_Biomolecules/**](Computational_Analysis_of_Biomolecules/) | **4 (2-0-2)** | **Planned** | Force fields, energy minimization, Monte Carlo & MD simulations, and AutoDock virtual screening. |
+| **Sem IV** | `CBBI-507` | [**Computational_Analysis_of_Biomolecules/**](Computational_Analysis_of_Biomolecules/) | **4 (2-0-2)** | **Planned** | Sequence similarity, DP pairwise alignment, MSA, profile HMMs, phylogenetic trees, and RNA secondary structure prediction. |
 | **Sem IV** | `CBBI-510` | [**Immunoinformatics/**](Immunoinformatics/) | **3 (2-0-1)** | **Planned** | MHC-peptide binding prediction (NetMHCpan), B/T-cell epitope mapping, and reverse vaccinology. |
 | **Sem V** | `CBBI-508` | [**Biological_Databases/**](Biological_Databases/) | **4 (2-0-2)** | **Planned** | Relational SQL database design, NoSQL/graph biological networks (Neo4j), and RESTful APIs. |
-| **Sem V** | `CBBI-602` | [**Molecular_Structure_Prediction/**](Molecular_Structure_Prediction/) | **4 (2-0-2)** | **Planned** | Homology modeling, threading, ab initio modeling, and AlphaFold / ESMFold architectures. |
+| **Sem V** | `CBBI-602` | [**Molecular_Structure_Prediction/**](Molecular_Structure_Prediction/) | **4 (2-0-2)** | **Planned** | Quantum mechanics, ab initio/DFT, empirical force fields, energy minimization, Molecular Dynamics (MD), and Monte Carlo simulations. |
 | **Sem V** | `CBBI-604` | [**Phyloinformatics/**](Phyloinformatics/) | **4 (2-1-1)** | **Planned** | Maximum Likelihood (IQ-TREE/RAxML), Bayesian MCMC (BEAST/MrBayes), and molecular clocks. |
 | **Sem VI** | `CBBI-615` | [**Next_Generation_Sequencing/**](Next_Generation_Sequencing/) | **4 (2-0-2)** | **Planned** | FASTQ QC, BWA/Minimap2 alignment, GATK variant calling, and DESeq2 differential expression. |
 | **Sem VI** | `CBBI-616` | [**Machine_Learning_in_Bioinformatics/**](Machine_Learning_in_Bioinformatics/) | **3 (3-0-0)** | **Planned** | Supervised/unsupervised sequence learning, Random Forests, SVMs, GNNs, and ESM protein language models. |

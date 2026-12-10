@@ -27,7 +27,7 @@ High-throughput sequencing workflows: FASTQ quality control (FastQC), short/long
 ---
 
 ## 4. Status
-- [x] Official university syllabus mapped and verified
+- [ ] Official university syllabus text pending (`CBBI-615` listed as Project/Mini-Project slot in baseline syllabus PDF)
 - [x] Course architecture and semester credit allocation established
 - [ ] Lecture slide decks and notes authoring in progress
 - [ ] Computational notebooks and solution test suites in development

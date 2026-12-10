@@ -5,7 +5,7 @@
 > **Programme:** B.Tech. Bioinformatics, Semester II (outline w.e.f. July 2017)
 > **Code:** CBBI-501 in the B.Tech. outline; the syllabus PDF prints the same course as CBBI-502
 > **Credits:** 3 (L-T-P 2-0-1) — two lectures and one 2-hour practical per week
-> **Syllabus source:** `../BTech_Bioinformatics_CBBI_Syllabus.md` and [SHUATS Official Portal](https://shuats.edu.in/)
+> **Syllabus source:** [`../SYLLABUS.md`](../SYLLABUS.md) and [SHUATS Official Portal](https://shuats.edu.in/)
 >
 > Everything under "Syllabus" is from the university documents. Lecture counts, the weekly schedule, the modern tool substitutions, the assessment split and the folder layout are proposals in this plan and can be changed.
 

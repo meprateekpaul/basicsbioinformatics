@@ -19,15 +19,15 @@ Supervised & unsupervised learning for biological sequences, Random Forests, SVM
 ---
 
 ## 3. Instructional Architecture & Roadmap
-- **Theory Lectures:** 30 contact hours aligned to modern algorithmic standards.
-- **Laboratory Sessions:** Practical modules with hands-on command-line and programmatic tool suites.
+- **Theory Lectures:** 45 contact hours (3 L/week × 15 weeks) aligned to modern algorithmic standards.
+- **Computational Practice:** Guided in-class demonstrations and Python/scikit-learn/PyTorch modeling assignments (no separate credit lab slot in 3-0-0 allocation).
 - **Jupyter Notebooks:** Planned following `../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
 - **Assessment Matrix:** Continuous assessments, quizzes, mid-semester exam, end-semester exam, and project evaluation.
 
 ---
 
 ## 4. Status
-- [x] Official university syllabus mapped and verified
+- [ ] Official university syllabus text pending (marked as not included in baseline syllabus PDF)
 - [x] Course architecture and semester credit allocation established
 - [ ] Lecture slide decks and notes authoring in progress
 - [ ] Computational notebooks and solution test suites in development

@@ -36,10 +36,8 @@ Probabilistic phylogenetic inference: Maximum Likelihood (RAxML, IQ-TREE), Bayes
 
 ---
 
----
-
 ## 3. Instructional Architecture & Roadmap
-- **Theory Lectures:** 30 contact hours aligned to modern algorithmic standards.
+- **Theory & Tutorial Lectures:** 30 theory + 15 tutorial (`L-T-P 2-1-1`) contact hours aligned to modern algorithmic standards.
 - **Laboratory Sessions:** Practical modules with hands-on command-line and programmatic tool suites.
 - **Jupyter Notebooks:** Planned following `../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
 - **Assessment Matrix:** Continuous assessments, quizzes, mid-semester exam, end-semester exam, and project evaluation.

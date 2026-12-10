@@ -96,16 +96,16 @@ All input sequence files are located in the local curriculum data directory:
 4. Verify your current working path. Confirm that you are inside `S01_Linux`.
 
 ### Phase 2: Inspecting and Copying Course Datasets
-1. List the files present in the course data sequences directory using relative navigation:
+1. List the files present in the course data sequences directory using relative navigation (assuming `S01_Linux` is created at the course root, or adjust `../../` to point to `Concepts_of_Bioinformatics/data/sequences/`):
    ```bash
-   ls -lh ../../../btech/Concepts_of_Bioinformatics/data/sequences/
+   ls -lh ../../data/sequences/
    ```
-   *(Note: Adjust the path if your repository root is located elsewhere, or inspect the absolute path `/Users/prateekpaul/Library/CloudStorage/GoogleDrive-prateekp@iiitd.ac.in/My Drive/IIITD/mygithub/btech/Concepts_of_Bioinformatics/data/sequences/`).*
+   *(Note: If your working directory is outside the repository, navigate to `Concepts_of_Bioinformatics/data/sequences/` inside your local clone).*
 2. Copy the globin multi-FASTA and human HBB sequences to your local folder:
    ```bash
-   cp ../../../btech/Concepts_of_Bioinformatics/data/sequences/hbb_human_mrna.fasta .
-   cp ../../../btech/Concepts_of_Bioinformatics/data/sequences/globin_family_proteins.fasta .
-   cp ../../../btech/Concepts_of_Bioinformatics/data/sequences/hbb_vertebrate_orthologues.fasta .
+   cp ../../data/sequences/hbb_human_mrna.fasta .
+   cp ../../data/sequences/globin_family_proteins.fasta .
+   cp ../../data/sequences/hbb_vertebrate_orthologues.fasta .
    ```
 3. List your directory contents in long format showing file sizes and permissions:
    ```bash
@@ -182,7 +182,7 @@ All input sequence files are located in the local curriculum data directory:
    ```
 4. Count the number of amino acid residues in `hbb_human_protein.fasta` (excluding header and newlines):
    ```bash
-   grep -v "^>" ../../../btech/Concepts_of_Bioinformatics/data/sequences/hbb_human_protein.fasta | tr -d '\n' | wc -m
+   grep -v "^>" ../../data/sequences/hbb_human_protein.fasta | tr -d '\n' | wc -m
    ```
 
 ---
@@ -190,7 +190,7 @@ All input sequence files are located in the local curriculum data directory:
 ## 5. Offline Fallback Note
 
 If local paths cannot be accessed or cloned, direct fallback sequence files are located in:
-- `btech/Concepts_of_Bioinformatics/data/sequences/`
+- `Concepts_of_Bioinformatics/data/sequences/`
 All standard Unix shell commands demonstrated in this lab run 100% locally on any Unix terminal without requiring active internet connectivity or external web server connections.
 
 ---

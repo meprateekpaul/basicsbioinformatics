@@ -1,6 +1,6 @@
 # Notebook Guide — Python `.ipynb` notebooks for the B.Tech. Bioinformatics courses
 
-Instructions for adding Jupyter notebooks to any course folder under `btech/`. Each course's `COURSE_PLAN.md` lists *which* notebooks to build (its section 11); this file says *how* to build them so every course looks the same.
+Instructions for adding Jupyter notebooks to any course folder under `basicsbioinformatics/`. Each course's `COURSE_PLAN.md` lists *which* notebooks to build (its section 11); this file says *how* to build them so every course looks the same.
 
 ---
 
@@ -54,7 +54,7 @@ Every unit gets at least one `C`, one `P` and one `Q` notebook. A unit with seve
 
 ## 3. Environment
 
-One environment for all courses: `btech/requirements.txt`.
+One environment for all courses: `basicsbioinformatics/requirements.txt`.
 
 ```text
 jupyterlab

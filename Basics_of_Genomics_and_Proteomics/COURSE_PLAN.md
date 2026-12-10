@@ -3,7 +3,7 @@
 > **Programme:** B.Tech. Bioinformatics, Semester III (outline w.e.f. July 2017)
 > **Code:** CBBI-504
 > **Credits:** 3 (L-T-P 2-0-1) — two lectures and one 2-hour practical per week
-> **Syllabus source:** `../BTech_Bioinformatics_CBBI_Syllabus.md`
+> **Syllabus source:** [`../SYLLABUS.md`](../SYLLABUS.md)
 >
 > Everything under "Syllabus" is from the university documents. Lecture counts, the weekly schedule, the added practicals, the assessment split and the folder layout are proposals in this plan and can be changed.
 
@@ -234,16 +234,16 @@ Basics_of_Genomics_and_Proteomics/
 ├── README.md                 one-page overview for students
 ├── SYLLABUS.md               official syllabus text for this course only
 ├── lectures/
-│   ├── U1_Genome_Organization/              L01–L07 slides + notes
-│   ├── U2_Proteome_and_Proteomics_Tools/    L08–L14
-│   ├── U3_Genome_Annotation/                L15–L24
-│   └── U4_Expression_Profiling/             L25–L30
+│   ├── U01_Genome_Organization/             L01–L07 slides + notes
+│   ├── U02_Proteome_and_Proteomics_Tools/   L08–L14
+│   ├── U03_Genome_Annotation/               L15–L24
+│   └── U04_Expression_Profiling/            L25–L30
 ├── practicals/
 │   ├── S01_Genome_Records_and_Statistics/   lab_sheet.md, worksheet, answer key
 │   ├── ...
 │   └── S13_Expression_from_GEO/
 ├── notebooks/                 Python notebooks: course (C), practice (P), quiz (Q) per unit — see §11
-│   ├── U1_Genome_Organization/              U1_C1_....ipynb, U1_P_....ipynb, U1_Q_....ipynb, solutions/
+│   ├── U01_Genome_Organization/             U01_C1_....ipynb, U01_P_....ipynb, U01_Q_....ipynb, solutions/
 │   └── ...
 ├── outputs/                   written by notebooks; git-ignored
 ├── data/
@@ -269,7 +269,7 @@ Whole genomes are large for a Google Drive/Git folder: keep the lambda files in 
 
 Checklist, in the order it is needed.
 
-- [ ] `SYLLABUS.md` and `README.md`
+- [x] `SYLLABUS.md` and `README.md`
 - [ ] Lab image check: GLIMMER3, Prodigal, BLAST+, EMBOSS, Jalview, Artemis/ACT or Mauve installed and tested
 - [ ] `data/genomes/` and download script; Swiss-Prot subset for local BLAST
 - [ ] Lecture slides and notes for Unit 1 (L1–L7) and Unit 3 (L15–L24)

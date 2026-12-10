@@ -1,14 +1,14 @@
-# Computational Analysis of Biomolecules (Biomolecular Modeling & Dynamics) — Course Plan
+# Computational Analysis of Biomolecules — Course Plan
 
 > **Programme:** Bachelor of Technology (B.Tech.) in Bioinformatics
 > **Course Code:** CBBI-507 · **Semester:** Semester IV
 > **Credits:** 4 (L-T-P 2-0-2)
-> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
+> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JIBB, formerly JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
 
 ---
 
 ## 1. Course Overview
-Molecular mechanics force fields, energy minimization, Monte Carlo and Molecular Dynamics (MD) simulations, biomolecular conformation sampling, solvent models, and AutoDock molecular docking.
+Algorithmic sequence similarity, probabilistic sequence models, pairwise dynamic programming & heuristic alignment, multiple sequence alignment (MSA & profile HMMs), phylogenetic tree reconstruction & bootstrapping, and RNA secondary structure prediction.
 
 ---
 

@@ -310,7 +310,7 @@ print("Ex 6.5 passed")
             ex_id="Ex 6.6",
             stars="★★☆",
             title="Calculate gap percentage for each sequence in the alignment",
-            biology="Shorter globin chains (like HBA, 142 aa) contain terminal or loop deletions relative to longer globins (CYGB, 167 aa).",
+            biology="Shorter globin chains (like HBA, 142 aa) contain terminal or loop deletions relative to longer globins (CYGB, 190 aa).",
             task="For each sequence in `alignment`, compute the percentage of characters that are gaps (`'-'`). Store in dictionary `gap_percentages` mapping sequence ID to float percentage.",
             expected="`gap_percentages` dict with 7 entries.",
             student_code="""# TODO: replace the ... with your code

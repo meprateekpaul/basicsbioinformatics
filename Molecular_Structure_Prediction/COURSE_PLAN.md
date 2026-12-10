@@ -3,12 +3,12 @@
 > **Programme:** Bachelor of Technology (B.Tech.) in Bioinformatics
 > **Course Code:** CBBI-602 · **Semester:** Semester V
 > **Credits:** 4 (L-T-P 2-0-2)
-> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
+> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JIBB, formerly JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
 
 ---
 
 ## 1. Course Overview
-Homology modeling, fold recognition and threading, ab initio structure prediction, AlphaFold / ESMFold deep learning architectures, Ramachandran plot validation, and PyMOL/VMD visualization.
+Quantum mechanics and Born-Oppenheimer approximation, ab initio & DFT calculations, empirical force fields, derivative and non-derivative energy minimization, and Molecular Dynamics (MD) & Monte Carlo conformational sampling (with Swiss-Model/GROMACS practicals).
 
 ---
 

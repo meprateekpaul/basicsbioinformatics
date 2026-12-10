@@ -290,7 +290,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
                 <div class="flex items-center space-x-3">
-                    <a href="index.html" class="flex items-center space-x-2 text-violet-400 font-bold text-xl tracking-tight hover:text-violet-300 transition">
+                    <a href="https://meprateekpaul.github.io/index.html" class="flex items-center space-x-2 text-violet-400 font-bold text-xl tracking-tight hover:text-violet-300 transition">
                         <i class="fa-solid fa-dna text-2xl"></i>
                         <span>Concepts of Bioinformatics <span class="text-xs font-normal text-slate-400">· CBBI-501</span></span>
                     </a>
@@ -308,11 +308,11 @@
                     <a href="#practicals" class="text-slate-300 hover:text-white transition">Practicals</a>
                     <a href="#assessments" class="text-slate-300 hover:text-white transition">Assessments</a>
                     <a href="#notebooks" class="text-slate-300 hover:text-white transition">Notebooks</a>
-                    <a href="courses.html" class="text-sky-400 hover:text-sky-300 transition flex items-center space-x-1.5">
+                    <a href="https://meprateekpaul.github.io/courses.html" class="text-sky-400 hover:text-sky-300 transition flex items-center space-x-1.5">
                         <i class="fa-solid fa-graduation-cap text-xs"></i>
                         <span>All Courses</span>
                     </a>
-                    <a href="index.html" class="text-slate-400 hover:text-white flex items-center space-x-1 transition text-xs">
+                    <a href="https://meprateekpaul.github.io/index.html" class="text-slate-400 hover:text-white flex items-center space-x-1 transition text-xs">
                         <i class="fa-solid fa-arrow-left"></i>
                         <span>Portfolio</span>
                     </a>
@@ -356,7 +356,7 @@
                         <div class="text-xs text-slate-400 uppercase tracking-wider mt-0.5">Theory Lectures</div>
                     </div>
                     <div>
-                        <div class="text-3xl font-extrabold text-violet-400">13</div>
+                        <div class="text-3xl font-extrabold text-violet-400">15</div>
                         <div class="text-xs text-slate-400 uppercase tracking-wider mt-0.5">Web Lab Practicals</div>
                     </div>
                     <div>
@@ -399,7 +399,7 @@
         <section id="thread" class="space-y-8">
             <div class="border-b border-slate-200 pb-4">
                 <span class="text-xs font-bold text-violet-600 uppercase tracking-wider">Pedagogical Design</span>
-                <h2 class="text-3xl font-bold text-slate-900 mt-1">The Central Molecular Thread: Human Beta-Globin (*HBB*)</h2>
+                <h2 class="text-3xl font-bold text-slate-900 mt-1">The Central Molecular Thread: Human Beta-Globin (<em>HBB</em>)</h2>
                 <p class="text-slate-600 text-sm max-w-3xl mt-2">
                     Instead of disconnected toy examples, the entire semester investigates human beta-globin (<code class="code-pill text-violet-700 font-semibold">NM_000518</code>, <code class="code-pill text-violet-700 font-semibold">NP_000509</code> / <code class="code-pill text-violet-700 font-semibold">P68871</code>, PDB <code class="code-pill text-violet-700 font-semibold">1A3N</code>/<code class="code-pill text-violet-700 font-semibold">4HHB</code>), the sickle-cell variant (<code class="code-pill text-rose-600 font-semibold">E6V</code>, <code class="code-pill text-rose-600 font-semibold">2HBS</code>), and the vertebrate globin family across all units.
                 </p>
@@ -917,7 +917,7 @@
                     </div>
                     <h2 class="text-3xl font-bold text-slate-900 mt-2">30 Theory Lectures · Slides & Study Notes</h2>
                     <p class="text-slate-600 text-sm max-w-3xl mt-1 leading-relaxed">
-                        Every lecture includes an in-browser <strong>8-slide presentation deck</strong> with ASCII architecture diagrams and speaker notes, plus complete <strong>textbook-grade notes</strong>, worked biological algorithms (*HBB* / *INS* / *TP53*), and formative self-checks.
+                        Every lecture includes an in-browser <strong>8-slide presentation deck</strong> with ASCII architecture diagrams and speaker notes, plus complete <strong>textbook-grade notes</strong>, worked biological algorithms (<em>HBB</em> / <em>INS</em> / <em>TP53</em>), and formative self-checks.
                     </p>
                 </div>
 
@@ -1427,12 +1427,12 @@
                 <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
                     <!-- Type Filter Tabs -->
                     <div id="notebook-type-filters" class="flex flex-wrap items-center gap-1.5 text-xs">
-                        <button onclick="filterNotebooksType('all', this)" class="nb-type-btn active px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">All (59)</button>
-                        <button onclick="filterNotebooksType('C', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Course Worked (15)</button>
-                        <button onclick="filterNotebooksType('P', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Student Practice (11)</button>
-                        <button onclick="filterNotebooksType('P_SOL', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Solution Keys (11)</button>
-                        <button onclick="filterNotebooksType('Q', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Quizzes (11)</button>
-                        <button onclick="filterNotebooksType('Q_KEY', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Quiz Keys (11)</button>
+                        <button data-type="all" onclick="filterNotebooksType('all', this)" class="nb-type-btn active px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">All (59)</button>
+                        <button data-type="C" onclick="filterNotebooksType('C', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Course Worked (15)</button>
+                        <button data-type="P" onclick="filterNotebooksType('P', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Student Practice (11)</button>
+                        <button data-type="P_SOL" onclick="filterNotebooksType('P_SOL', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Solution Keys (11)</button>
+                        <button data-type="Q" onclick="filterNotebooksType('Q', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Quizzes (11)</button>
+                        <button data-type="Q_KEY" onclick="filterNotebooksType('Q_KEY', this)" class="nb-type-btn px-3 py-1.5 rounded-lg border border-slate-200 font-semibold transition bg-white text-slate-700 hover:bg-slate-50">Quiz Keys (11)</button>
                     </div>
 
                     <!-- Unit Selector & Search -->
@@ -1769,10 +1769,10 @@
                 </div>
             </div>
             <div class="flex items-center space-x-6 text-xs">
-                <a href="courses.html" class="hover:text-violet-400 font-semibold transition">Course Catalog</a>
-                <a href="programmingcb.html" class="hover:text-white transition">Bioinformatics (PCB)</a>
-                <a href="cheminformatics.html" class="hover:text-white transition">Cheminformatics & CADD</a>
-                <a href="index.html" class="hover:text-white transition">Personal Portfolio</a>
+                <a href="https://meprateekpaul.github.io/courses.html" class="hover:text-violet-400 font-semibold transition">Course Catalog</a>
+                <a href="https://meprateekpaul.github.io/programmingcb.html" class="hover:text-white transition">Bioinformatics (PCB)</a>
+                <a href="https://meprateekpaul.github.io/cheminformatics.html" class="hover:text-white transition">Cheminformatics & CADD</a>
+                <a href="https://meprateekpaul.github.io/index.html" class="hover:text-white transition">Personal Portfolio</a>
             </div>
         </div>
     </footer>
@@ -2502,7 +2502,7 @@
                 btn.classList.add("active");
             } else {
                 buttons.forEach(b => {
-                    if (b.textContent.includes(type) || (type === "all" && b.textContent.includes("All"))) {
+                    if (b.getAttribute("data-type") === type) {
                         b.classList.add("active");
                     }
                 });

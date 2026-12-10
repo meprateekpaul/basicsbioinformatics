@@ -10,12 +10,18 @@ import re
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+MYGITHUB_ROOT = REPO_ROOT.parents[1]
 LECTURES_DIR = REPO_ROOT / "lectures"
+SLIDES_DIR = REPO_ROOT / "slides"
 JS_DIR = REPO_ROOT / "js"
 JS_DIR.mkdir(parents=True, exist_ok=True)
 
 OUT_FILE = JS_DIR / "lectures_data.js"
-EXTERNAL_OUT_FILE = REPO_ROOT.parents[0] / "meprateekpaul.github.io" / "js" / "cbbi_lectures_data.js"
+EXTERNAL_OUT_FILE = MYGITHUB_ROOT / "meprateekpaul.github.io" / "js" / "cbbi_lectures_data.js"
+BASICS_OUT_FILE = MYGITHUB_ROOT / "basicsbioinformatics" / "Concepts_of_Bioinformatics" / "js" / "lectures_data.js"
+
+GH_BASE = "https://github.com/meprateekpaul/basicsbioinformatics/blob/main/Concepts_of_Bioinformatics"
+COLAB_BASE = "https://colab.research.google.com/github/meprateekpaul/basicsbioinformatics/blob/main/Concepts_of_Bioinformatics"
 
 NOTEBOOK_MAPPING = {
     1: "notebooks/U01_Bioinformatics_and_Internet/U01_C1_Sequences_as_Text.ipynb",
@@ -86,7 +92,6 @@ def build_lectures():
             s_title = sm.group(2).strip()
             s_body = sm.group(3).strip()
 
-            # Separate speaker notes if present
             parts = re.split(r"Speaker Bullets:|Speaker Notes:", s_body, flags=re.I)
             slide_main = parts[0].strip()
             speaker_notes = parts[1].strip() if len(parts) > 1 else ""
@@ -106,6 +111,7 @@ def build_lectures():
             notes_md = txt
 
         rel_path = f.relative_to(REPO_ROOT).as_posix()
+        slides_rel_path = f"slides/{f.parent.name}/{lec_id}_slides.md"
         companion_nb = NOTEBOOK_MAPPING.get(lec_num, "")
 
         lectures.append({
@@ -120,7 +126,12 @@ def build_lectures():
             "slides": slides,
             "notes_md": notes_md,
             "rel_path": rel_path,
-            "notebook_path": companion_nb
+            "slides_rel_path": slides_rel_path,
+            "notes_gh_url": f"{GH_BASE}/{rel_path}",
+            "slides_gh_url": f"{GH_BASE}/{slides_rel_path}",
+            "notebook_path": companion_nb,
+            "colab_url": f"{COLAB_BASE}/{companion_nb}" if companion_nb else "",
+            "notebook_gh_url": f"{GH_BASE}/{companion_nb}" if companion_nb else ""
         })
 
     # Sort strictly by lecture number
@@ -137,6 +148,10 @@ def build_lectures():
     if EXTERNAL_OUT_FILE.parent.exists():
         EXTERNAL_OUT_FILE.write_text(js_content, encoding="utf-8")
         print(f"✓ Written copy to {EXTERNAL_OUT_FILE}")
+
+    if BASICS_OUT_FILE.parent.exists():
+        BASICS_OUT_FILE.write_text(js_content, encoding="utf-8")
+        print(f"✓ Written copy to {BASICS_OUT_FILE}")
 
     return len(lectures)
 
