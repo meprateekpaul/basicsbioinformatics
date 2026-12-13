@@ -1,0 +1,22 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+LPG_RS04230		1459	1740	-	no	WP_010946590.1	hypothetical protein
+LPG_RS04235	sohB	1963	2898	-	no	WP_015444709.1	protease SohB
+LPG_RS04240	ccmA	3046	3648	+	no	WP_010946592.1	heme ABC exporter ATP-binding protein CcmA
+LPG_RS04245	ccmB	3645	4325	+	no	WP_010946593.1	heme exporter protein CcmB
+LPG_RS04250	ccmC	4539	5294	+	no	WP_011213329.1	heme ABC transporter permease CcmC
+LPG_RS04255	ccmD	5278	5436	+	no	WP_011945969.1	heme exporter protein CcmD
+LPG_RS04260	ccmE	5442	5873	+	no	WP_010946596.1	cytochrome c maturation protein CcmE
+LPG_RS04265		5870	7822	+	no	WP_010946597.1	heme lyase CcmF/NrfE family subunit
+LPG_RS04270		7819	8352	+	no	WP_010946598.1	DsbE family thiol:disulfide interchange protein
+LPG_RS04275		8352	8753	+	no	WP_010946599.1	cytochrome c-type biogenesis protein
+LPG_RS04280		8746	9432	+	no	WP_011213331.1	tetratricopeptide repeat protein
+LPG_RS04285		9422	9625	+	no	WP_011213332.1	dodecin
+LPG_RS04290		9681	10085	+	no	WP_010946601.1	DUF4156 domain-containing protein
+LPG_RS04295		10280	10831	-	no	WP_010946602.1	DNA-3-methyladenine glycosylase
+LPG_RS04300	recQ	10841	12667	-	no	WP_010946603.1	DNA helicase RecQ
+LPG_RS04305		12781	13935	+	no	WP_010946604.1	acyl-CoA dehydrogenase family protein
+LPG_RS04310		13952	14728	+	no	WP_011213333.1	enoyl-CoA hydratase/isomerase family protein
+LPG_RS04315		14731	15789	+	no	WP_010946606.1	enoyl-CoA hydratase/isomerase family protein
+LPG_RS04320		15955	16821	-	no	WP_010946607.1	Lpg0189 family type II secretion system effector
+LPG_RS04325		17045	18625	+	no	WP_010946608.1	peptide chain release factor 3
+LPG_RS04330		18691	19074	-	no	WP_011213334.1	hypothetical protein

@@ -1,0 +1,18 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+NMB_RS08070		1879	2334	+	no	WP_002247564.1	hypothetical protein
+NMB_RS08075		2709	3014	-	yes		transposase
+NMB_RS08080		3242	4876	-	no	WP_002225042.1	CTP synthase
+NMB_RS08085		4988	6658	-	no	WP_002225041.1	AMP-binding protein
+NMB_RS08090	mnmA	6729	7832	-	no	WP_002232768.1	tRNA 2-thiouridine(34) synthase MnmA
+NMB_RS08095		7958	8431	-	no	WP_002222219.1	copper chaperone PCu(A)C
+NMB_RS08100		8724	9107	-	no	WP_002216810.1	diacylglycerol kinase
+NMB_RS08105	gshB	9419	10375	-	no	WP_002232769.1	glutathione synthase
+NMB_RS08110		10468	12156	-	no	WP_002247565.1	glutamine--tRNA ligase/YqeY domain fusion protein
+NMB_RS08115		12268	13041	-	no	WP_002225036.1	DeoR/GlpR family DNA-binding transcription regulator
+NMB_RS08120		13084	13986	-	no	WP_002225035.1	LysO family transporter
+NMB_RS08125		14135	14851	-	no	WP_002212831.1	GntR family transcriptional regulator
+NMB_RS08130		15420	15842	-	no	WP_002218995.1	OsmC family protein
+NMB_RS08135		15960	16631	-	no	WP_002222212.1	DUF3108 domain-containing protein
+NMB_RS08140	purN	16647	17273	-	no	WP_002222210.1	phosphoribosylglycinamide formyltransferase
+NMB_RS08145		17380	18198	-	no	WP_002212827.1	FKBP-type peptidyl-prolyl cis-trans isomerase
+NMB_RS08150		18457	18897	-	no	WP_002244237.1	DNA polymerase III subunit chi

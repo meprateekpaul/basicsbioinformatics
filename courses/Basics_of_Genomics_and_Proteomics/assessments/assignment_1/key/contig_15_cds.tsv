@@ -1,0 +1,20 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+BP_RS12205	fabF	187	1416	-	no	WP_003813802.1	beta-ketoacyl-ACP synthase II
+BP_RS12210	acpP	1606	1845	-	no	WP_003813816.1	acyl carrier protein
+BP_RS12215	fabG	2028	2780	-	no	WP_003813819.1	3-oxoacyl-ACP reductase FabG
+BP_RS12220	fabD	2782	3717	-	no	WP_010930934.1	ACP S-malonyltransferase
+BP_RS12225		3799	4785	-	no	WP_010930935.1	beta-ketoacyl-ACP synthase III
+BP_RS12230	plsX	4785	5843	-	no	WP_003821347.1	phosphate acyltransferase PlsX
+BP_RS12235	rpmF	5900	6082	-	no	WP_003813827.1	50S ribosomal protein L32
+BP_RS12240		6134	6727	-	no	WP_010930936.1	YceD family protein
+BP_RS12245		6836	7435	+	no	WP_003821345.1	Maf family nucleotide pyrophosphatase
+BP_RS12250		7432	8142	+	no	WP_010930937.1	SAM-dependent methyltransferase
+BP_RS12255		8144	8971	+	no	WP_010930938.1	N-acetylmuramoyl-L-alanine amidase
+BP_RS12260		9024	10781	+	no	WP_023995613.1	FUSC family protein
+BP_RS12265		10788	12029	-	no	WP_003814009.1	MFS transporter
+BP_RS12270	yaaA	12041	12814	-	no	WP_003814010.1	peroxide stress protein YaaA
+BP_RS12275		12841	13791	-	no	WP_005012067.1	IS481-like element IS481 family transposase
+BP_RS12280		13890	14672	-	no	WP_003814011.1	3-hydroxybutyrate dehydrogenase
+BP_RS12285		14761	15987	-	no	WP_003814012.1	cation:proton antiporter domain-containing protein
+BP_RS12295	alcA	16713	18098	+	no	WP_003814013.1	alcaligin biosynthesis hydroxylase AlcA
+BP_RS12300	alcB	18117	18722	+	no	WP_003814014.1	alcaligin biosynthesis acetyltransferase AlcB

@@ -1,0 +1,13 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+STM3885	rbsK	954	1883	+	no	NP_462784.1	ribokinase
+STM3886	rbsR	1887	2885	+	no	NP_462785.1	transcriptional repressor for rbs operon (GalR/LacI family)
+STM3887	yieO	2851	4278	-	no	NP_462786.1	putative MFS family tranport protein
+STM3888	yieP	4290	4994	-	no	NP_462787.1	putative gntR family regulatory protein
+STM3897	yifA	10888	11736	-	no	NP_462788.3	putative LysR family transcriptional regulator
+STM3898	yifE	11843	12181	+	no	NP_462789.1	putative LysR type transcriptional regulator with pssR
+STM3899	yifB	12206	13726	-	no	NP_462790.1	putative magnesium chelatase, subunit ChlI
+STM3900	ilvL	14078	14176	+	no	NP_462791.1	ilvGEDA operon leader peptide
+STM3901	ilvG	14316	15962	+	no	NP_462792.1	acetolactate synthase II, large subunit
+STM3902	ilvM	15962	16222	+	no	NP_462793.3	acetolactate synthase II, small subunit
+STM3903	ilvE	16240	17169	+	no	NP_462794.1	branched-chain amino-acid aminotransferase
+STM3904	ilvD	17330	19180	+	no	NP_462795.1	dihydroxyacid dehydratase

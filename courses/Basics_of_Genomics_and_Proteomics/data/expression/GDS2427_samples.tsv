@@ -1,0 +1,10 @@
+sample	gds	gse	groups
+GSM106504	GDS2427	GSE4724	other:partial repression; growth protocol:without arginine; genotype/variation:wild-type
+GSM106751	GDS2427	GSE4724	other:partial repression; growth protocol:without arginine; genotype/variation:wild-type
+GSM106752	GDS2427	GSE4724	other:partial repression; growth protocol:without arginine; genotype/variation:wild-type
+GSM106753	GDS2427	GSE4724	other:full repression; growth protocol:with arginine; genotype/variation:wild-type
+GSM106755	GDS2427	GSE4724	other:full repression; growth protocol:with arginine; genotype/variation:wild-type
+GSM106756	GDS2427	GSE4724	other:full repression; growth protocol:with arginine; genotype/variation:wild-type
+GSM106757	GDS2427	GSE4724	other:derepression; growth protocol:with arginine; genotype/variation:arginine repressor mutant
+GSM106758	GDS2427	GSE4724	other:derepression; growth protocol:with arginine; genotype/variation:arginine repressor mutant
+GSM106759	GDS2427	GSE4724	other:derepression; growth protocol:with arginine; genotype/variation:arginine repressor mutant

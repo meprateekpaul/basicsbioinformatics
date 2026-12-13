@@ -1,0 +1,15 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+SO_RS04975	katB	540	2000	+	no	WP_011071324.1	catalase KatB
+SO_RS04980		2080	2634	-	no	WP_011071325.1	TMEM165/GDT1 family protein
+SO_RS04985	gbpA	3262	4737	+	no	WP_011071326.1	N-acetylglucosamine-binding protein GbpA
+SO_RS04990		5316	6491	+	no	WP_164925832.1	aromatic amino acid transport family protein
+SO_RS04995		6710	8866	+	no	WP_011071328.1	S46 family peptidase
+SO_RS05000		9476	10390	-	no	WP_011071329.1	DUF4868 domain-containing protein
+SO_RS05005		10387	10647	-	no	WP_164925636.1	KwaA family protein
+SO_RS05010		10766	11925	-	no	WP_141135407.1	IS3-like element ISSod1 family transposase
+SO_RS05015		12295	13488	-	no	WP_011071330.1	DUF4062 domain-containing protein
+SO_RS05020		13649	14808	+	no	WP_141135407.1	IS3-like element ISSod1 family transposase
+SO_RS05025		15332	16060	-	no	WP_011071331.1	23S rRNA pseudouridine(2604) synthase RluF
+SO_RS05030		16072	16767	-	no	WP_011071332.1	hypothetical protein
+SO_RS05035		16948	18285	-	no	WP_011071333.1	Na+/H+ antiporter NhaC family protein
+SO_RS05040		19107	19946	+	no	WP_011071334.1	FAD:protein FMN transferase

@@ -1,0 +1,13 @@
+query_id	subject_id	identity	aln_length	mismatches	gaps	q_start	q_end	s_start	s_end	evalue	bit_score	subject_title
+NP_000509.1	NP_000509.1	100.000	147	0	0	1	147	1	147	6.08e-111	301	hemoglobin subunit beta [Homo sapiens]
+NP_000509.1	NP_000510.1	93.197	147	10	0	1	147	1	147	2.46e-104	284	hemoglobin subunit delta [Homo sapiens]
+NP_000509.1	NP_005321.1	75.510	147	36	0	1	147	1	147	5.42e-87	240	hemoglobin subunit epsilon [Homo sapiens]
+NP_000509.1	NP_000175.1	73.469	147	39	0	1	147	1	147	6.18e-85	235	hemoglobin subunit gamma-2 [Homo sapiens]
+NP_000509.1	NP_000550.2	72.789	147	40	0	1	147	1	147	9.59e-84	232	hemoglobin subunit gamma-1 [Homo sapiens]
+NP_000509.1	NP_000508.1	43.448	145	74	8	4	146	3	141	2.37e-37	114	hemoglobin subunit alpha [Homo sapiens]
+NP_000509.1	NP_000549.1	43.448	145	74	8	4	146	3	141	2.37e-37	114	hemoglobin subunit alpha [Homo sapiens]
+NP_000509.1	NP_005323.1	35.862	145	85	8	4	146	3	141	1.01e-31	100	hemoglobin subunit zeta [Homo sapiens]
+NP_000509.1	NP_005322.1	39.310	145	80	8	4	146	3	141	2.08e-30	97.1	hemoglobin subunit theta-1 [Homo sapiens]
+NP_000509.1	NP_001003938.1	35.172	145	86	8	4	146	2	140	3.81e-27	88.6	hemoglobin subunit mu [Homo sapiens]
+NP_000509.1	NP_599030.1	28.788	132	89	5	8	134	23	154	1.71e-20	72.8	cytoglobin [Homo sapiens]
+NP_000509.1	NP_067080.1	23.448	145	104	7	8	146	5	148	5.21e-08	38.5	neuroglobin [Homo sapiens]

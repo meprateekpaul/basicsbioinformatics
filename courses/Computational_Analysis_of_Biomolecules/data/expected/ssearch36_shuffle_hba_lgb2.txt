@@ -1,0 +1,52 @@
+# ssearch36 -q -k 1000 -d 1 expected/_tmp/hba.fa expected/_tmp/lgb2.fa
+SSEARCH performs a Smith-Waterman search
+ version 36.3.8i Nov, 2022
+Please cite:
+ T. F. Smith and M. S. Waterman, (1981) J. Mol. Biol. 147:195-197; 
+ W.R. Pearson (1991) Genomics 11:635-650
+
+Query: expected/_tmp/hba.fa
+  1>>>sp|P69905|HBA_HUMAN - 142 aa
+Library: expected/_tmp/lgb2.fa
+      154 residues in     1 sequences
+
+Statistics: (shuffled [1000]) MLE statistics: Lambda= 0.1799;  K=0.03484
+ statistics sampled from 1 (1) to 1000 sequences
+Algorithm: Smith-Waterman (SSE2, Michael Farrar 2006) (7.2 Nov 2010/SIMDe Nov 2020)
+Parameters: BL50 matrix (15:-5), open/ext: -10/-2
+ Scan time:  0.010
+
+The best scores are:                                      s-w bits E(1)
+sp|P02240|LGB2_LUPLU                               ( 154)   56 19.4   0.032
+
+>>sp|P02240|LGB2_LUPLU                                    (154 aa)
+ s-w opt:  56  Z-score: 72.3  bits: 19.4 E(1): 0.032
+Smith-Waterman score: 56; 17.4% identity (58.3% similar) in 132 aa overlap (3-125:4-134)
+
+                10        20        30        40            50     
+sp|P69  MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHF----DLSHGSAQ
+          :. .. . ::..: . .:.  ..  . .  ..   :..:  :  .    .. ... .
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+               10        20        30        40        50        60
+
+          60        70             80        90       100       110
+sp|P69 VKGHGKKVADALTNA-----VAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTL
+       ...:. ::   . .:     :. :     .:. :...:. :  .: ..: .... .: :.
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTI
+               70        80        90       100        110         
+
+              120       130       140     
+sp|P69 AAHLPAEFTPAVHASLDKFLASVSTVLTSKYR   
+          . :...  ....                    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+     120       130       140       150    
+
+
+
+142 residues in 1 query   sequences
+154 residues in 1 library sequences
+ Tcomplib [36.3.8i Nov, 2022] (8 proc in memory [0G])
+ start: Fri Dec 11 00:00:03 2026 done: Fri Dec 11 00:00:03 2026
+ Total Scan time:  0.010 Total Display time:  0.000
+
+Function used was SSEARCH [36.3.8i Nov, 2022]

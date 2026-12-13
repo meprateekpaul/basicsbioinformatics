@@ -1,0 +1,23 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+EF_RS14420	agaW	423	1196	-	no	WP_002387359.1	PTS N-acetylgalactosamine transporter subunit IIC
+EF_RS14425	nagA	1221	2372	-	no	WP_002386286.1	N-acetylglucosamine-6-phosphate deacetylase
+EF_RS14430	agaV	2418	2894	-	no	WP_002387360.1	PTS N-acetylgalactosamine transporter subunit IIB
+EF_RS14435		2921	3358	-	no	WP_002361048.1	PTS sugar transporter subunit IIA
+EF_RS14440		3504	4598	-	no	WP_002387361.1	acyltransferase family protein
+EF_RS14445		4685	5500	-	no	WP_002387362.1	carbohydrate deacetylase
+EF_RS14450		5645	6397	+	no	WP_002365331.1	MurR/RpiR family transcriptional regulator
+EF_RS14455		6466	7017	-	no	WP_002378947.1	DNA-3-methyladenine glycosylase I
+EF_RS14460		7094	7870	-	no	WP_002372856.1	C39 family peptidase
+EF_RS14465		8087	8449	+	no	WP_002354999.1	hypothetical protein
+EF_RS14470	thiT	8569	9144	-	no	WP_002354998.1	energy-coupled thiamine transporter ThiT
+EF_RS14475		9307	9960	-	no	WP_002387363.1	PepSY domain-containing protein
+EF_RS14480		10037	10822	-	no	WP_002354996.1	hypothetical protein
+EF_RS14485		11056	11790	+	no	WP_002354994.1	class A sortase
+EF_RS14490		11838	12068	-	no	WP_002387364.1	hypothetical protein
+EF_RS14495		12157	12627	-	no	WP_002387365.1	low molecular weight protein-tyrosine-phosphatase
+EF_RS14500		12668	13237	-	no	WP_002354991.1	TetR/AcrR family transcriptional regulator
+EF_RS14505		13415	14836	-	no	WP_002398899.1	CHAP domain-containing protein
+EF_RS14510	mreD	15168	15677	-	no	WP_002359075.1	rod shape-determining protein MreD
+EF_RS14515	mreC	15674	16534	-	no	WP_002383273.1	rod shape-determining protein MreC
+EF_RS14520	pnp	16716	18830	-	no	WP_002378800.1	polyribonucleotide nucleotidyltransferase
+EF_RS14525	rpsO	19017	19286	-	no	WP_002354983.1	30S ribosomal protein S15

@@ -1,0 +1,21 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+AQ_RS02240		457	1050	-	no	WP_010880323.1	anthranilate synthase component II
+AQ_RS02245		1047	2828	-	no	WP_010880324.1	NADH-quinone oxidoreductase subunit D
+AQ_RS02250	radA	2872	4206	-	no	WP_010880325.1	DNA repair protein RadA
+AQ_RS02255		4215	4898	-	no	WP_164930618.1	succinate dehydrogenase/fumarate reductase iron-sulfur subunit
+AQ_RS02260		4943	5659	-	no	WP_010880327.1	pseudouridine synthase
+AQ_RS02265		5685	6398	+	no	WP_164930619.1	hypothetical protein
+AQ_RS02270		6400	8136	+	no	WP_010880329.1	peptidoglycan D,D-transpeptidase FtsI family protein
+AQ_RS02275	bioD	8109	8771	-	no	WP_010880330.1	dethiobiotin synthase
+AQ_RS02280	thiE	8768	9415	-	no	WP_010880331.1	thiamine phosphate synthase
+AQ_RS02285	recN	9453	11015	-	no	WP_010880332.1	DNA repair protein RecN
+AQ_RS02295		11179	13035	+	no	WP_010880333.1	GGDEF domain-containing protein
+AQ_RS02300	rfaE1	13046	13993	+	no	WP_010880334.1	D-glycero-beta-D-manno-heptose-7-phosphate kinase
+AQ_RS02305		13996	14697	+	no	WP_010880335.1	biotin--[acetyl-CoA-carboxylase] ligase
+AQ_RS02310	rimI	14665	15129	-	no	WP_010880336.1	ribosomal protein S18-alanine N-acetyltransferase
+AQ_RS02315	mtnP	15143	15976	+	no	WP_010880337.1	S-methyl-5'-thioadenosine phosphorylase
+AQ_RS02320		15973	16281	+	no	WP_164930620.1	FUN14 domain-containing protein
+AQ_RS02325		16256	17356	-	no	WP_010880338.1	glycosyltransferase
+AQ_RS02330	nuoF	17366	18646	-	no	WP_010880339.1	NADH-quinone oxidoreductase subunit NuoF
+AQ_RS02335		18621	19103	-	no	WP_010880340.1	NADH-quinone oxidoreductase subunit NuoE
+AQ_RS02340		19123	19758	-	no	WP_010880341.1	PP2C family protein-serine/threonine phosphatase

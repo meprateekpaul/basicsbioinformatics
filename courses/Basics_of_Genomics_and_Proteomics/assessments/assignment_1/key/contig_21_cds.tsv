@@ -1,0 +1,19 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+SM_RS16600	ftsY	685	2331	-	no	WP_010970513.1	signal recognition particle-docking protein FtsY
+SM_RS16605	mtaB	2346	3620	-	no	WP_010970514.1	tRNA (N(6)-L-threonylcarbamoyladenosine(37)-C(2))- methylthiotransferase MtaB
+SM_RS16610	dapF	3617	4522	-	no	WP_013844926.1	diaminopimelate epimerase
+SM_RS16615	ffh	4922	6463	+	no	WP_003529739.1	signal recognition particle protein
+SM_RS16620		6476	6811	+	no	WP_003529740.1	chorismate mutase
+SM_RS16625	rpsP	6850	7224	+	no	WP_003529742.1	30S ribosomal protein S16
+SM_RS16630	rimM	7360	7923	+	no	WP_010970516.1	ribosome maturation factor RimM
+SM_RS16635	trmD	7934	8656	+	no	WP_010970517.1	tRNA (guanosine(37)-N1)-methyltransferase TrmD
+SM_RS16640		8638	9384	-	no	WP_010970518.1	sulfite exporter TauE/SafE family protein
+SM_RS16645	rplS	9717	10250	+	no	WP_003529750.1	50S ribosomal protein L19
+SM_RS16650		10377	11186	+	no	WP_010970519.1	basic amino acid ABC transporter substrate-binding protein
+SM_RS16655		11256	12077	+	no	WP_003529754.1	amino acid ABC transporter permease
+SM_RS16660		12128	13969	-	no	WP_010970520.1	ABC-F family ATP-binding cassette domain-containing protein
+SM_RS16665		13974	14624	-	no	WP_010970521.1	thiamine diphosphokinase
+SM_RS16670		14702	15187	-	no	WP_014527000.1	GNAT family N-acetyltransferase
+SM_RS16675	thiB	15483	16511	+	no	WP_003529762.1	thiamine ABC transporter substrate binding subunit
+SM_RS16680	thiP	16543	18150	+	no	WP_010970523.1	thiamine/thiamine pyrophosphate ABC transporter permease ThiP
+SM_RS16685	thiQ	18147	18863	+	no	WP_010970524.1	thiamine ABC transporter ATP-binding protein

@@ -1,0 +1,7 @@
+>tRNA-Phe_yeast PDB:1EHZ chain A, Saccharomyces cerevisiae
+GCGGAUUUAGCUCAGUUGGGAGAGCGCCAGACUGAAGAUCUGGAGGUCCUGUGUUCGAUCCACAGAAUUCGCACCA
+(((((((..((((........)))).(((((.......))))).....(((((.......)))))))))))).... (-22.40)
+(((((({...,(({{{{,({.,,,,.||,||}}},.,.||||..||||,,{{{...,,}}}})))))))))).... [-24.13]
+(((((((.....(((................)))...............................))))))).... { -3.01 d=16.21}
+(((((((....((((((.((......)).))))))....((.........(((.......)))))))))))).... {-12.10 MEA=46.96}
+ frequency of mfe structure in ensemble 0.060652; ensemble diversity 23.38 

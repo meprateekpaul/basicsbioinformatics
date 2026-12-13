@@ -1,0 +1,73 @@
+notebook	ok	seconds	status
+practicals/S01_NCBI_and_Entrez_Literature/S01_Tutorial.ipynb	True	0.8	ok (runs to first TODO)
+practicals/S01_NCBI_and_Entrez_Literature/S01_Tutorial_Solutions.ipynb	True	0.6	ok
+practicals/S02_GenBank_Nucleotide_Formats/S02_Tutorial.ipynb	True	0.8	ok (runs to first TODO)
+practicals/S02_GenBank_Nucleotide_Formats/S02_Tutorial_Solutions.ipynb	True	0.7	ok
+practicals/S03_ORF_Finder/S03_Tutorial.ipynb	True	0.7	ok (runs to first TODO)
+practicals/S03_ORF_Finder/S03_Tutorial_Solutions.ipynb	True	0.7	ok
+practicals/S04_UniProtKB_Protein_Formats/S04_Tutorial.ipynb	True	1.3	ok (runs to first TODO)
+practicals/S04_UniProtKB_Protein_Formats/S04_Tutorial_Solutions.ipynb	True	1.1	ok
+practicals/S05_Pairwise_DP_and_EMBOSS/S05_Tutorial.ipynb	True	0.8	ok (runs to first TODO)
+practicals/S05_Pairwise_DP_and_EMBOSS/S05_Tutorial_Solutions.ipynb	True	1.0	ok
+practicals/S06_BLASTp_Database_Search/S06_Tutorial.ipynb	True	0.7	ok (runs to first TODO)
+practicals/S06_BLASTp_Database_Search/S06_Tutorial_Solutions.ipynb	True	0.7	ok
+practicals/S07_FASTA_Search_and_Significance/S07_Tutorial.ipynb	True	0.6	ok (runs to first TODO)
+practicals/S07_FASTA_Search_and_Significance/S07_Tutorial_Solutions.ipynb	True	0.6	ok
+practicals/S08_Deriving_Substitution_Scores/S08_Tutorial.ipynb	True	0.8	ok (runs to first TODO)
+practicals/S08_Deriving_Substitution_Scores/S08_Tutorial_Solutions.ipynb	True	0.8	ok
+practicals/S09_Clustal_MSA/S09_Tutorial.ipynb	True	0.8	ok (runs to first TODO)
+practicals/S09_Clustal_MSA/S09_Tutorial_Solutions.ipynb	True	0.8	ok
+practicals/S10_Profile_HMMs_with_HMMER/S10_Tutorial.ipynb	True	0.7	ok (runs to first TODO)
+practicals/S10_Profile_HMMs_with_HMMER/S10_Tutorial_Solutions.ipynb	True	0.6	ok
+practicals/S11_Distance_Trees_and_NJ/S11_Tutorial.ipynb	True	0.8	ok (runs to first TODO)
+practicals/S11_Distance_Trees_and_NJ/S11_Tutorial_Solutions.ipynb	True	0.7	ok
+practicals/S12_PhyML_Phylogeny/S12_Tutorial.ipynb	True	0.7	ok (runs to first TODO)
+practicals/S12_PhyML_Phylogeny/S12_Tutorial_Solutions.ipynb	True	0.8	ok
+practicals/S13_RNA_Secondary_Structure/S13_Tutorial.ipynb	True	0.6	ok (runs to first TODO)
+practicals/S13_RNA_Secondary_Structure/S13_Tutorial_Solutions.ipynb	True	0.6	ok
+practicals/S14_Mini_Project_Session/S14_Tutorial.ipynb	True	0.7	ok (runs to first TODO)
+practicals/S14_Mini_Project_Session/S14_Tutorial_Solutions.ipynb	True	0.7	ok
+practicals/S15_Practical_Exam_Viva/S15_Tutorial.ipynb	True	0.6	ok (runs to first TODO)
+practicals/S15_Practical_Exam_Viva/S15_Tutorial_Solutions.ipynb	True	0.7	ok
+notebooks/U01_Introduction/U01_C1_Python_for_Sequence_Analysis.ipynb	True	0.7	ok
+notebooks/U01_Introduction/U01_C2_Probabilistic_Models.ipynb	True	1.4	ok
+notebooks/U01_Introduction/U01_C3_Markov_Chains_and_CpG_Islands.ipynb	True	1.5	ok
+notebooks/U01_Introduction/U01_P_Probability_and_Markov_Chains.ipynb	True	0.8	ok (runs to first TODO)
+notebooks/U01_Introduction/U01_Q_Introduction.ipynb	True	0.6	ok
+notebooks/U01_Introduction/solutions/U01_P_Probability_and_Markov_Chains_Solutions.ipynb	True	0.6	ok
+notebooks/U01_Introduction/solutions/U01_Q_Introduction_Key.ipynb	True	0.7	ok
+notebooks/U02_Pairwise_Alignment/U02_C1_Scoring_Model_and_Log_Odds.ipynb	True	1.4	ok
+notebooks/U02_Pairwise_Alignment/U02_C2_Global_Local_and_Overlap_DP.ipynb	True	1.0	ok
+notebooks/U02_Pairwise_Alignment/U02_C3_Affine_Gaps_Gotoh.ipynb	True	2.7	ok
+notebooks/U02_Pairwise_Alignment/U02_C4_Heuristics_and_Linear_Space.ipynb	True	1.5	ok
+notebooks/U02_Pairwise_Alignment/U02_C5_Significance_of_Scores.ipynb	True	12.5	ok
+notebooks/U02_Pairwise_Alignment/U02_C6_Deriving_Score_Parameters.ipynb	True	1.7	ok
+notebooks/U02_Pairwise_Alignment/U02_P1_Alignment_Algorithms.ipynb	True	0.8	ok (runs to first TODO)
+notebooks/U02_Pairwise_Alignment/U02_P2_Scores_and_Significance.ipynb	True	0.9	ok (runs to first TODO)
+notebooks/U02_Pairwise_Alignment/U02_Q1_Alignment_Algorithms.ipynb	True	0.7	ok
+notebooks/U02_Pairwise_Alignment/U02_Q2_Scores_and_Significance.ipynb	True	0.7	ok
+notebooks/U02_Pairwise_Alignment/solutions/U02_P1_Alignment_Algorithms_Solutions.ipynb	True	0.9	ok
+notebooks/U02_Pairwise_Alignment/solutions/U02_P2_Scores_and_Significance_Solutions.ipynb	True	2.2	ok
+notebooks/U02_Pairwise_Alignment/solutions/U02_Q1_Alignment_Algorithms_Key.ipynb	True	0.9	ok
+notebooks/U02_Pairwise_Alignment/solutions/U02_Q2_Scores_and_Significance_Key.ipynb	True	0.6	ok
+notebooks/U03_Multiple_Alignment/U03_C1_Scoring_MSA_and_Multidimensional_DP.ipynb	True	1.7	ok
+notebooks/U03_Multiple_Alignment/U03_C2_Progressive_Alignment.ipynb	True	4.7	ok
+notebooks/U03_Multiple_Alignment/U03_C3_Hidden_Markov_Models.ipynb	True	1.3	ok
+notebooks/U03_Multiple_Alignment/U03_C4_Profile_HMMs.ipynb	True	1.3	ok
+notebooks/U03_Multiple_Alignment/U03_P_Multiple_Alignment_and_HMMs.ipynb	True	0.9	ok (runs to first TODO)
+notebooks/U03_Multiple_Alignment/U03_Q_Multiple_Alignment_and_HMMs.ipynb	True	0.6	ok
+notebooks/U03_Multiple_Alignment/solutions/U03_P_Multiple_Alignment_and_HMMs_Solutions.ipynb	True	4.0	ok
+notebooks/U03_Multiple_Alignment/solutions/U03_Q_Multiple_Alignment_and_HMMs_Key.ipynb	True	0.7	ok
+notebooks/U04_Phylogenetic_Trees/U04_C1_Distances_and_Neighbour_Joining.ipynb	True	0.9	ok
+notebooks/U04_Phylogenetic_Trees/U04_C2_Parsimony.ipynb	True	0.9	ok
+notebooks/U04_Phylogenetic_Trees/U04_C3_Bootstrap_and_Tree_Comparison.ipynb	True	1.1	ok
+notebooks/U04_Phylogenetic_Trees/U04_P_Phylogenetic_Trees.ipynb	True	0.8	ok (runs to first TODO)
+notebooks/U04_Phylogenetic_Trees/U04_Q_Phylogenetic_Trees.ipynb	True	0.6	ok
+notebooks/U04_Phylogenetic_Trees/solutions/U04_P_Phylogenetic_Trees_Solutions.ipynb	True	0.7	ok
+notebooks/U04_Phylogenetic_Trees/solutions/U04_Q_Phylogenetic_Trees_Key.ipynb	True	0.7	ok
+notebooks/U05_RNA_Structure/U05_C1_Nussinov_Algorithm.ipynb	True	1.2	ok
+notebooks/U05_RNA_Structure/U05_C2_Energy_Models_and_ViennaRNA.ipynb	True	0.9	ok
+notebooks/U05_RNA_Structure/U05_P_RNA_Secondary_Structure.ipynb	True	0.7	ok (runs to first TODO)
+notebooks/U05_RNA_Structure/U05_Q_RNA_Secondary_Structure.ipynb	True	0.6	ok
+notebooks/U05_RNA_Structure/solutions/U05_P_RNA_Secondary_Structure_Solutions.ipynb	True	0.8	ok
+notebooks/U05_RNA_Structure/solutions/U05_Q_RNA_Secondary_Structure_Key.ipynb	True	0.6	ok

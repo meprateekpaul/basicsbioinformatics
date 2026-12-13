@@ -1,0 +1,17 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+Rv3198A		1622	1876	+	no	YP_177941.1	glutaredoxin protein
+Rv3199c	nudC	1889	2830	-	no	NP_217715.1	NADH pyrophosphatase
+Rv3200c		2889	3956	-	no	NP_217716.1	transmembrane cation transporter
+Rv3201c		4018	7323	-	no	NP_217717.1	ATP-dependent DNA helicase
+Rv3202c		7320	10487	-	no	NP_217718.1	ATP-dependent DNA helicase
+Rv3202a		10573	10782	+	no	YP_009030044.1	hypothetical protein
+Rv3203	lipV	10925	11599	+	no	NP_217719.1	lipase LipV
+Rv3204		11602	11907	+	no	NP_217720.1	DNA-methyltransferase
+Rv3205c		11914	12792	-	no	NP_217721.1	hypothetical protein
+Rv3206c	moeB1	12819	13997	-	no	YP_177942.1	adenylyltransferase/sulfurtransferase MoeZ
+Rv3207c		14088	14945	-	no	NP_217723.1	hypothetical protein
+Rv3208		15291	15977	+	no	NP_217724.1	TetR family transcriptional regulator
+Rv3208A	TB9.4	15964	16236	-	no	YP_177943.1	hypothetical protein
+Rv3209		16561	17121	+	no	NP_217725.1	hypothetical protein
+Rv3210c		17131	17826	-	no	NP_217726.1	hypothetical protein
+Rv3211	rhlE	18085	19668	+	no	NP_217727.1	ATP-dependent RNA helicase RhlE

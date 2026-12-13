@@ -1,0 +1,50 @@
+########################################
+# Program: needle
+# Rundate: Fri 11 Dec 2026 00:00:03
+# Commandline: needle
+#    [-asequence] expected/_tmp/hba.fa
+#    [-bsequence] expected/_tmp/lgb2.fa
+#    -gapopen 10
+#    -gapextend 0.5
+#    -outfile expected/needle_hba_lgb2.txt
+# Align_format: srspair
+# Report_file: expected/needle_hba_lgb2.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: HBA_HUMAN
+# 2: LGB2_LUPLU
+# Matrix: EBLOSUM62
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 159
+# Identity:      26/159 (16.4%)
+# Similarity:    60/159 (37.7%)
+# Gaps:          22/159 (13.8%)
+# Score: 40.5
+# 
+#
+#=======================================
+
+HBA_HUMAN          1 -MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSF----PTTKTYFP     45
+                      ..|:.:....||::|.:..|:..::    ..|.|:..    |..|..|.
+LGB2_LUPLU         1 MGALTESQAALVKSSWEEFNANIPKH----THRFFILVLEIAPAAKDLFS     46
+
+HBA_HUMAN         46 HF----DLSHGSAQVKGHGKKVADALTNA-----VAHVDDMPNALSALSD     86
+                     ..    ::...:.:::.|..||...:..|     |..|......|..|..
+LGB2_LUPLU        47 FLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGS     96
+
+HBA_HUMAN         87 LHAHKLRVDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTV    136
+                     :|..| .|...:|.::...:|.|:...:.|:::..::::.......::.|
+LGB2_LUPLU        97 VHVSK-GVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAIV    145
+
+HBA_HUMAN        137 LTSKYR---    142
+                     :..:..   
+LGB2_LUPLU       146 IKKEMNDAA    154
+
+
+#---------------------------------------
+#---------------------------------------

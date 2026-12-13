@@ -1,0 +1,22 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+HI_RS01595		424	1116	-	no	WP_005694370.1	prepilin peptidase
+HI_RS01600		1113	2333	-	no	WP_005694369.1	type II secretion system F family protein
+HI_RS01605		2330	3724	-	no	WP_005694368.1	GspE/PulE family protein
+HI_RS01610		3721	4170	-	no	WP_005694367.1	prepilin-type N-terminal cleavage/methylation domain-containing protein
+HI_RS01615	ampD	4286	4840	+	no	WP_005694366.1	1,6-anhydro-N-acetylmuramyl-L-alanine amidase AmpD
+HI_RS01620	corC	5473	6372	+	no	WP_005694364.1	CNNM family magnesium/cobalt transport protein CorC
+HI_RS01625	lnt	6356	7924	+	no	WP_005694362.1	apolipoprotein N-acyltransferase
+HI_RS01630	rsmE	7974	8711	+	no	WP_005694361.1	16S rRNA (uracil(1498)-N(3))-methyltransferase
+HI_RS01635		8708	9268	+	no	WP_005694360.1	YqgE/AlgH family protein
+HI_RS01640	ruvX	9268	9687	+	no	WP_005648994.1	Holliday junction resolvase RuvX
+HI_RS01645	rdgC	9737	10645	-	no	WP_005694359.1	recombination-associated protein RdgC
+HI_RS01650		10711	11526	+	no	WP_005694358.1	pyrroline-5-carboxylate reductase
+HI_RS01655		11526	12692	+	no	WP_005694357.1	3-phenylpropionate MFS transporter
+HI_RS01660	xerD	12723	13616	+	no	WP_005694355.1	site-specific tyrosine recombinase XerD
+HI_RS01665		13789	14076	+	no	WP_005694353.1	DUF5339 domain-containing protein
+HI_RS01670	ruvB	14128	15135	-	no	WP_005694352.1	Holliday junction branch migration DNA helicase RuvB
+HI_RS01675	ruvA	15143	15757	-	no	WP_005694351.1	Holliday junction branch migration protein RuvA
+HI_RS01680	ruvC	15820	16392	-	no	WP_005694350.1	crossover junction endodeoxyribonuclease RuvC
+HI_RS01685		16439	17179	-	no	WP_005649034.1	YebC/PmpR family DNA-binding transcriptional regulator
+HI_RS01690	nudB	17339	17815	-	no	WP_005694349.1	dihydroneopterin triphosphate diphosphatase
+HI_RS01695	aspS	17837	19603	-	no	WP_005694347.1	aspartate--tRNA ligase

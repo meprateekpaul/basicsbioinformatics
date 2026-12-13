@@ -1,0 +1,74 @@
+locus_tag	gene	type	start	end	strand	length_bp	pseudo	protein_id	product
+lambdap01	nu1	CDS	191	736	+	546	no	NP_040580.1	terminase small subunit
+lambdap02	A	CDS	711	2636	+	1926	no	NP_040581.1	terminase large subunit
+lambdap03	W	CDS	2633	2839	+	207	no	NP_040582.1	head-tail adaptor Ad1
+lambdap04	B	CDS	2836	4437	+	1602	no	NP_040583.1	portal protein
+lambdap05	C	CDS	4418	5737	+	1320	no	NP_040584.1	S49 family peptidase
+lambdap06	nu3	CDS	5132	5737	+	606	no	NP_040585.1	capsid assembly protein
+lambdap07	D	CDS	5747	6079	+	333	no	NP_040586.1	head decoration
+lambdap08	E	CDS	6135	7160	+	1026	no	NP_040587.1	major capsid protein
+lambdap09	Fi	CDS	7202	7600	+	399	no	NP_040588.1	DNA packaging chaperone FI
+lambdap10	Fii	CDS	7612	7965	+	354	no	NP_040589.1	head closure Hc1
+lambdap11	Z	CDS	7977	8555	+	579	no	NP_040590.1	tail protein
+lambdap12	U	CDS	8552	8947	+	396	no	NP_040591.1	tail terminator
+lambdap13	V	CDS	8955	9695	+	741	no	NP_040592.1	major tail protein
+lambdap14	G	CDS	9711	10133	+	423	no	NP_040593.1	minor tail protein G
+lambdap15	T	CDS	10115	10549	+	435	no	NP_040594.1	minor tail protein
+lambdap16	H	CDS	10542	13103	+	2562	no	NP_040595.1	tail length tape measure protein
+lambdap17	M	CDS	13100	13429	+	330	no	NP_040596.1	minor tail protein
+lambdap18	L	CDS	13429	14127	+	699	no	NP_040597.1	minor tail protein
+lambdap19	K	CDS	14276	14875	+	600	no	NP_040598.1	C40 family peptidase
+lambdap20	I	CDS	14773	15444	+	672	no	NP_040599.1	tail assembly protein
+lambdap21	J	CDS	15505	18903	+	3399	no	NP_040600.1	central tail fiber J
+lambdap26	lom	CDS	18965	19585	+	621	no	NP_040601.1	Lom outer membrane protein
+lambdap27	orf-401	CDS	19650	20855	+	1206	no	NP_040602.1	tail fiber protein
+lambdap90	orf206b	CDS	20147	20767	-	621	no	NP_040603.1	hypothetical protein
+lambdap28	orf-314	CDS	21029	21973	+	945	no	NP_040604.1	tail fiber protein
+lambdap29	orf-194	CDS	21973	22557	+	585	no	NP_040605.1	tail fiber assembly
+lambdap80	ea47	CDS	22686	23918	-	1233	no	NP_040606.1	ea47
+lambdap81	ea31	CDS	24509	25399	-	891	no	NP_040607.1	HNH endonuclease
+lambdap82	ea59	CDS	25396	26973	-	1578	no	NP_040608.1	AAA family ATPase
+lambdap33	int	CDS	27812	28882	-	1071	no	NP_040609.1	integrase
+lambdap34	xis	CDS	28860	29078	-	219	no	NP_040610.1	excisionase
+lambdap35		CDS	29118	29285	-	168	no	NP_597778.1	hypothetical protein
+lambdap36	ea8.5	CDS	29374	29655	-	282	no	NP_040611.1	ea8.5
+lambdap83	ea22	CDS	29847	30395	-	549	no	NP_040612.1	ead/Ea22-like family protein
+lambdap37	orf61	CDS	30839	31024	-	186	no	NP_040613.1	hypothetical protein
+lambdap38	orf63	CDS	31005	31196	-	192	no	NP_040614.1	DUF1382 family protein
+lambdap39	orf60a	CDS	31169	31351	-	183	no	NP_040615.1	DUF1317 domain-containing protein
+lambdap41	exo	CDS	31348	32028	-	681	no	NP_040616.1	exonuclease
+lambdap84	bet	CDS	32025	32810	-	786	no	NP_040617.1	RecT-like ssDNA annealing protein
+lambdap42	gam	CDS	32816	33232	-	417	no	NP_040618.1	gam-like host nuclease inhibitor
+lambdap85	kil	CDS	33187	33330	-	144	no	NP_040619.1	Kil protein for bacterial septation inhibition
+lambdap86	cIII	CDS	33299	33463	-	165	no	NP_040620.1	CIII anti-termination
+lambdap45	ea10	CDS	33536	33904	-	369	no	NP_040621.1	hypothetical protein
+lambdap46	ral	CDS	34087	34287	-	201	no	NP_040622.1	restriction alleviation ral
+lambdap47	orf28	CDS	34271	34357	-	87	no	NP_040623.1	hypothetical protein
+lambdap48		CDS	34482	35036	+	555	no	NP_597779.1	SieB superinfection exclusion
+lambdap49	N	CDS	35037	35438	-	402	no	NP_040625.1	anti-termination protein N-like
+lambdap53	rexb	CDS	35825	36259	-	435	no	NP_040626.1	RexB-like exclusion protein
+lambdap87	rexa	CDS	36275	37114	-	840	no	NP_040627.1	RexA-like exclusion protein
+lambdap88	cI	CDS	37227	37940	-	714	no	NP_040628.1	LexA family transcriptional regulator
+lambdap57	cro	CDS	38041	38241	+	201	no	NP_040629.1	Cro/CI family transcriptional regulator
+lambdap59	cII	CDS	38360	38653	+	294	no	NP_040630.1	CII-like transcriptional activator
+lambdap89	O	CDS	38686	39585	+	900	no	NP_040631.1	replication initiation O-like
+lambdap61	P	CDS	39582	40283	+	702	no	NP_040632.1	DNA replication protein
+lambdap62	ren	CDS	40280	40570	+	291	no	NP_040633.1	Ren-like exclusion protein
+lambdap63	NinB	CDS	40644	41084	+	441	no	NP_040634.1	NinB/ Orf homologous recombination mediator
+lambdap64	NinC	CDS	41081	41953	+	873	no	NP_040635.1	phosphoadenosine phosphosulfate reductase
+lambdap65	NinD	CDS	41950	42123	+	174	no	NP_040636.1	NinD protein
+lambdap66	NinE	CDS	42090	42272	+	183	no	NP_040637.1	NinE family protein
+lambdap67	NinF	CDS	42269	42439	+	171	no	NP_040638.1	protein ninF
+lambdap68	NinG	CDS	42429	43043	+	615	no	NP_040639.1	NinG/ Rap DNA junction specific endonuclease
+lambdap69	NinH	CDS	43040	43246	+	207	no	NP_040640.1	NinH family protein
+lambdap70	NinI	CDS	43224	43889	+	666	no	NP_040641.1	serine/threonine protein phosphatase
+lambdap71	Q	CDS	43886	44509	+	624	no	NP_040642.1	antitermination protein
+lambdap73	orf-64	CDS	44621	44815	+	195	no	NP_040643.1	hypothetical protein
+lambdap74	S	CDS	45186	45509	+	324	no	NP_040644.1	holin/anti-holin
+lambdap92	S'	CDS	45192	45509	+	318	no	YP_001551775.1	holin/anti-holin
+lambdap75	R	CDS	45493	45969	+	477	no	NP_040645.1	endolysin
+lambdap76	Rz	CDS	45966	46427	+	462	no	NP_040646.1	Rz-like spanin
+lambdap91	Rz1	CDS	46186	46368	+	183	no	YP_001551744.1	Rz-like spanin
+lambdap77	bor	CDS	46459	46752	-	294	no	NP_597780.1	Bor-like outer membrane protein
+lambdap78		CDS	47042	47575	-	534	no	NP_597781.1	head protein
+lambdap79		CDS	47738	47944	+	207	no	NP_597782.1	hypothetical protein

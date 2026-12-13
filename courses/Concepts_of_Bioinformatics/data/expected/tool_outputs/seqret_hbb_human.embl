@@ -1,0 +1,384 @@
+ID   NM_000518; SV 1; linear; mRNA; STD; MAMPRI; 628 BP.
+XX
+AC   NM_000518;
+XX
+DT   06-SEP-2026 (Rel. <null>, Created)
+DT   06-SEP-2026 (Rel. <null>, Last updated, Version 1)
+XX
+DE   Homo sapiens hemoglobin subunit beta (HBB), mRNA.
+XX
+KW   RefSeq; MANE Select.
+XX
+OS   Homo sapiens (human)
+XX
+RN   [2]
+RP   1-628
+RT   ;
+XX
+RN   [3]
+RP   1-628
+RT   ;
+XX
+RN   [4]
+RP   1-628
+RT   ;
+XX
+RN   [5]
+RP   1-628
+RT   ;
+XX
+RN   [6]
+RP   1-628
+RT   ;
+XX
+RN   [7]
+RP   1-628
+RT   ;
+XX
+RN   [8]
+RP   1-628
+RT   ;
+XX
+RN   [9]
+RP   1-628
+RT   ;
+XX
+RN   [10]
+RP   1-628
+RT   ;
+XX
+XX
+CC   REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+CC   reference sequence was derived from AK311825.1 and BU661647.1.
+CC   This sequence is a reference standard in the RefSeqGene project.
+XX
+CC   On Jun 13, 2018 this sequence version replaced NM_000518.4.
+XX
+CC   Summary: The alpha (HBA) and beta (HBB) loci determine the
+CC   structure of the 2 types of polypeptide chains in adult hemoglobin,
+CC   Hb A. The normal adult hemoglobin tetramer consists of two alpha
+CC   chains and two beta chains. Mutant beta globin causes sickle cell
+CC   anemia. Absence of beta chain causes beta-zero-thalassemia. Reduced
+CC   amounts of detectable beta globin causes beta-plus-thalassemia. The
+CC   order of the genes in the beta-globin cluster is 5'-epsilon --
+CC   gamma-G -- gamma-A -- delta -- beta--3'. [provided by RefSeq, Jul
+CC   2008].
+XX
+CC   Publication Note:  This RefSeq record includes a subset of the
+CC   publications that are available for this gene. Please see the Gene
+CC   record to access additional publications.
+XX
+CC   ##Evidence-Data-START##
+CC   Transcript exon combination :: BU662061.1, BU661647.1 [ECO:0000332]
+CC   RNAseq introns              :: single sample supports all introns
+CC   SAMEA1968832, SAMEA2142586
+CC   [ECO:0000348]
+CC   ##Evidence-Data-END##
+XX
+CC   ##RefSeq-Attributes-START##
+CC   MANE Ensembl match     :: ENST00000335295.4/ ENSP00000333994.3
+CC   RefSeq Select criteria :: based on single protein-coding transcript
+CC   ##RefSeq-Attributes-END##
+CC   COMPLETENESS: full length.
+XX
+FH   Key             Location/Qualifiers
+FH
+FT   source          1..628
+FT                   /organism="Homo sapiens"
+FT                   /mol_type="mRNA"
+FT                   /db_xref="taxon:9606"
+FT                   /chromosome="11"
+FT                   /map="11p15.4"
+FT   gene            1..628
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="hemoglobin subunit beta"
+FT                   /db_xref="GeneID:3043"
+FT                   /db_xref="HGNC:HGNC:4827"
+FT                   /db_xref="MIM:141900"
+FT   exon            1..142
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /inference="alignment:Splign:2.1.0"
+FT   misc_feature    30..32
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="upstream in-frame stop codon"
+FT   CDS             51..494
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="beta globin chain; hemoglobin, beta; hemoglobin beta
+FT                   subunit; Hb Monza protein"
+FT                   /codon_start=1
+FT                   /product="hemoglobin subunit beta"
+FT                   /protein_id="NP_000509.1"
+FT                   /db_xref="CCDS:CCDS7753.1"
+FT                   /db_xref="GeneID:3043"
+FT                   /db_xref="HGNC:HGNC:4827"
+FT                   /db_xref="MIM:141900"
+FT                   /translation="MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFES
+FT                   FGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENF
+FT                   RLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH"
+FT   misc_feature    54..56
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N-acetylvaline.
+FT                   /evidence=ECO:0000250|UniProtKB:P02086; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); acetylation site"
+FT   misc_feature    54..56
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N-linked (Glc) (glycation) valine, in Hb A1c.
+FT                   /evidence=ECO:0000269|PubMed:635569; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); glycosylation site"
+FT   misc_feature    72..77
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    75..77
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N-linked (Glc) (glycation) lysine.
+FT                   /evidence=ECO:0000269|PubMed:7358733; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); glycosylation site"
+FT   misc_feature    78..80
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Phosphoserine.
+FT                   /evidence=ECO:0007744|PubMed:24275569; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); phosphorylation site"
+FT   misc_feature    87..89
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Phosphothreonine.
+FT                   /evidence=ECO:0007744|PubMed:24275569; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); phosphorylation site"
+FT   misc_feature    102..104
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N-linked (Glc) (glycation) lysine.
+FT                   /evidence=ECO:0000269|PubMed:7358733; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); glycosylation site"
+FT   misc_feature    126..131
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    138..143
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   mat_peptide     147..176
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /product="LVV-hemorphin-7. /id=PRO_0000296641"
+FT                   /note="propagated from UniProtKB/Swiss-Prot (P68871.2)"
+FT   mat_peptide     147..167
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /product="Spinorphin. /id=PRO_0000424226"
+FT                   /note="propagated from UniProtKB/Swiss-Prot (P68871.2)"
+FT   misc_feature    156..161
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    162..167
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    183..185
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Phosphoserine.
+FT                   /evidence=ECO:0007744|PubMed:24275569; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); phosphorylation site"
+FT   misc_feature    186..191
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    201..203
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Phosphothreonine.
+FT                   /evidence=ECO:0007744|PubMed:24275569; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); phosphorylation site"
+FT   misc_feature    207..212
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    219..224
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    228..230
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N6-acetyllysine.
+FT                   /evidence=ECO:0000269|PubMed:4531009; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); acetylation site"
+FT   misc_feature    228..230
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Not glycated. /evidence=ECO:0000269|PubMed:7358733;
+FT                   propagated from UniProtKB/Swiss-Prot (P68871.2); other
+FT                   site"
+FT   misc_feature    249..251
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N-linked (Glc) (glycation) lysine.
+FT                   /evidence=ECO:0000269|PubMed:7358733; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); glycosylation site"
+FT   misc_feature    264..269
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    273..278
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    297..299
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N6-acetyllysine.
+FT                   /evidence=ECO:0000269|PubMed:4531009; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); acetylation site"
+FT   misc_feature    297..299
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Not glycated. /evidence=ECO:0000269|PubMed:7358733;
+FT                   propagated from UniProtKB/Swiss-Prot (P68871.2); other
+FT                   site"
+FT   misc_feature    303..308
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    312..314
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Phosphothreonine.
+FT                   /evidence=ECO:0007744|PubMed:24275569; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); phosphorylation site"
+FT   misc_feature    327..332
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    336..338
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="Not glycated. /evidence=ECO:0000269|PubMed:7358733;
+FT                   propagated from UniProtKB/Swiss-Prot (P68871.2); other
+FT                   site"
+FT   misc_feature    363..368
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    381..386
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    408..413
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    411..413
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N-linked (Glc) (glycation) lysine.
+FT                   /evidence=ECO:0000269|PubMed:7358733; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); glycosylation site"
+FT   misc_feature    417..422
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    435..440
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    471..476
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    483..488
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="(Microbial infection) Cleavage, by N.americanus
+FT                   apr-2. /evidence=ECO:0000269|PubMed:12552433; propagated
+FT                   from UniProtKB/Swiss-Prot (P68871.2); other site"
+FT   misc_feature    483..485
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N-linked (Glc) (glycation) lysine, alternate.
+FT                   /evidence=ECO:0000269|PubMed:7358733; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); glycosylation site"
+FT   misc_feature    483..485
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="N6-acetyllysine, alternate.
+FT                   /evidence=ECO:0000269|PubMed:4531009; propagated from
+FT                   UniProtKB/Swiss-Prot (P68871.2); acetylation site"
+FT   exon            143..365
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /inference="alignment:Splign:2.1.0"
+FT   exon            366..628
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /inference="alignment:Splign:2.1.0"
+FT   misc_feature    602..607
+FT                   /note="*regulatory_class: polyA_signal_sequence"
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="hexamer: AATAAA"
+FT   polyA_site      628
+FT                   /gene="HBB"
+FT                   /gene_synonym="beta-globin; CD113t-C; ECYT6"
+FT                   /note="major polyA site"
+XX
+SQ   Sequence 628 BP; 139 A; 157 C; 165 G; 167 T; 0 other;
+     acatttgctt ctgacacaac tgtgttcact agcaacctca aacagacacc atggtgcatc        60
+     tgactcctga ggagaagtct gccgttactg ccctgtgggg caaggtgaac gtggatgaag       120
+     ttggtggtga ggccctgggc aggctgctgg tggtctaccc ttggacccag aggttctttg       180
+     agtcctttgg ggatctgtcc actcctgatg ctgttatggg caaccctaag gtgaaggctc       240
+     atggcaagaa agtgctcggt gcctttagtg atggcctggc tcacctggac aacctcaagg       300
+     gcacctttgc cacactgagt gagctgcact gtgacaagct gcacgtggat cctgagaact       360
+     tcaggctcct gggcaacgtg ctggtctgtg tgctggccca tcactttggc aaagaattca       420
+     ccccaccagt gcaggctgcc tatcagaaag tggtggctgg tgtggctaat gccctggccc       480
+     acaagtatca ctaagctcgc tttcttgctg tccaatttct attaaaggtt cctttgttcc       540
+     ctaagtccaa ctactaaact gggggatatt atgaagggcc ttgagcatct ggattctgcc       600
+     taataaaaaa catttatttt cattgcaa                                          628
+//

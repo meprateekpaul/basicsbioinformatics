@@ -1,0 +1,18 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+XCC_RS08705		896	1291	-	no	WP_012438587.1	c-type cytochrome
+XCC_RS08710		1325	2671	-	no	WP_011036845.1	cytochrome c
+XCC_RS08715		2728	3321	-	no	WP_043877793.1	cytochrome b
+XCC_RS08720		3652	4074	+	no	WP_011036847.1	sugar 3,4-ketoisomerase
+XCC_RS08725		4220	5362	+	no	WP_011036848.1	DegT/DnrJ/EryC1/StrS family aminotransferase
+XCC_RS08730		5359	6612	+	no	WP_011036849.1	O-antigen translocase
+XCC_RS08735		6609	7547	+	no	WP_011036850.1	glycosyltransferase
+XCC_RS08740		7549	8685	+	no	WP_043877792.1	hypothetical protein
+XCC_RS08745		8723	9577	+	no	WP_029628977.1	Wzz/FepE/Etk N-terminal domain-containing protein
+XCC_RS08750		9739	10584	+	no	WP_011036853.1	class I SAM-dependent methyltransferase
+XCC_RS08755		10597	11811	+	no	WP_040942332.1	amidohydrolase family protein
+XCC_RS08760		11820	12518	+	no	WP_029628976.1	class I SAM-dependent methyltransferase
+XCC_RS08765		12637	13767	+	no	WP_029628975.1	glycosyltransferase family 4 protein
+XCC_RS08770		13764	14876	+	no	WP_019237733.1	glycosyltransferase family 4 protein
+XCC_RS08775		14894	16108	-	no	WP_050911566.1	nucleotidyltransferase family protein
+XCC_RS08780		16161	17648	-	no	WP_228442250.1	B12-binding domain-containing radical SAM protein
+XCC_RS08785		17868	18956	+	no	WP_011036860.1	HPr kinase/phosphatase C-terminal domain-containing protein

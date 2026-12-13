@@ -1,0 +1,34 @@
+########################################
+# Program: etandem
+# Rundate: Fri 11 Dec 2026 10:27:42
+# Commandline: etandem
+#    -sequence "data/genomes/lambda_NC_001416.fasta"
+#    -minrepeat 6
+#    -maxrepeat 60
+#    -threshold 20
+#    -outfile "data/expected/emboss_etandem_lambda.txt"
+#    -auto
+# Report_format: table
+# Report_file: data/expected/emboss_etandem_lambda.txt
+########################################
+
+#=======================================
+#
+# Sequence: NC_001416.1     from: 1   to: 48502
+# HitCount: 3
+#
+# Threshold: 20
+# Minrepeat: 6
+# Maxrepeat: 60
+# Mismatch: No
+# Uniform: No
+#
+#=======================================
+
+  Start     End  Strand   Score   Size  Count Identity Consensus                                 
+  20099   20560       +      64     42     11     61.5 gtcagcaacggacgcggcaacctctgcagcagcggcagcaac
+  21786   21893       +      29     27      4     75.9 ctgttagtattggtgcacacgcgcata               
+  21468   21557       +      24     30      3     80.0 catccagtttcgattacgggacgaaaacga            
+
+#---------------------------------------
+#---------------------------------------

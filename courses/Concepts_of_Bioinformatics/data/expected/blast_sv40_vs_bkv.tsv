@@ -1,0 +1,7 @@
+query_id	subject_id	identity	aln_length	mismatches	gaps	q_start	q_end	s_start	s_end	evalue	bit_score	subject_title
+NP_043123.1	YP_717936.1	62.903	62	23	0	1	62	1	62	4.30e-27	82.8	agnoprotein [BK polyomavirus]
+NP_043124.1	YP_717937.1	76.232	345	79	3	1	344	1	343	0.0	506	VP2 [BK polyomavirus]
+NP_043125.1	YP_717938.1	71.681	226	62	2	1	226	1	224	8.19e-127	348	VP3 [BK polyomavirus]
+NP_043126.1	YP_717939.1	81.994	361	65	0	3	363	1	361	0.0	639	VP1 [BK polyomavirus]
+NP_043127.1	YP_717940.1	73.305	708	173	16	1	705	1	695	0.0	1103	large T antigen [BK polyomavirus]
+NP_043128.1	YP_717941.1	70.286	175	48	4	1	174	1	172	7.96e-90	249	small t antigen [BK polyomavirus]

@@ -7,10 +7,12 @@ __pycache__/
 *.log
 
 # Generated outputs
-Concepts_of_Bioinformatics/outputs/
-*/outputs/
+**/outputs/
 
 # OS & Editor files
 .DS_Store
 .vscode/
 .idea/
+
+# Local working files and intermediate scripts (not published)
+_work/

@@ -1,0 +1,76 @@
+# BLASTP 2.18.0+; database swissprot; 488044 sequences; query sp|P02240|LGB2_LUPLU
+accession	title	identity_pct	align_len	q_start	q_end	s_start	s_end	bits	raw_score	evalue
+P02240	RecName: Full=Leghemoglobin-2; Short=LlLb2; AltName: Full=Leghemoglobin II [Lupinus luteus	100.0	154	1	154	1	154	310.1	793	3.5e-109
+P02239	RecName: Full=Leghemoglobin-1; Short=LlLb1; AltName: Full=Leghemoglobin I; Short=LulbI [Lu	86.4	154	1	154	1	154	273.5	698	9.2e-95
+Q941P9	RecName: Full=Anaerobic nitrite reductase HB2; AltName: Full=Non-symbiotic hemoglobin 2; S	57.2	152	1	151	1	151	177.2	448	1.1e-56
+Q941Q2	RecName: Full=Anaerobic nitrite reductase HB2; AltName: Full=BRAna GLB2; AltName: Full=Hb2	59.1	149	4	151	6	154	176.8	447	2.3e-56
+Q93Y92	RecName: Full=Anaerobic nitrite reductase HB2; AltName: Full=GOShi GLB2; Short=Hb2; AltNam	58.4	154	1	152	1	153	176.4	446	3.1e-56
+P09187	RecName: Full=Leghemoglobin-1; AltName: Full=Leghemoglobin I [Medicago sativa]	60.7	150	3	151	2	147	175.6	444	4.5e-56
+O24521	RecName: Full=Anaerobic nitrite reductase AHB2; AltName: Full=ARAth GLB2; Short=Hb2; AltNa	58.0	150	3	151	5	154	174.9	442	1.3e-55
+P42511	RecName: Full=Leghemoglobin [Canavalia lineata]	57.8	154	1	153	1	149	171.8	434	1.4e-54
+P10816	RecName: Full=Leghemoglobin 3; Short=Srglb3 [Sesbania rostrata]	59.9	152	1	151	1	148	171.4	433	1.9e-54
+P14848	RecName: Full=Leghemoglobin 2; Short=Srglb2 [Sesbania rostrata]	58.6	152	1	151	1	148	168.7	426	2.1e-53
+P28010	RecName: Full=Leghemoglobin [Medicago sativa]	57.9	152	1	151	1	147	166.4	420	1.6e-52
+G7KGT0	RecName: Full=Leghemoglobin 8; Short=MtLb8; AltName: Full=Leghemoglobin 6; Short=MtLb6; Al	55.9	152	1	151	1	147	165.6	418	3.3e-52
+P02236	RecName: Full=Leghemoglobin 4; Short=GmLb4; AltName: Full=Hemoglobin 2-5; Short=GmGLB2-5; 	58.1	148	1	148	1	143	162.5	410	5.1e-51
+P27993	RecName: Full=Leghemoglobin 1; Short=MtLb1; AltName: Full=Leghemoglobin 2; Short=MtLb2; Al	58.0	150	3	151	2	146	161.8	408	9.7e-51
+P14962	RecName: Full=Leghemoglobin-3; AltName: Full=Leghemoglobin III [Medicago sativa]	58.3	151	1	150	1	145	161.8	408	1.1e-50
+O80405	RecName: Full=Leghemoglobin Lb120-1; Short=PsLb120-1 [Lathyrus oleraceus]	57.2	152	1	151	1	146	157.9	398	3.3e-49
+P27992	RecName: Full=Leghemoglobin 6; Short=MtLb6; AltName: Full=Leghemoglobin 1; Short=MtLb1; Al	56.0	150	3	151	2	147	157.5	397	6.1e-49
+P02237	RecName: Full=Leghemoglobin 1; Short=GmLb1; AltName: Full=Hemoglobin 2-1; Short=GmGLB2-1; 	56.1	148	1	148	1	143	157.1	396	6.4e-49
+P02234	RecName: Full=Leghemoglobin alpha; Short=Leghemoglobin A; Short=PvLba [Phaseolus vulgaris]	56.1	148	1	148	1	143	157.1	396	8.1e-49
+Q9SAZ0	RecName: Full=Leghemoglobin Lb120-34; Short=PsLb120-34 [Lathyrus oleraceus]	56.6	152	1	151	1	146	156.8	395	9.9e-49
+Q3C1F6	RecName: Full=Leghemoglobin 2; Short=LjLb2 [Lotus japonicus]	55.9	152	1	151	1	146	156.4	394	1.4e-48
+Q42665	RecName: Full=Anaerobic nitrite reductase SYMA; AltName: Full=Hemoglobin A [Casuarina glau	50.3	151	3	152	2	152	156.4	394	1.5e-48
+P02235	RecName: Full=Leghemoglobin 2; Short=GmLb2; AltName: Full=Hemoglobin 2-3; Short=GmGLB2-3; 	57.4	148	1	148	1	143	156.4	394	1.5e-48
+P93849	RecName: Full=Leghemoglobin 49; AltName: Full=VfLb49 [Vicia faba]	56.9	153	1	151	1	146	155.6	392	2.5e-48
+P27199	RecName: Full=Leghemoglobin [Psophocarpus tetragonolobus]	54.7	148	1	148	1	143	155.6	392	3.3e-48
+P02238	RecName: Full=Leghemoglobin 3; Short=GmLb3; AltName: Full=Hemoglobin 2-4; Short=GmGLB2-4; 	57.4	148	1	148	1	143	155.2	391	3.6e-48
+I3SX86	RecName: Full=Atypical leghemoglobin 2-1; Short=LjGlb2-1; AltName: Full=Phytoglobin 2.1; S	53.3	152	1	151	1	152	155.6	392	3.6e-48
+Q3C1F7	RecName: Full=Leghemoglobin 1; Short=LegH; Short=LjLb1 [Lotus japonicus]	55.3	152	1	151	1	146	154.8	390	5.1e-48
+Q9SAZ1	RecName: Full=Leghemoglobin Lb120-8; Short=PsLb120-8 [Lathyrus oleraceus]	56.6	152	1	151	1	146	154.8	390	5.2e-48
+P08054	RecName: Full=Anaerobic nitrite reductase HBI; AltName: Full=Hemoglobin I; AltName: Full=H	49.7	151	3	152	2	152	155.2	391	5.5e-48
+P93848	RecName: Full=Leghemoglobin 29; Short=VfLb29 [Vicia faba]	55.4	148	4	151	3	148	154.8	390	5.7e-48
+O48668	RecName: Full=Leghemoglobin Lb5-10; Short=PsLb5-10 [Lathyrus oleraceus]	55.0	151	1	150	1	146	153.7	387	2e-47
+O04939	RecName: Full=Leghemoglobin [Phaseolus vulgaris]	54.1	148	1	148	1	143	151.0	380	2.1e-46
+O48665	RecName: Full=Leghemoglobin Lb120-29; Short=PsLb120-29 [Lathyrus oleraceus]	53.3	150	3	151	2	146	150.2	378	3.9e-46
+P02233	RecName: Full=Leghemoglobin-1; AltName: Full=Leghemoglobin I [Lathyrus oleraceus]	55.2	154	1	153	1	148	148.7	374	1.6e-45
+A0A0R0HW51	RecName: Full=Leghemoglobin 5; Short=GmLb5; AltName: Full=Hemoglobin 2-2; Short=GmGLB2-2 [	53.2	158	1	141	1	153	147.9	372	6.6e-45
+Q9FEP8	RecName: Full=Leghemoglobin 3; Short=LjLb3; AltName: Full=Symbiotic hemoglobin Lb3; Short=	53.6	153	1	151	1	147	146.7	369	9.1e-45
+Q43236	RecName: Full=Leghemoglobin-1; AltName: Full=Leghemoglobin I; Short=LbI [Vigna unguiculata	53.4	148	1	148	1	143	145.6	366	2.6e-44
+Q43296	RecName: Full=Leghemoglobin-2; AltName: Full=Leghemoglobin II; Short=LbII [Vigna unguicula	52.0	148	1	148	1	143	142.5	358	3.8e-43
+P02232	RecName: Full=Leghemoglobin-1; AltName: Full=Leghemoglobin I [Vicia faba]	52.4	147	1	147	1	142	139.8	351	5.2e-42
+A2XE99	RecName: Full=Anaerobic nitrite reductase NSHB3; AltName: Full=Non-symbiotic hemoglobin 3;	49.4	154	4	154	16	168	131.7	330	1.3e-38
+P23244	RecName: Full=Anaerobic nitrite reductase HBII; AltName: Full=Hemoglobin II; AltName: Full	45.1	153	3	154	8	160	129.8	325	7.2e-38
+A2XE98	RecName: Full=Anaerobic nitrite reductase NSHB1; AltName: Full=Non-symbiotic hemoglobin 1;	48.1	154	3	153	13	165	128.3	321	3.7e-37
+O24520	RecName: Full=Anaerobic nitrite reductase AHB1; AltName: Full=ARAth GLB1; Short=Hb1; AltNa	46.3	149	4	151	9	157	127.1	318	6.7e-37
+Q3C1F3	RecName: Full=Anaerobic nitrite reductase Glb1-2; AltName: Full=Nonsymbiotic hemoglobin 1-	49.0	151	3	151	9	158	127.1	318	7.1e-37
+I1LJI1	RecName: Full=Anaerobic nitrite reductase Hb1; AltName: Full=Hemoglobin 1-1; Short=GmGLB1-	46.7	150	3	151	5	154	125.9	315	2e-36
+A2XEA0	RecName: Full=Anaerobic nitrite reductase NSHB4; AltName: Full=Non-symbiotic hemoglobin 4;	46.1	154	4	154	13	165	125.2	313	5.5e-36
+Q3C1F4	RecName: Full=Anaerobic nitrite reductase Glb1-1; AltName: Full=Nonsymbiotic hemoglobin 1;	45.5	154	3	154	8	160	124.4	311	7.7e-36
+O04985	RecName: Full=Anaerobic nitrite reductase NSHB2; AltName: Full=Non-symbiotic hemoglobin 2;	45.5	154	3	153	16	168	123.6	309	2.1e-35
+Q9M593	RecName: Full=Anaerobic nitrite reductase GLB1; AltName: Full=Hbt; AltName: Full=Non-symbi	47.7	149	6	151	15	162	122.9	307	3.8e-35
+P68168	RecName: Full=Anaerobic nitrite reductase; AltName: Full=Nonsymbiotic hemoglobin; Short=Pa	41.4	152	4	154	10	161	122.5	306	4.7e-35
+A2Y6J9	RecName: Full=Anaerobic nitrite reductase NSHB5; AltName: Full=Non-symbiotic hemoglobin 5;	46.2	156	1	154	1	145	121.7	304	5.7e-35
+Q947C5	RecName: Full=Anaerobic nitrite reductase HB1; AltName: Full=GOShi GLB1; Short=Hb1; AltNam	44.3	149	4	151	9	157	121.7	304	1.1e-34
+Q75II4	RecName: Full=Anaerobic nitrite reductase NSHB5; AltName: Full=Non-symbiotic hemoglobin 5;	45.2	157	1	154	1	145	120.6	301	1.6e-34
+Q9FY42	RecName: Full=Anaerobic nitrite reductase GLB1; AltName: Full=Hbm; AltName: Full=Non-symbi	47.0	149	6	151	15	162	121.3	303	1.8e-34
+A0A072ULZ1	RecName: Full=Anaerobic nitrite reductase Glb1-2; AltName: Full=Non-symbiotic hemoglobin 1	45.3	150	2	150	183	332	125.9	315	2e-34
+Q42831	RecName: Full=Anaerobic nitrite reductase GLB1; AltName: Full=HORvu GLB1; AltName: Full=No	43.8	153	4	153	10	161	120.6	301	3e-34
+Q42785	RecName: Full=Anaerobic nitrite reductase Hb2; AltName: Full=Hemoglobin 1-2; Short=GmGLB1-	43.0	149	3	150	8	156	120.2	300	3.8e-34
+P07803	RecName: Full=Anaerobic nitrite reductase GLB1; AltName: Full=Non-symbiotic hemoglobin; Al	42.8	152	4	154	10	160	119.8	299	4.8e-34
+A0A072TK64	RecName: Full=Anaerobic nitrite reductase Glb1-3; AltName: Full=Non-symbiotic hemoglobin 1	43.1	153	2	153	183	335	124.4	311	8.2e-34
+Q9FVL0	RecName: Full=Anaerobic nitrite reductase MHB1; AltName: Full=MEDsa GLB1; AltName: Full=No	44.2	154	3	154	8	160	119.0	297	1.1e-33
+I3SPW2	RecName: Full=Anaerobic nitrite reductase Glb1-1; AltName: Full=Non-symbiotic hemoglobin 1	44.2	154	3	154	8	160	119.0	297	1.3e-33
+A2XE45	RecName: Full=Anaerobic nitrite reductase NSHB2; AltName: Full=Non-symbiotic hemoglobin 2;	42.5	153	3	153	16	161	112.8	281	3.1e-31
+Q9M630	RecName: Full=Anaerobic nitrite reductase GLB0; AltName: Full=Non-symbiotic hemoglobin 0; 	43.0	142	11	151	31	172	107.1	266	8.7e-29
+Q7TTP2	RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-li	41.5	53	98	149	85	137	43.9	102	0.00014
+Q7TTP0	RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-li	41.5	53	98	149	85	137	43.9	102	0.00014
+Q9RYR5	RecName: Full=Flavohemoprotein; AltName: Full=Flavohemoglobin; AltName: Full=Hemoglobin-li	41.7	60	98	154	85	144	42.4	98	0.00056
+Q23761	RecName: Full=Globin CTT-Z; AltName: Full=HBZ; Flags: Precursor [Chironomus thummi thummi]	22.7	141	4	142	19	153	38.1	87	0.0079
+P29245	RecName: Full=Globin CTT-Z; AltName: Full=HBZ; Flags: Precursor [Chironomus piger]	24.1	145	4	142	19	153	37.0	84	0.021
+P02226	RecName: Full=Globin CTT-VIIA; Flags: Precursor [Chironomus thummi thummi]	22.7	141	4	142	19	153	33.9	76	0.23
+P97679	RecName: Full=DNA mismatch repair protein Mlh1; AltName: Full=MutL protein homolog 1 [Ratt	46.3	41	4	44	266	305	33.1	74	0.83
+Q9JK91	RecName: Full=DNA mismatch repair protein Mlh1; AltName: Full=MutL protein homolog 1 [Mus 	46.3	41	4	44	266	305	31.2	69	3.3
+A6VIW6	RecName: Full=AMP phosphorylase; Short=AMPpase; AltName: Full=Nucleoside monophosphate pho	31.6	57	48	102	25	76	30.0	66	8.3
+Q6M0E4	RecName: Full=AMP phosphorylase; Short=AMPpase; AltName: Full=Nucleoside monophosphate pho	31.6	57	48	102	25	76	30.0	66	8.7

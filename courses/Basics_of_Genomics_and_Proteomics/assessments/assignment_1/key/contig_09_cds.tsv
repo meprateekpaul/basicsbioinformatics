@@ -1,0 +1,18 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+HP_RS00415	tlpC	2140	4161	-	no	WP_000843374.1	methyl-accepting chemotaxis protein TlpC
+HP_RS00420	rpsI	4317	4706	-	no	WP_001227269.1	30S ribosomal protein S9
+HP_RS00425	rplM	4703	5128	-	no	WP_000167671.1	50S ribosomal protein L13
+HP_RS00430		5441	5629	-	no	WP_001168427.1	DUF5408 family protein
+HP_RS00435		5636	6988	-	no	WP_000061441.1	FAD-dependent oxidoreductase
+HP_RS00440		7042	8415	-	no	WP_001268661.1	SH3 domain-containing C40 family peptidase
+HP_RS00445	rpoD	8436	10478	-	no	WP_161595577.1	RNA polymerase sigma factor RpoD
+HP_RS00450	mtnN	10675	11370	-	no	WP_000250146.1	5'-methylthioadenosine/adenosylhomocysteine nucleosidase
+HP_RS00455	fabD	11381	12310	-	no	WP_001199067.1	ACP S-malonyltransferase
+HP_RS00465		12740	13573	+	no	WP_000788527.1	type II restriction endonuclease
+HP_RS00470		13567	14400	+	no	WP_000233875.1	DNA-methyltransferase
+HP_RS00475	futC1	14420	14860	-	no	WP_010875440.1	alpha-(1,2)-fucosyltransferase FutC1
+HP_RS00480		14857	15324	-	no	WP_000874844.1	O-fucosyltransferase family protein
+HP_RS00485		15423	15953	-	no	WP_001125803.1	hypothetical protein
+HP_RS00490		16026	16970	+	no	WP_000846779.1	D-2-hydroxyacid dehydrogenase
+HP_RS00495		17127	17840	-	no	WP_000725112.1	hypothetical protein
+HP_RS00500	thrC	17945	19405	-	no	WP_001117321.1	threonine synthase

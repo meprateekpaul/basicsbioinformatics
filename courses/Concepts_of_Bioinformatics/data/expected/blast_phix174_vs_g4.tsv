@@ -1,0 +1,12 @@
+query_id	subject_id	identity	aln_length	mismatches	gaps	q_start	q_end	s_start	s_end	evalue	bit_score	subject_title
+NP_040703.1	YP_009497836.1	63.949	552	152	47	9	513	3	554	0.0	723	hypothetical protein (reading frame (A protein)) [Escherichia phage G4]
+NP_040704.1	YP_009497837.1	78.592	341	73	0	1	341	1	341	0.0	582	hypothetical protein (reading frame (A* protein)) [Escherichia phage G4]
+NP_040705.1	YP_009497838.1	55.833	120	53	0	1	120	1	120	5.42e-47	137	hypothetical protein (reading frame (B protein)) [Escherichia phage G4]
+NP_040706.1	YP_009497839.1	59.459	37	15	0	20	56	20	56	1.10e-11	43.5	hypothetical protein (reading frame (K protein)) [Escherichia phage G4]
+NP_040707.1	YP_009497840.1	76.000	75	18	0	1	75	1	75	8.60e-44	127	hypothetical protein (reading frame (C protein)) [Escherichia phage G4]
+NP_040708.1	YP_009497841.1	82.237	152	27	0	1	152	1	152	1.12e-97	268	hypothetical protein (reading frame (D protein)) [Escherichia phage G4]
+NP_040709.1	YP_009497842.1	56.667	90	39	0	1	90	1	90	3.44e-15	55.1	hypothetical protein (reading frame (E protein)) [Escherichia phage G4]
+NP_040710.1	YP_009497843.1	60.870	23	9	0	16	38	3	25	1.23e-07	32.0	hypothetical protein (reading frame (J protein)) [Escherichia phage G4]
+NP_040711.1	YP_009497844.1	66.042	427	145	0	1	427	1	427	0.0	593	hypothetical protein (reading frame (F protein)) [Escherichia phage G4]
+NP_040712.1	YP_009497845.1	39.665	179	102	6	1	175	1	177	1.84e-40	125	hypothetical protein (reading frame (G protein)) [Escherichia phage G4]
+NP_040713.1	YP_009497846.1	68.421	342	89	19	1	328	1	337	4.90e-167	458	hypothetical protein (reading frame (H protein)) [Escherichia phage G4]

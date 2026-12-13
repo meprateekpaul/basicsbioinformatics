@@ -1,0 +1,31 @@
+contig	accession	organism	region_start	region_end	gc_percent	complete_cds_in_region
+contig_01	NC_000964.3	Bacillus subtilis subsp. subtilis str. 168	677497	697496	44.1	18
+contig_02	NC_002516.2	Pseudomonas aeruginosa PAO1	4163587	4183586	66.4	16
+contig_03	NC_003197.2	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	4094671	4114670	53.0	12
+contig_04	NC_000962.3	Mycobacterium tuberculosis H37Rv	3569714	3589713	67.1	16
+contig_05	NC_002505.1	Vibrio cholerae O1 biovar El Tor str. N16961	1813726	1833725	48.5	20
+contig_06	NC_003210.1	Listeria monocytogenes EGD-e	2362999	2382998	37.9	23
+contig_07	NC_007795.1	Staphylococcus aureus subsp. aureus NCTC 8325	504937	524936	33.6	17
+contig_08	NC_003098.1	Streptococcus pneumoniae R6	89819	109818	39.9	20
+contig_09	NC_000915.1	Helicobacter pylori 26695	84517	104516	39.2	17
+contig_10	NC_002163.1	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819	801089	821088	29.7	20
+contig_11	NC_000907.1	Haemophilus influenzae Rd KW20	329927	349926	37.9	21
+contig_12	NC_003888.3	Streptomyces coelicolor A3(2)	4044079	4064078	71.0	14
+contig_13	NC_002947.4	Pseudomonas putida KT2440	3673268	3693267	62.8	23
+contig_14	NC_003112.2	Neisseria meningitidis MC58	1609047	1629046	52.2	17
+contig_15	NC_002929.2	Bordetella pertussis Tohama I	2581059	2601058	65.7	19
+contig_16	NC_004663.1	Bacteroides thetaiotaomicron VPI-5482	164008	184007	44.0	16
+contig_17	NC_003030.1	Clostridium acetobutylicum ATCC 824	468784	488783	29.5	17
+contig_18	NC_002737.2	Streptococcus pyogenes M1 GAS	210728	230727	39.5	20
+contig_19	NC_004668.1	Enterococcus faecalis V583	2918574	2938573	37.6	22
+contig_20	NC_003902.1	Xanthomonas campestris pv. campestris str. ATCC 33913	1940005	1960004	66.7	17
+contig_21	NC_003047.1	Sinorhizobium meliloti 1021	3517545	3537544	64.6	18
+contig_22	NC_000918.1	Aquifex aeolicus VF5	372290	392289	44.6	20
+contig_23	NC_000853.1	Thermotoga maritima MSB8	959509	979508	43.8	18
+contig_24	NC_005085.1	Chromobacterium violaceum ATCC 12472	525799	545798	66.2	18
+contig_25	NC_002971.4	Coxiella burnetii RSA 493	1413394	1433393	43.4	19
+contig_26	NC_003143.1	Yersinia pestis CO92	2808451	2828450	45.5	18
+contig_27	NC_004347.2	Shewanella oneidensis MR-1	1109442	1129441	44.1	14
+contig_28	NC_002942.5	Legionella pneumophila subsp. pneumophila str. Philadelphia 1	929466	949465	39.5	21
+contig_29	NC_003228.3	Bacteroides fragilis NCTC 9343	3217560	3237559	48.2	16
+contig_30	NC_004557.1	Clostridium tetani E88	1821263	1841262	28.6	23

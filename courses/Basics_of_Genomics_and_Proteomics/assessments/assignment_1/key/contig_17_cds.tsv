@@ -1,0 +1,18 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+CA_RS02270		903	1160	+	no	WP_010963727.1	hypothetical protein
+CA_RS02275		1182	2732	+	no	WP_010963728.1	DUF6382 and FHA domain-containing protein
+CA_RS02280		2743	3522	+	no	WP_010963729.1	PP2C family protein-serine/threonine phosphatase
+CA_RS02285	essC	3548	8122	+	no	WP_010963730.1	type VII secretion protein EssC
+CA_RS02290		8132	8386	+	no	WP_010963731.1	ubiquitin family protein
+CA_RS02295		8401	8670	+	no	WP_010963732.1	WXG100 family type VII secretion target
+CA_RS02300		8743	9045	+	no	WP_010963733.1	WXG100 family type VII secretion target
+CA_RS02305		9173	10309	+	no	WP_010963734.1	tetratricopeptide repeat protein
+CA_RS02310		10296	10601	+	no	WP_010963735.1	WXG100 family type VII secretion target
+CA_RS02315		11132	12112	+	no	WP_010963736.1	hypothetical protein
+CA_RS02320		12333	13643	+	no	WP_010963737.1	tetratricopeptide repeat protein
+CA_RS02325		13667	14797	+	no	WP_010963738.1	tetratricopeptide repeat protein
+CA_RS02330		14996	15334	+	no	WP_010963739.1	arsenate reductase family protein
+CA_RS02335		15413	16063	-	no	WP_010963740.1	HAD family hydrolase
+CA_RS02340		16230	17345	+	no	WP_010963741.1	hypothetical protein
+CA_RS02350		17543	18373	+	no	WP_010963742.1	CPBP family intramembrane glutamic endopeptidase
+CA_RS02355		18431	18979	-	no	WP_010963743.1	ECF transporter S component

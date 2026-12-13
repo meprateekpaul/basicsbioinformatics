@@ -1,0 +1,17 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+BF9343_RS13220		1430	2764	-	no	WP_010993128.1	transglutaminase-like domain-containing protein
+BF9343_RS13225		2796	3947	-	no	WP_041926235.1	dipeptide epimerase
+BF9343_RS13230		3961	5163	-	no	WP_010993130.1	C40 family peptidase
+BF9343_RS13235		5922	7241	+	no	WP_005798509.1	YihY/virulence factor BrkB family protein
+BF9343_RS13240		7486	8025	-	no	WP_010993131.1	nitroreductase family protein
+BF9343_RS13245		8056	8658	-	no	WP_005788568.1	riboflavin synthase
+BF9343_RS13250	phoU	9056	9745	-	no	WP_005788573.1	phosphate signaling complex protein PhoU
+BF9343_RS13255	pstB	9821	10582	-	no	WP_005788575.1	phosphate ABC transporter ATP-binding protein PstB
+BF9343_RS13260	pstA	10618	11493	-	no	WP_005788578.1	phosphate ABC transporter permease PstA
+BF9343_RS13265	pstC	11495	12691	-	no	WP_005788582.1	phosphate ABC transporter permease subunit PstC
+BF9343_RS13270		13015	13827	+	no	WP_005803239.1	PstS family phosphate ABC transporter substrate-binding protein
+BF9343_RS13275		13898	15637	+	no	WP_005798520.1	glutamine--tRNA ligase/YqeY domain fusion protein
+BF9343_RS13280		15736	17172	+	no	WP_005788591.1	tetratricopeptide repeat protein
+BF9343_RS13285		17306	17947	+	no	WP_005788593.1	DedA family protein
+BF9343_RS13290		18310	18927	+	no	WP_010993132.1	DUF4840 domain-containing protein
+BF9343_RS13295	tpx	19075	19575	-	no	WP_005788597.1	thiol peroxidase
