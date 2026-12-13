@@ -1,0 +1,24 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+CTC_RS08850		437	1417	-	no	WP_011099903.1	SDR family oxidoreductase
+CTC_RS08855		1450	2433	-	no	WP_035125067.1	PseG/SpsG family protein
+CTC_RS08860		2486	3229	-	no	WP_011099905.1	cytidylyltransferase domain-containing protein
+CTC_RS08865		3289	4344	-	no	WP_011099906.1	N-acetylneuraminate synthase family protein
+CTC_RS08870	pseB	4366	5370	-	no	WP_011099907.1	UDP-N-acetylglucosamine 4,6-dehydratase (inverting)
+CTC_RS08875		5386	5715	-	no	WP_011099908.1	DUF8042 domain-containing protein
+CTC_RS08880		5715	7517	-	no	WP_011099909.1	motility associated factor glycosyltransferase family protein
+CTC_RS08885		7705	8532	-	no	WP_011099910.1	flagellin N-terminal helical domain-containing protein
+CTC_RS08890	fliT	9035	9367	-	no	WP_011099911.1	flagellar protein FliT
+CTC_RS08895	fliD	9387	11057	-	no	WP_011099912.1	flagellar filament capping protein FliD
+CTC_RS08900	fliS	11080	11466	-	no	WP_011099913.1	flagellar export chaperone FliS
+CTC_RS08905		11481	11765	-	no	WP_035125065.1	hypothetical protein
+CTC_RS14565		11784	12164	-	no	WP_035125063.1	flagellar protein FlaG
+CTC_RS08915	csrA	12192	12404	-	no	WP_035125060.1	carbon storage regulator CsrA
+CTC_RS08920	fliW	12398	12835	-	no	WP_035109452.1	flagellar assembly protein FliW
+CTC_RS08925	flgL	13157	14107	-	no	WP_011099916.1	flagellar hook-associated protein FlgL
+CTC_RS08930	flgK	14120	15859	-	no	WP_011099917.1	flagellar hook-associated protein FlgK
+CTC_RS08935		15892	16299	-	no	WP_011099918.1	flagellar protein FlgN
+CTC_RS08940	flgM	16318	16602	-	no	WP_078688060.1	flagellar biosynthesis anti-sigma factor FlgM
+CTC_RS08945	fliY	16741	17979	-	no	WP_035125056.1	flagellar motor switch phosphatase FliY
+CTC_RS08950	fliM	17972	18970	-	no	WP_011099920.1	flagellar motor switch protein FliM
+CTC_RS08955		18987	19391	-	no	WP_011099921.1	chemotaxis protein CheW
+CTC_RS08960		19461	19820	-	no	WP_011099922.1	response regulator

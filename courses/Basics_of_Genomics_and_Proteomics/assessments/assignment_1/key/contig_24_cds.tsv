@@ -1,0 +1,19 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+CV_RS02455		329	538	+	no	WP_011134052.1	hypothetical protein
+CV_RS02460		535	846	+	no	WP_011134053.1	cell division protein ZapA
+CV_RS02465		1074	1685	+	no	WP_011134054.1	5-formyltetrahydrofolate cyclo-ligase
+CV_RS02470		1682	2011	+	no	WP_011134055.1	DUF1294 domain-containing protein
+CV_RS23905		2008	2172	-	no	WP_011134056.1	hypothetical protein
+CV_RS02475		2295	2768	+	no	WP_043595337.1	EVE domain-containing protein
+CV_RS02480		2801	3610	+	no	WP_011134058.1	sulfite exporter TauE/SafE family protein
+CV_RS02485		3813	4202	+	no	WP_147296168.1	hypothetical protein
+CV_RS02490	leuS	4365	6983	+	no	WP_011134060.1	leucine--tRNA ligase
+CV_RS02495		7065	7619	+	no	WP_011134061.1	LPS-assembly lipoprotein LptE
+CV_RS02500	holA	7600	8604	+	no	WP_011134062.1	DNA polymerase III subunit delta
+CV_RS02505		8650	9825	-	no	WP_011134063.1	MFS transporter
+CV_RS02510		9959	10858	+	no	WP_218567043.1	LysR family transcriptional regulator
+CV_RS02515		10855	11304	+	no	WP_011134065.1	HIT family protein
+CV_RS02520		11571	12848	+	no	WP_011134066.1	MFS transporter
+CV_RS02525		13478	15607	+	no	WP_011134068.1	type I secretion system permease/ATPase
+CV_RS02530		15614	17035	+	no	WP_011134069.1	HlyD family type I secretion periplasmic adaptor subunit
+CV_RS02535		17037	18287	+	no	WP_011134070.1	glycosyltransferase family 4 protein

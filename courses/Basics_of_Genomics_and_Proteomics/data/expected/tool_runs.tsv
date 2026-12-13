@@ -1,0 +1,23 @@
+tool	version	command	output	date
+infoseq	EMBOSS 6.6.0.0	infoseq -sequence data/genomes/lambda_NC_001416.fasta -outfile data/expected/emboss_infoseq_lambda.txt -auto	expected/emboss_infoseq_lambda.txt	2026-12-11
+geecee	EMBOSS 6.6.0.0	geecee -sequence data/genomes/lambda_NC_001416.fasta -outfile data/expected/emboss_geecee_lambda.txt -auto	expected/emboss_geecee_lambda.txt	2026-12-11
+compseq	EMBOSS 6.6.0.0	compseq -sequence data/genomes/lambda_NC_001416.fasta -word 2 -outfile data/expected/emboss_compseq_lambda_word2.txt -auto	expected/emboss_compseq_lambda_word2.txt	2026-12-11
+etandem	EMBOSS 6.6.0.0	etandem -sequence data/genomes/lambda_NC_001416.fasta -minrepeat 6 -maxrepeat 60 -threshold 20 -outfile data/expected/emboss_etandem_lambda.txt -auto	expected/emboss_etandem_lambda.txt	2026-12-11
+einverted	EMBOSS 6.6.0.0	einverted -sequence data/genomes/lambda_NC_001416.fasta -gap 12 -threshold 50 -match 3 -mismatch -4 -outfile data/expected/emboss_einverted_lambda.txt -outseq -auto	expected/emboss_einverted_lambda.txt	2026-12-11
+getorf	EMBOSS 6.6.0.0	getorf -sequence data/genomes/lambda_NC_001416.fasta -minsize {90,300,600} -find 1 -table 0 -outseq out.fa	expected/getorf_lambda_counts.tsv	2026-12-11
+glimmer3	GLIMMER 3.02	long-orfs -n -t 1.15 <seq> lambda.longorfs; extract -t <seq> lambda.longorfs > lambda.train; build-icm -r lambda.icm < lambda.train; glimmer3 -o50 -g110 -t30 <seq> lambda.icm lambda	expected/glimmer3_lambda.predict	2026-12-11
+glimmer3	GLIMMER 3.02	long-orfs -n -t 1.15 <seq> ecoli_k12.longorfs; extract -t <seq> ecoli_k12.longorfs > ecoli_k12.train; build-icm -r ecoli_k12.icm < ecoli_k12.train; glimmer3 -o50 -g110 -t30 <seq> ecoli_k12.icm ecoli_k12	expected/glimmer3_ecoli_k12.predict	2026-12-11
+glimmer3	GLIMMER 3.02	long-orfs -n -t 1.15 <seq> ecoli_o157.longorfs; extract -t <seq> ecoli_o157.longorfs > ecoli_o157.train; build-icm -r ecoli_o157.icm < ecoli_o157.train; glimmer3 -o50 -g110 -t30 <seq> ecoli_o157.icm ecoli_o157	work dir only (not distributed): glimmer3_ecoli_o157.predict	2026-12-11
+glimmer3	GLIMMER 3.02	whole-genome run on NC_002695.2 (as for K-12), predictions inside the contig kept	expected/glimmer3_o157_lee_contig.predict	2026-12-11
+prodigal	Prodigal V2.6.3: February, 2016	prodigal -i lambda.fasta -p meta -f gff -o prodigal_lambda.gff -q	expected/prodigal_lambda.gff	2026-12-11
+prodigal	Prodigal V2.6.3: February, 2016	prodigal -i NC_000913.3.fasta -f gff -o prodigal_k12.gff -q (GFF reduced to a table)	expected/prodigal_ecoli_k12.tsv	2026-12-11
+prodigal	Prodigal V2.6.3: February, 2016	prodigal -i data/contigs/o157_lee_contig_20kb.fasta -p meta -f gff -q	expected/prodigal_o157_lee_contig.gff	2026-12-11
+blastp	blastp: 2.17.0+	makeblastdb -in swissprot_subset_salmonella_bsubtilis.fasta -dbtype prot -out sp_subset -parse_seqids; blastp -query ecoli_k12_region_predicted_proteins.fasta -db sp_subset -evalue 1e-5 -max_target_seqs 5 -outfmt '6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qcovs'	expected/blastp_k12_region_vs_swissprot_subset.tsv	2026-12-11
+blastp	blastp: 2.17.0+	blastp -query k12.faa -db o157 -evalue 1e-5 -max_target_seqs 5 -outfmt '6 ... qlen slen qcovs'; best hit per query (highest bitscore) kept	expected/blastp_k12_vs_o157_besthits.tsv	2026-12-11
+blastp	blastp: 2.17.0+	blastp -query o157.faa -db k12 -evalue 1e-5 -max_target_seqs 5 -outfmt '6 ... qlen slen qcovs'; best hit per query (highest bitscore) kept	expected/blastp_o157_vs_k12_besthits.tsv	2026-12-11
+blastp	blastp: 2.17.0+	blastp -query mgen.faa -db mpneu -evalue 1e-5 -max_target_seqs 5 -outfmt '6 ... qlen slen qcovs'; best hit per query (highest bitscore) kept	expected/blastp_mgen_vs_mpneu_besthits.tsv	2026-12-11
+blastp	blastp: 2.17.0+	blastp -query mpneu.faa -db mgen -evalue 1e-5 -max_target_seqs 5 -outfmt '6 ... qlen slen qcovs'; best hit per query (highest bitscore) kept	expected/blastp_mpneu_vs_mgen_besthits.tsv	2026-12-11
+blastn	blastn: 2.17.0+	blastn -query NC_000913.3.fasta -subject NC_002695.2.fasta -evalue 1e-50 -outfmt '6 qstart qend sstart send pident length evalue bitscore'; alignments >= 1000 bp kept	expected/blastn_k12_vs_o157_genome.tsv	2026-12-11
+limma	limma 3.68.5 on R version 4.5.3 (2026-03-11)	Rscript limma.R (lmFit, eBayes, topTable BH) GDS5163: 'genotype/variation:Hpx- mutant' vs 'genotype/variation:wild type'	expected/limma_GDS5163_hpx_vs_wt.tsv	2026-12-11
+limma	limma 3.68.5 on R version 4.5.3 (2026-03-11)	Rscript limma.R (lmFit, eBayes, topTable BH) GDS2427: 'other:derepression' vs 'other:full repression'	expected/limma_GDS2427_argR_vs_wt.tsv	2026-12-11
+clustalo	Clustal Omega 1.2.4	clustalo -i data/msa/dnak_orthologs.fasta --outfmt=clu -o out.aln	expected/clustalo_dnak_orthologs.aln	2026-12-12

@@ -1,0 +1,15 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+SC_RS20460		920	1903	+	no	WP_011029154.1	helix-turn-helix transcriptional regulator
+SC_RS20465		1866	2903	-	no	WP_030872048.1	helix-turn-helix transcriptional regulator
+SC_RS20470		3060	4178	-	no	WP_003975272.1	sugar ABC transporter substrate-binding protein
+SC_RS20475		4382	4837	-	no	WP_003975271.1	heat shock protein transcriptional repressor HspR
+SC_RS20480	dnaJ	4843	6042	-	no	WP_003975270.1	molecular chaperone DnaJ
+SC_RS20485	grpE	6085	6762	-	no	WP_003975269.1	nucleotide exchange factor GrpE
+SC_RS20490	dnaK	6759	8615	-	no	WP_003975268.1	molecular chaperone DnaK
+SC_RS20495		8711	9946	-	no	WP_011029155.1	MraY family glycosyltransferase
+SC_RS20500		10190	12472	+	no	WP_011029156.1	(Fe-S)-binding protein
+SC_RS20505		12607	13908	+	no	WP_011029157.1	FG-GAP repeat domain-containing protein
+SC_RS20510		14027	15259	+	no	WP_003975264.1	FG-GAP-like repeat-containing protein
+SC_RS20515		15337	16389	+	no	WP_011029158.1	Yip1 family protein
+SC_RS20520		16469	16966	-	no	WP_003975262.1	phosphoribosyltransferase
+SC_RS20525	dcd	17001	17576	-	no	WP_003975261.1	dCTP deaminase

@@ -1,0 +1,19 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+TM_RS04825		740	1768	+	no	WP_004080618.1	hypothetical protein
+TM_RS04830		1824	3092	-	no	WP_004080617.1	PhoPQ-activated pathogenicity-related family protein
+TM_RS04835		3181	4131	+	no	WP_004080616.1	LVIVD repeat-containing protein
+TM_RS04840		4088	4741	-	no	WP_004080615.1	DUF429 domain-containing protein
+TM_RS04845		4811	5464	+	no	WP_004080614.1	radical SAM protein
+TM_RS04850		5470	6468	-	no	WP_004080613.1	LacI family DNA-binding transcriptional regulator
+TM_RS04855		6685	8205	-	no	WP_004080612.1	DUF5605 domain-containing protein
+TM_RS04860		8253	9566	-	no	WP_228378893.1	L-fucose/L-arabinose isomerase family protein
+TM_RS04865	glpK	9684	11162	-	no	WP_004080610.1	glycerol kinase GlpK
+TM_RS04870		11164	12099	-	no	WP_004080609.1	transketolase family protein
+TM_RS04875		12096	12956	-	no	WP_004080608.1	transketolase
+TM_RS04880		12964	13959	-	no	WP_004080607.1	ABC transporter permease
+TM_RS04885		13967	15538	-	no	WP_004080606.1	sugar ABC transporter ATP-binding protein
+TM_RS04890		15540	16193	-	no	WP_004080605.1	DUF2291 domain-containing protein
+TM_RS04895		16267	17238	-	no	WP_004080604.1	D-ribose ABC transporter substrate-binding protein
+TM_RS04900	rbsD	17296	17703	-	no	WP_004080603.1	D-ribose pyranase
+TM_RS04905	rbsK	17716	18606	-	no	WP_004080602.1	ribokinase
+TM_RS04910		18841	19404	+	no	WP_004080601.1	LemA family protein

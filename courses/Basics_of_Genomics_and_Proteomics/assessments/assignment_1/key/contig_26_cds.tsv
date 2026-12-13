@@ -1,0 +1,19 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+YPO_RS13495		831	2321	-	no	WP_002210222.1	sugar ABC transporter ATP-binding protein
+YPO_RS13500		2361	3278	-	no	WP_002210223.1	substrate-binding domain-containing protein
+YPO_RS13505		3453	4520	-	no	WP_002210224.1	erythritol/L-threitol dehydrogenase
+YPO_RS13510		5262	5930	-	no	WP_002210225.1	NleF caspase inhibitor
+YPO_RS13515		6126	6668	-	no	WP_002210227.1	NleF caspase inhibitor
+YPO_RS13520		6906	7844	-	no	WP_002210228.1	cation diffusion facilitator family transporter
+YPO_RS13525	ompX	8160	8684	-	no	WP_002210229.1	outer membrane protein OmpX
+YPO_RS13530	rhtA	9089	9976	+	no	WP_002213809.1	threonine/homoserine exporter RhtA
+YPO_RS13535		9992	10489	+	no	WP_002210231.1	GNAT family N-acetyltransferase
+YPO_RS13540	tam	10512	11288	+	no	WP_002210232.1	trans-aconitate 2-methyltransferase
+YPO_RS13545	dps	11545	12048	+	no	WP_002210233.1	DNA starvation/stationary phase protection protein Dps
+YPO_RS13550		12368	13495	+	no	WP_002210234.1	YdcF family protein
+YPO_RS13555	glnH	14065	14808	+	no	WP_002210235.1	glutamine ABC transporter substrate-binding protein GlnH
+YPO_RS13560	glnP	14843	15499	+	no	WP_002210236.1	glutamine ABC transporter permease GlnP
+YPO_RS13565	glnQ	15496	16218	+	no	WP_002210237.1	glutamine ABC transporter ATP-binding protein GlnQ
+YPO_RS13570		16458	17756	-	no	WP_002210238.1	methyl-accepting chemotaxis protein
+YPO_RS13575	istA	17815	18837	+	no	WP_000255944.1	IS21-like element IS100 family transposase
+YPO_RS13580	istB	18834	19616	+	no	WP_001317493.1	IS21-like element IS100kyp family helper ATPase IstB

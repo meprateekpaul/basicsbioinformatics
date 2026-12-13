@@ -1,0 +1,20 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+CBU_1458a		294	440	-	no	YP_002333007.1	hypothetical protein
+CBU_1459		538	918	+	no	NP_820442.1	hypothetical protein
+CBU_1460		966	1751	-	no	NP_820443.1	hypothetical protein
+CBU_1462a		4572	4736	-	no	YP_002333008.1	hypothetical protein
+CBU_1463		5097	5294	-	no	NP_820446.1	hypothetical protein
+CBU_1464	hupB	5297	5581	-	no	NP_820447.1	DNA-binding protein HU
+CBU_1465		5886	6344	+	no	NP_820448.1	hypothetical protein
+CBU_1466		6349	6690	+	no	NP_820449.1	hypothetical protein
+CBU_1467	tldD	6667	8100	-	no	NP_820450.1	microcin-processing peptidase 2 TldD
+CBU_1468		8171	11632	-	no	NP_820451.2	hypothetical protein
+CBU_1469	mreD	11632	12120	-	no	NP_820452.1	rod shape-determining protein
+CBU_1470	mreC	12126	13004	-	no	NP_820453.1	rod shape-determining protein
+CBU_1471	mreB	13087	14133	-	no	NP_820454.2	rod shape-determining protein
+CBU_1472		14347	14547	+	no	NP_820455.1	hypothetical protein
+CBU_1473	gatC	14695	14994	+	no	NP_820456.1	aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit C
+CBU_1474	gatA	14998	16449	+	no	NP_820457.1	aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit A
+CBU_1475	gatB	16454	17887	+	no	NP_820458.1	aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+CBU_1476	oxyR	18031	18966	-	no	NP_820459.1	hydrogen peroxide-inducible genes activator
+CBU_1477		19094	19633	+	no	NP_820460.1	peroxiredoxin

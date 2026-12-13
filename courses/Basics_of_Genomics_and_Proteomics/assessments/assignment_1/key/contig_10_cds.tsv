@@ -1,0 +1,21 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+Cj0855	folD	257	1105	+	no	YP_002344262.1	bifunctional 5,10-methylene-tetrahydrofolate dehydrogenase/ 5,10-methylene-tetrahydrofolate cyclohydrolase
+Cj0856	lepP	1115	1963	+	no	YP_002344263.1	signal peptidase I
+Cj0857c	moeA	1985	3145	-	no	YP_002344264.1	molybdopterin biosynthesis protein
+Cj0858c	murA	3142	4398	-	no	YP_002344265.1	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+Cj0859c		4464	4892	-	no	YP_002344266.1	hypothetical protein
+Cj0860		4987	5859	+	no	YP_002344267.1	integral membrane protein
+Cj0861c	pabA	5846	6412	-	no	YP_002344268.1	para-aminobenzoate synthase glutamine amidotransferase subunit II
+Cj0862c	pabB	6409	8193	-	no	YP_002344269.1	para-aminobenzoate synthase subunit I
+Cj0863c	xerD	8183	9247	-	no	YP_002344270.1	DNA recombinase
+Cj0864		9875	10234	+	no	YP_002344271.1	periplasmic protein
+Cj0865	dsbB	10231	11031	+	no	YP_002344272.1	protein-disulfide oxidoreductase
+Cj0872	dsbA	12587	13228	+	no	YP_002344273.1	hypothetical protein
+Cj0877c		14344	14436	-	no	YP_002344277.1	hypothetical protein
+Cj0878		14457	14603	+	no	YP_002344278.1	hypothetical protein
+Cj0879c		14581	15213	-	no	YP_002344279.1	periplasmic protein
+Cj0880c		15210	15452	-	no	YP_002344280.1	hypothetical protein
+Cj0881c		15436	16482	-	no	YP_002344281.1	hypothetical protein
+Cj0882c	flhA	16491	18665	-	no	YP_002344282.1	flagellar biosynthesis protein FlhA
+Cj0883c		18652	19062	-	no	YP_002344283.1	transcriptional regulator
+Cj0884	rpsO	19237	19509	+	no	YP_002344284.1	30S ribosomal protein S15

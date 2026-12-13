@@ -1,0 +1,21 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+SPY_RS01150		892	2175	+	no	WP_010921869.1	GHKL domain-containing protein
+SPY_RS01155		2179	2919	+	no	WP_002986100.1	response regulator transcription factor
+SPY_RS01160	rnpA	3459	3818	+	no	WP_002992035.1	ribonuclease P protein component
+SPY_RS01165		3784	4611	+	no	WP_010921871.1	YidC/Oxa1 family membrane protein insertase
+SPY_RS01170	jag	4623	5537	+	no	WP_010921872.1	RNA-binding cell elongation regulator Jag/EloR
+SPY_RS01175	rpmH	5852	5986	+	no	WP_002885866.1	50S ribosomal protein L34
+SPY_RS01180		6260	6964	+	no	WP_010921873.1	N-acetylmannosamine-6-phosphate 2-epimerase
+SPY_RS01185		7013	8332	+	no	WP_010921874.1	ABC transporter substrate-binding protein
+SPY_RS01190		8435	9322	+	no	WP_003052879.1	carbohydrate ABC transporter permease
+SPY_RS01195		9335	10165	+	no	WP_009880516.1	carbohydrate ABC transporter permease
+SPY_RS01200		10322	10984	+	no	WP_010921876.1	DUF624 domain-containing protein
+SPY_RS01205		10996	11910	+	no	WP_010921877.1	dihydrodipicolinate synthase family protein
+SPY_RS01210		11932	12870	+	no	WP_010921878.1	ROK family protein
+SPY_RS01215		12981	13811	-	no	WP_010921879.1	MurR/RpiR family transcriptional regulator
+SPY_RS01220		14096	14887	+	no	WP_015055911.1	TatD family hydrolase
+SPY_RS01225	rnmV	14859	15449	+	no	WP_011285382.1	ribonuclease M5
+SPY_RS01230	rsmA	15563	16435	+	no	WP_002991156.1	16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))- dimethyltransferase RsmA
+SPY_RS01235	rsgA	16859	17731	+	no	WP_010921881.1	ribosome small subunit-dependent GTPase A
+SPY_RS01240	rpe	17741	18403	+	no	WP_002992061.1	ribulose-phosphate 3-epimerase
+SPY_RS01245		18396	19028	+	no	WP_010921882.1	thiamine diphosphokinase

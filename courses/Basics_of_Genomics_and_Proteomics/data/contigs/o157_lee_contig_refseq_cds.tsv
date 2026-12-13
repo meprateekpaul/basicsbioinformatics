@@ -1,0 +1,19 @@
+locus_tag	gene	type	start	end	strand	length_bp	pseudo	protein_id	product
+ECs_4547		CDS	397	1935	+	1539	no	NP_312574.1	ISEc8 transposase
+ECs_4550	espF	CDS	2800	3546	-	747	no	NP_312577.1	T3SS secreted effector EspF
+ECs_4551	escG	CDS	3631	3909	-	279	no	NP_312578.1	T3SS component EscG
+ECs_4552	escF	CDS	3915	4136	-	222	no	NP_312579.1	T3SS structure protein EscF
+ECs_4553	cesD	CDS	4172	4579	-	408	no	NP_312580.1	T3SS chaperone CesD2
+ECs_4554	espB	CDS	4586	5524	-	939	no	NP_312581.1	T3SS translocator EspB
+ECs_4555	espD	CDS	5545	6669	-	1125	no	NP_312582.1	T3SS translocator EspD
+ECs_4556	espA	CDS	6682	7260	-	579	no	NP_312583.1	T3SS translocator EspA
+ECs_4557	sepL	CDS	7319	8374	-	1056	no	NP_312584.1	T3SS secretion switching protein SepL
+ECs_4558	escD	CDS	8517	9737	+	1221	no	NP_312585.1	T3SS structure protein EscD
+ECs_4559	eae	CDS	10001	12805	-	2805	no	NP_312586.1	T3SS intimin
+ECs_4560	cesT	CDS	12865	13335	-	471	no	NP_312587.1	T3SS chaperone CesT
+ECs_4561	tir	CDS	13473	15149	-	1677	no	NP_312588.1	T3SS translocated intimin receptor Tir
+ECs_4562	map	CDS	15573	16184	-	612	no	NP_312589.1	T3SS secreted effector Map
+ECs_4563	cesF	CDS	16450	16833	+	384	no	NP_312590.1	T3SS chaperone CesF
+ECs_4564	espH	CDS	17031	17537	-	507	no	NP_312591.1	T3SS secreted effector EspH
+ECs_4565	sepQ	CDS	17568	18485	-	918	no	NP_312592.1	T3SS structure protein SepQ
+ECs_4567		CDS	18857	19177	-	321	no	NP_312594.2	T3SS component

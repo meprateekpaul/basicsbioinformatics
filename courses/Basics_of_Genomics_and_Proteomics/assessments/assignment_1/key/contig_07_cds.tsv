@@ -1,0 +1,18 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+SAOUHSC_00505		290	2746	+	no	YP_499078.1	endopeptidase
+SAOUHSC_00507		3231	4595	+	no	YP_499080.2	DNA repair protein RadA
+SAOUHSC_00508		4638	5693	+	no	YP_499081.1	hypothetical protein
+SAOUHSC_00509	gltX	6250	7704	+	no	YP_499082.1	glutamyl-tRNA synthetase
+SAOUHSC_00510		8127	8774	+	no	YP_499083.1	serine acetyltransferase
+SAOUHSC_00511	cysS	8758	10158	+	no	YP_499084.1	cysteinyl-tRNA synthetase
+SAOUHSC_00512		10151	10555	+	no	YP_499085.1	hypothetical protein
+SAOUHSC_00513		10563	11309	+	no	YP_499086.1	23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB
+SAOUHSC_00514		11309	11833	+	no	YP_499087.1	hypothetical protein
+SAOUHSC_00515		11914	12483	+	no	YP_499088.1	hypothetical protein
+SAOUHSC_00516	secE	12797	12979	+	no	YP_499089.2	preprotein translocase subunit SecE
+SAOUHSC_00517		12992	13540	+	no	YP_499090.1	transcription antitermination protein
+SAOUHSC_00518	rplK	13721	14143	+	no	YP_499091.1	50S ribosomal protein L11
+SAOUHSC_00519	rplA	14351	15043	+	no	YP_499092.1	50S ribosomal protein L1
+SAOUHSC_00520	rplJ	15315	15815	+	no	YP_499093.1	50S ribosomal protein L10
+SAOUHSC_00521	rplL	15858	16226	+	no	YP_499094.1	50S ribosomal protein L7/L12
+SAOUHSC_00523		16401	17009	+	no	YP_499095.1	hypothetical protein

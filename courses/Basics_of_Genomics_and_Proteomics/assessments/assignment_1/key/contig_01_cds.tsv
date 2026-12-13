@@ -1,0 +1,19 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+BSU_06240	bdhA	415	1455	-	no	NP_388505.1	acetoin reductase/2,3-butanediol dehydrogenase
+BSU_06250	walM	1894	2265	+	no	NP_388506.1	protein involved in cell wall metabolism
+BSU_06260	ydjN	2331	3377	+	no	NP_388507.1	hypothetical protein
+BSU_06269	ydzJ	3411	3569	-	no	YP_003097689.1	hypothetical protein
+BSU_06270	ydjO	3759	3968	-	no	NP_388508.1	hypothetical protein
+BSU_06280	ydjP	4051	4866	-	no	NP_388509.1	putative aminoacrylate hydrolase
+BSU_06290	yeaA	4879	5868	-	no	NP_388510.1	hypothetical protein
+BSU_06300	cotA	5966	7507	-	no	NP_388511.1	outer spore coat copper-dependent promiscuous laccase
+BSU_06310	gabP	7659	9068	-	no	NP_388512.2	gamma-aminobutyrate (GABA) permease; proline permease
+BSU_06319	ydzX	9106	9393	-	no	YP_003097690.1	hypothetical protein
+BSU_06320	mneS	9466	10338	+	no	NP_388513.1	secondary Mn(II) exporter, promiscuous
+BSU_06330	yeaC	10688	11650	+	no	NP_388514.2	putative MoxR-like ATPase
+BSU_06340	yeaD	11650	12846	+	no	NP_388515.2	hypothetical protein
+BSU_06350	yebA	12868	15081	+	no	NP_388516.2	hypothetical protein
+BSU_06360	guaA	15244	16785	+	no	NP_388517.2	GMP synthetase
+BSU_06370	pbuG	17166	18488	+	no	NP_388518.1	hypoxanthine/guanine permease
+BSU_06380	yebC	18699	19502	+	no	NP_388519.2	putative integral inner membrane protein
+BSU_06390	yebD	19661	19828	+	no	NP_388520.3	hypothetical protein

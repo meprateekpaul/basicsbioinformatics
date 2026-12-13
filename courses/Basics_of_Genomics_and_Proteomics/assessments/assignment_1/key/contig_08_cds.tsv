@@ -1,0 +1,21 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+SPR_RS00460		113	1588	+	no	WP_000800407.1	ABC transporter substrate-binding protein
+SPR_RS00465	trhO	1860	2846	+	no	WP_001030031.1	oxygen-dependent tRNA uridine(34) hydroxylase TrhO
+SPR_RS00470		2968	3828	+	no	WP_001140349.1	DUF4299 family protein
+SPR_RS00475		3900	4964	-	no	WP_000808449.1	DUF6574 domain-containing protein
+SPR_RS00480		5027	5938	-	no	WP_001233696.1	DUF4097 domain-containing protein
+SPR_RS00485		5931	6524	-	no	WP_000198679.1	DUF1700 domain-containing protein
+SPR_RS00490		6511	6837	-	no	WP_000273864.1	PadR family transcriptional regulator
+SPR_RS00495		6976	8142	-	no	WP_000744894.1	CynX/NimT family MFS transporter
+SPR_RS00500		8200	9357	+	no	WP_000096185.1	glycosyltransferase family 2 protein
+SPR_RS00505		9399	11249	+	no	WP_001035701.1	polysaccharide biosynthesis protein
+SPR_RS10540		11335	11595	-	no	WP_000693195.1	hypothetical protein
+SPR_RS00515		11645	12277	-	no	WP_000200897.1	HAD family hydrolase
+SPR_RS00520	sdaAA	12299	13171	-	no	WP_000500038.1	L-serine ammonia-lyase, iron-sulfur-dependent, subunit alpha
+SPR_RS00525	sdaAB	13180	13851	-	no	WP_000838912.1	L-serine ammonia-lyase, iron-sulfur-dependent subunit beta
+SPR_RS00530		14093	14596	+	no	WP_000836441.1	LysM peptidoglycan-binding domain-containing protein
+SPR_RS00535		14648	14973	-	yes		DNA-binding protein
+SPR_RS00540		15424	15672	+	no	WP_000227119.1	lactococcin 972 family bacteriocin
+SPR_RS00545		15727	17835	+	no	WP_000723959.1	bacteriocin-associated integral membrane family protein
+SPR_RS00550		17832	18473	+	no	WP_000571330.1	ABC transporter ATP-binding protein
+SPR_RS00555		18679	19485	+	no	WP_001038474.1	ABC transporter substrate-binding protein

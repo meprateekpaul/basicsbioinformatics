@@ -1,0 +1,21 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+VC_RS08130		133	1716	+	no	WP_000173177.1	ABC transporter substrate-binding protein
+VC_RS08135		1716	2678	+	no	WP_000498495.1	ABC transporter permease
+VC_RS08140	sapC	2665	3552	+	no	WP_000947601.1	putrescine export ABC transporter permease SapC
+VC_RS08145		3552	4547	+	no	WP_001128845.1	peptide ABC transporter ATP-binding protein
+VC_RS08150		4544	5332	+	no	WP_001275033.1	peptide ABC transporter ATP-binding protein
+VC_RS08155		5333	6103	+	no	WP_000977693.1	DUF2927 domain-containing protein
+VC_RS08160		6140	6529	-	no	WP_000070233.1	DUF2750 domain-containing protein
+VC_RS08165		6664	7569	-	no	WP_000604834.1	manganese-dependent inorganic pyrophosphatase
+VC_RS08170		7755	8963	+	no	WP_001909612.1	putative manganese transporter
+VC_RS18835		9027	10763	-	yes		glycoside hydrolase family 36 protein
+VC_RS08185	torA	10970	13432	-	no	WP_001018812.1	trimethylamine-N-oxide reductase TorA
+VC_RS08190	torC	13456	14640	-	no	WP_000838511.1	pentaheme c-type cytochrome TorC
+VC_RS08195	torE	14687	14869	-	no	WP_001286267.1	trimethylamine N-oxide reductase system protein TorE
+VC_RS08200		15249	15485	+	no	WP_000186593.1	hypothetical protein
+VC_RS08205	focA	15549	16391	-	no	WP_000400843.1	formate transporter FocA
+VC_RS08210		16743	16976	+	no	WP_000673327.1	TIGR02647 family protein
+VC_RS08215		17080	17910	+	no	WP_000832742.1	NAD(P)H-binding protein
+VC_RS08220		17903	18550	+	no	WP_000044451.1	YdcF family protein
+VC_RS08225		18728	18952	+	no	WP_000422989.1	hypothetical protein
+VC_RS08230		19181	19726	+	no	WP_000811598.1	septation protein A

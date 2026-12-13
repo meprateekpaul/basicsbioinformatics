@@ -1,0 +1,17 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+BT_RS00785		667	1539	-	no	WP_008760477.1	VIT1/CCC1 transporter family protein
+BT_RS00790		1661	2095	-	no	WP_008760478.1	hypothetical protein
+BT_RS00795		2143	3318	-	no	WP_008766719.1	MFS transporter
+BT_RS00800	pbpC	3338	5656	-	no	WP_011107146.1	penicillin-binding protein 1C
+BT_RS00805		5702	11351	-	yes		alpha-2-macroglobulin family protein
+BT_RS00810	bamJ	11448	11849	+	no	WP_008766716.1	FKBP-type peptidyl-prolyl cis-trans isomerase
+BT_RS00815		11865	12422	+	no	WP_008766715.1	TlpA family protein disulfide reductase
+BT_RS00820		12552	12890	-	no	WP_008766714.1	HepT-like ribonuclease domain-containing protein
+BT_RS00825		12883	13182	-	no	WP_011107149.1	nucleotidyltransferase family protein
+BT_RS00830		13400	14455	-	no	WP_008766712.1	endonuclease/exonuclease/phosphatase family protein
+BT_RS00835		14575	14928	-	no	WP_008766711.1	DUF1622 domain-containing protein
+BT_RS00840		15100	16383	-	no	WP_011107150.1	zinc-dependent metalloproteinase lipoprotein
+BT_RS00845		16498	16893	-	no	WP_008760488.1	hypothetical protein
+BT_RS24495		17032	17244	-	no	WP_008760489.1	hypothetical protein
+BT_RS00850		17919	18929	-	no	WP_008760490.1	GGGtGRT protein
+BT_RS00855		18949	19650	-	no	WP_005677723.1	iron-sulfur cluster assembly scaffold protein

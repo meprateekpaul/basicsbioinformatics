@@ -1,0 +1,5 @@
+ecocyc.gaf.gz from https://current.geneontology.org/annotations/
+!generated-by: GOC
+!date-generated: 2026-05-21T07:40
+data-version: releases/2026-07-26
+fetched 2026-12-11

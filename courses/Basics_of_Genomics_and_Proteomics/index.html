@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBBI-504 Basics of Genomics &amp; Proteomics</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="js/lectures_data.js"></script>
+<script src="js/notebooks_data.js"></script>
+<script src="js/practicals_data.js"></script>
+<script src="js/assessments_data.js"></script>
+<style>
+  .prose h1{font-size:1.6rem;font-weight:700;margin:.6rem 0}
+  .prose h2{font-size:1.3rem;font-weight:700;margin:1.2rem 0 .5rem;color:#0f766e}
+  .prose h3{font-size:1.1rem;font-weight:600;margin:1rem 0 .4rem}
+  .prose p,.prose li{line-height:1.6;margin:.35rem 0}
+  .prose ul{list-style:disc;padding-left:1.4rem}.prose ol{list-style:decimal;padding-left:1.4rem}
+  .prose table{border-collapse:collapse;margin:.8rem 0;font-size:.9rem}
+  .prose th,.prose td{border:1px solid #cbd5e1;padding:.3rem .55rem;text-align:left}
+  .prose th{background:#f1f5f9}
+  .prose pre{background:#0f172a;color:#e2e8f0;padding:.8rem;border-radius:.5rem;overflow-x:auto;font-size:.8rem}
+  .prose code{font-size:.85em}
+  .prose blockquote{border-left:4px solid #14b8a6;padding-left:.8rem;color:#475569}
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-slate-900 text-white">
+  <nav class="max-w-6xl mx-auto px-6 py-3 flex flex-wrap gap-4 text-sm">
+    <span class="font-semibold text-teal-300">CBBI-504</span>
+    <a href="#order" class="hover:text-teal-300">Teaching order</a>
+    <a href="#units" class="hover:text-teal-300">Units</a>
+    <a href="#lectures" class="hover:text-teal-300">Lectures</a>
+    <a href="#practicals" class="hover:text-teal-300">Practicals</a>
+    <a href="#notebooks" class="hover:text-teal-300">Notebooks</a>
+    <a href="#assessments" class="hover:text-teal-300">Assessments</a>
+    <a href="#references" class="hover:text-teal-300">References</a>
+  </nav>
+  <div class="max-w-6xl mx-auto px-6 pt-10 pb-14">
+    <p class="text-teal-300 text-sm">B.Tech. Bioinformatics · Semester III · 3 credits (L-T-P 2-0-1)</p>
+    <h1 class="text-4xl font-bold mt-2">Basics of Genomics &amp; Proteomics</h1>
+    <p class="mt-4 max-w-3xl text-slate-300">How genomes are organised, how genes are found and given functions, how proteins
+      are identified by mass spectrometry and how expression is measured, followed through one organism pair:
+      <i>E. coli</i> K-12 and the pathogen O157:H7 Sakai, with phage lambda for first runs and human <i>HBB</i> and <i>TP53</i> for gene structure.</p>
+    <div id="metrics" class="mt-8 grid grid-cols-2 sm:grid-cols-5 gap-3 text-center"></div>
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <a class="bg-teal-600 hover:bg-teal-500 px-4 py-2 rounded" href="README.md">README</a>
+      <button class="bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded" onclick="openDoc('SYLLABUS.md')">Syllabus &amp; outcomes</button>
+      <button class="bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded" onclick="openDoc('FOUR_MONTH_ROADMAP.md')">Four-month roadmap</button>
+      <button class="bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded" onclick="openDoc('README.md','data')">Data provenance</button>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-6 py-10 space-y-16">
+
+<section id="order">
+  <h2 class="text-2xl font-bold mb-2">Teaching order</h2>
+  <p class="text-slate-600 mb-4">Units keep their syllabus numbers, but annotation (Unit 3) is taught before proteomics (Unit 2):
+    the practicals need annotation early, and proteomics leads into expression profiling.</p>
+  <div class="grid sm:grid-cols-4 gap-4">
+    <div class="bg-white rounded-xl shadow p-4"><div class="text-xs text-slate-500">Weeks 1–4</div><div class="font-semibold">Unit 1 · Genome organisation</div><div class="text-sm text-slate-500">L01–L07</div></div>
+    <div class="bg-white rounded-xl shadow p-4"><div class="text-xs text-slate-500">Weeks 4–9</div><div class="font-semibold">Unit 3 · Annotation &amp; function</div><div class="text-sm text-slate-500">L15–L24</div></div>
+    <div class="bg-white rounded-xl shadow p-4"><div class="text-xs text-slate-500">Weeks 9–12</div><div class="font-semibold">Unit 2 · Proteome &amp; proteomics</div><div class="text-sm text-slate-500">L08–L14</div></div>
+    <div class="bg-white rounded-xl shadow p-4"><div class="text-xs text-slate-500">Weeks 13–15</div><div class="font-semibold">Unit 4 · Expression profiling</div><div class="text-sm text-slate-500">L25–L30</div></div>
+  </div>
+</section>
+
+<section id="units">
+  <h2 class="text-2xl font-bold mb-4">Units</h2>
+  <div id="unitGrid" class="grid md:grid-cols-2 gap-5"></div>
+</section>
+
+<section id="lectures">
+  <h2 class="text-2xl font-bold mb-2">Lectures</h2>
+  <div class="flex flex-wrap gap-2 mb-4 text-sm" id="lectureFilter"></div>
+  <div id="lectureList" class="grid md:grid-cols-2 gap-3"></div>
+</section>
+
+<section id="practicals">
+  <h2 class="text-2xl font-bold mb-2">Practical sessions (tutorial notebooks)</h2>
+  <p class="text-slate-600 mb-4">Each session is one tutorial notebook: guided web and command-line steps, then analysis of
+    the saved real tool output, with checks. Solutions copies are for after the session.</p>
+  <div id="practicalList" class="space-y-2"></div>
+</section>
+
+<section id="notebooks">
+  <h2 class="text-2xl font-bold mb-2">Python notebooks</h2>
+  <div class="flex flex-wrap gap-3 mb-4 text-sm">
+    <select id="nbUnit" class="border rounded px-2 py-1"><option value="">All units</option><option value="1">Unit 1</option><option value="2">Unit 2</option><option value="3">Unit 3</option><option value="4">Unit 4</option></select>
+    <select id="nbType" class="border rounded px-2 py-1"><option value="">All types</option><option value="C">Course</option><option value="P">Practice</option><option value="Q">Quiz</option><option value="S">Solutions</option><option value="K">Key</option></select>
+  </div>
+  <div id="nbList" class="grid md:grid-cols-2 gap-3"></div>
+</section>
+
+<section id="assessments">
+  <h2 class="text-2xl font-bold mb-4">Assessments</h2>
+  <table class="text-sm bg-white rounded-xl shadow mb-6">
+    <thead><tr class="bg-slate-100"><th class="p-2 text-left">Component</th><th class="p-2 text-left">Weight</th><th class="p-2 text-left">When</th></tr></thead>
+    <tbody>
+      <tr><td class="p-2">Quizzes (4, best 3)</td><td class="p-2">10 %</td><td class="p-2">weeks 4, 7, 11, 13</td></tr>
+      <tr><td class="p-2">Assignment 1: annotate a contig</td><td class="p-2">5 %</td><td class="p-2">weeks 9–12</td></tr>
+      <tr><td class="p-2">Mid-semester test</td><td class="p-2">20 %</td><td class="p-2">week 8</td></tr>
+      <tr><td class="p-2">Practical record and lab evaluation</td><td class="p-2">15 %</td><td class="p-2">every session</td></tr>
+      <tr><td class="p-2">Mini-project</td><td class="p-2">10 %</td><td class="p-2">weeks 12–15</td></tr>
+      <tr><td class="p-2">Practical exam and viva</td><td class="p-2">10 %</td><td class="p-2">week 15</td></tr>
+      <tr><td class="p-2">End-semester exam</td><td class="p-2">30 %</td><td class="p-2">after week 15</td></tr>
+    </tbody>
+  </table>
+  <div id="assessList" class="grid md:grid-cols-3 gap-3"></div>
+</section>
+
+<section id="references">
+  <h2 class="text-2xl font-bold mb-4">References and cheat sheets</h2>
+  <div id="refList" class="grid md:grid-cols-3 gap-3"></div>
+</section>
+
+</main>
+
+<footer class="bg-slate-900 text-slate-400 text-sm">
+  <div class="max-w-6xl mx-auto px-6 py-6">CBBI-504 Basics of Genomics &amp; Proteomics · Department of Computational Biology &amp; Bioinformatics, JIBB, SHUATS ·
+    <a class="text-teal-300" href="https://github.com/meprateekpaul/basicsbioinformatics/tree/main/courses/Basics_of_Genomics_and_Proteomics">source on GitHub</a></div>
+</footer>
+
+<div id="modal" class="fixed inset-0 bg-black/60 hidden z-50 overflow-y-auto" onclick="if(event.target===this)closeModal()">
+  <div class="bg-white max-w-4xl mx-auto my-8 rounded-xl shadow-xl">
+    <div class="flex justify-between items-center border-b px-5 py-3 sticky top-0 bg-white rounded-t-xl">
+      <div id="modalTitle" class="font-semibold"></div>
+      <div class="flex gap-3 items-center text-sm"><a id="modalGh" target="_blank" class="text-teal-700 underline">GitHub</a>
+        <button onclick="closeModal()" class="text-slate-500 hover:text-slate-900 text-xl">&times;</button></div>
+    </div>
+    <div id="modalBody" class="prose p-6"></div>
+  </div>
+</div>
+
+<script>
+const L = window.CBBI_LECTURES || [], N = window.CBBI_NOTEBOOKS || [], P = window.CBBI_PRACTICALS || [], A = window.CBBI_ASSESSMENTS || [];
+const UNIT = {1:"Organization and Structure of Genomes",2:"The Proteome and Tools of Proteomics",3:"Genome Annotation and Gene Function",4:"Global Expression Profiling"};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function openModal(title, md, gh) {
+  document.getElementById("modalTitle").textContent = title;
+  document.getElementById("modalBody").innerHTML = marked.parse(md);
+  const a = document.getElementById("modalGh"); a.href = gh || "#"; a.style.display = gh ? "" : "none";
+  document.getElementById("modal").classList.remove("hidden"); document.body.style.overflow = "hidden";
+}
+function closeModal(){ document.getElementById("modal").classList.add("hidden"); document.body.style.overflow = ""; }
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+function slidesToMd(md) {   // Marp deck -> readable markdown (drop front matter, split slides)
+  return md.replace(/^---[\s\S]*?\n---\n/, "").split(/\n---\n/).map(s => s.replace(/<!--[\s\S]*?-->/g, "")).join("\n\n<hr>\n\n");
+}
+function openLecture(id, what) {
+  const l = L.find(x => x.id === id);
+  if (what === "slides") openModal(`${l.id} slides — ${l.title}`, slidesToMd(l.slides_md), l.github_slides);
+  else openModal(`${l.id} — ${l.title}`, l.notes_md, l.github_notes);
+}
+function openDoc(file, folder) {
+  const d = A.find(x => x.filename === file && (folder === undefined || x.folder === folder));
+  if (d) openModal(d.title, d.content, d.github_url);
+}
+function openPractical(id) {
+  const p = P.find(x => x.id === id);
+  openModal(`${p.id} — ${p.title}`, p.summary_md + `\n\n---\n**Open the tutorial:** [GitHub](${p.tutorial.github_url}) · [Colab](${p.tutorial.colab_url}) · [Solutions](${p.solutions.github_url})`, p.tutorial.github_url);
+}
+
+// metrics
+const metric = (n, label) => `<div class="bg-slate-800 rounded-lg py-3"><div class="text-2xl font-bold text-teal-300">${n}</div><div class="text-xs text-slate-400">${label}</div></div>`;
+document.getElementById("metrics").innerHTML = metric(L.length, "lectures") + metric(P.length, "tutorials") +
+  metric(N.filter(n => "CPQ".includes(n.type)).length, "notebooks") + metric(4, "units") + metric(7, "learning outcomes");
+
+// units
+document.getElementById("unitGrid").innerHTML = [1,3,2,4].map(u => {
+  const ls = L.filter(l => l.unit === u);
+  return `<div class="bg-white rounded-xl shadow p-5"><div class="text-xs text-teal-700 font-semibold">UNIT ${u}</div>
+    <div class="font-semibold text-lg">${UNIT[u]}</div>
+    <ul class="mt-2 text-sm space-y-1">${ls.map(l => `<li><button class="text-left hover:text-teal-700" onclick="openLecture('${l.id}')">${l.id} · ${esc(l.title)}</button></li>`).join("")}</ul></div>`;
+}).join("");
+
+// lectures with filter
+let lectureUnit = 0;
+function renderLectures() {
+  document.getElementById("lectureList").innerHTML = L.filter(l => !lectureUnit || l.unit === lectureUnit).map(l => `
+    <div class="bg-white rounded-lg shadow p-4"><div class="text-xs text-slate-500">${l.id} · Unit ${l.unit} · week ${l.week}</div>
+      <div class="font-semibold">${esc(l.title)}</div><div class="text-xs text-slate-500 mt-1">${esc(l.lo.split("—")[0])}· ${esc(l.topic)}</div>
+      <div class="mt-2 flex gap-3 text-sm"><button class="text-teal-700 underline" onclick="openLecture('${l.id}')">Notes</button>
+      <button class="text-teal-700 underline" onclick="openLecture('${l.id}','slides')">Slides</button></div></div>`).join("");
+}
+document.getElementById("lectureFilter").innerHTML = [0,1,2,3,4].map(u =>
+  `<button class="px-3 py-1 rounded border bg-white hover:bg-teal-50" onclick="lectureUnit=${u};renderLectures()">${u ? "Unit " + u : "All"}</button>`).join("");
+renderLectures();
+
+// practicals
+document.getElementById("practicalList").innerHTML = P.map(p => `
+  <div class="bg-white rounded-lg shadow px-4 py-3 flex flex-wrap items-center gap-3 justify-between">
+    <div><span class="font-mono text-teal-700">${p.id}</span> <span class="font-semibold">${esc(p.title)}</span></div>
+    <div class="flex gap-3 text-sm"><button class="underline" onclick="openPractical('${p.id}')">Overview</button>
+      <a class="underline" target="_blank" href="${p.tutorial.github_url}">Tutorial</a>
+      <a class="underline" target="_blank" href="${p.tutorial.colab_url}">Colab</a>
+      <a class="underline" target="_blank" href="${p.solutions.github_url}">Solutions</a></div></div>`).join("");
+
+// notebooks
+function renderNb() {
+  const u = document.getElementById("nbUnit").value, t = document.getElementById("nbType").value;
+  document.getElementById("nbList").innerHTML = N.filter(n => (!u || n.unit == u) && (!t || n.type === t)).map(n => `
+    <div class="bg-white rounded-lg shadow p-4"><div class="text-xs text-slate-500">Unit ${n.unit} · ${n.type_label}</div>
+      <div class="font-semibold">${esc(n.title)}</div>
+      <div class="mt-2 flex gap-3 text-sm"><a class="underline" target="_blank" href="${n.github_url}">GitHub</a>
+      <a class="underline" target="_blank" href="${n.colab_url}">Colab</a></div></div>`).join("");
+}
+document.getElementById("nbUnit").onchange = renderNb; document.getElementById("nbType").onchange = renderNb; renderNb();
+
+// assessments and references
+const card = d => `<button class="bg-white rounded-lg shadow p-4 text-left hover:ring-2 ring-teal-300" onclick="openModal(${esc(JSON.stringify(d.title))}, A[${A.indexOf(d)}].content, '${d.github_url}')">
+  <div class="text-xs text-slate-500">${esc(d.folder)}</div><div class="font-semibold text-sm">${esc(d.title)}</div></button>`;
+document.getElementById("assessList").innerHTML = A.filter(d => d.rel_path.startsWith("assessments/")).map(card).join("");
+document.getElementById("refList").innerHTML = A.filter(d => d.rel_path.startsWith("references/")).map(card).join("");
+</script>
+</body>
+</html>

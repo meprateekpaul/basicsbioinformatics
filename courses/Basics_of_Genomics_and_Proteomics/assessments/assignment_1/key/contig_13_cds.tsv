@@ -1,0 +1,24 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+PP_RS16885		716	1288	-	no	WP_010954122.1	bifunctional pyr operon transcriptional regulator/uracil phosphoribosyltransferase PyrR
+PP_RS16890		1520	2506	+	no	WP_010954123.1	DNA-binding protein
+PP_RS28605		2562	2726	+	no	WP_010954124.1	DUF6021 family protein
+PP_RS16895		2818	3069	-	no	WP_049587893.1	hypothetical protein
+PP_RS16900		3078	3578	-	no	WP_010954125.1	DUF4142 domain-containing protein
+PP_RS16905		3731	5299	+	no	WP_010954126.1	sensor domain-containing diguanylate cyclase
+PP_RS16910		5342	5851	-	no	WP_010954127.1	GNAT family N-acetyltransferase
+PP_RS16915		5869	6582	-	no	WP_004374444.1	MgtC/SapB family protein
+PP_RS16920		6980	7447	+	no	WP_004374446.1	sterol desaturase family protein
+PP_RS16925		7491	8384	-	no	WP_010954129.1	bile acid:sodium symporter family protein
+PP_RS16930		8569	9432	+	no	WP_010954130.1	Dyp-type peroxidase
+PP_RS16935		9522	10433	+	no	WP_049587890.1	aldo/keto reductase
+PP_RS16940		10438	11721	+	no	WP_010954132.1	NTP/NDP exchange transporter
+PP_RS16945		11926	12051	+	yes		con-10 family general stress protein
+PP_RS16950		12110	12307	+	no	WP_049587889.1	hypothetical protein
+PP_RS16955		12326	13657	+	no	WP_010954133.1	iron-containing redox enzyme family protein
+PP_RS16960		13657	14610	+	no	WP_049587888.1	methyltransferase
+PP_RS16965		14617	15723	+	no	WP_010954135.1	carboxylate-amine ligase
+PP_RS16970		15780	16367	+	no	WP_012052320.1	phosphorylase family protein
+PP_RS16975	ku	16453	17274	+	no	WP_010954137.1	non-homologous end joining protein Ku
+PP_RS16980		17296	17955	-	no	WP_010954138.1	glycosyltransferase family 2 protein
+PP_RS16985		17952	18551	-	no	WP_010954139.1	class I SAM-dependent methyltransferase
+PP_RS16990		18563	19318	-	no	WP_010954140.1	PIG-L deacetylase family protein

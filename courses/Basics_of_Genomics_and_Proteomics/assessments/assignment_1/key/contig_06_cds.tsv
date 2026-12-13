@@ -1,0 +1,24 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+lmo2276		137	634	+	no	NP_465800.1	hypothetical protein
+lmo2277		711	1262	-	no	NP_465801.1	hypothetical protein
+lmo2278	lysA	1756	2601	-	no	NP_465802.1	L-alanoyl-D-glutamate peptidase
+lmo2279		2601	2882	-	no	NP_465803.1	holin
+lmo2280		2895	3260	-	no	NP_465804.1	protein gp23
+lmo2281		3290	3448	-	no	NP_465805.1	protein gp22
+lmo2282		3453	3770	-	no	NP_465806.1	protein gp21
+lmo2283		3782	4855	-	no	NP_465807.1	protein gp20
+lmo2284		4855	5883	-	no	NP_465808.1	protein gp19
+lmo2285		5884	6909	-	no	NP_465809.1	protein gp18
+lmo2286		6918	7736	-	no	NP_465810.1	protein gp17
+lmo2287		7738	13101	-	no	NP_465811.1	tape-measure
+lmo2288		13112	13717	-	no	NP_465812.1	protein gp15
+lmo2289		13723	14145	-	no	NP_465813.1	protein gp14
+lmo2290		14200	14532	-	no	NP_465814.1	protein gp13
+lmo2291		14462	14896	-	no	NP_465815.1	major tail shaft protein
+lmo2292		14899	15306	-	no	NP_465816.1	protein gp11
+lmo2293		15306	15644	-	no	NP_465817.1	protein gp10
+lmo2294		15644	16006	-	no	NP_465818.1	protein gp9
+lmo2295		16006	16401	-	no	NP_465819.1	protein gp8
+lmo2296		16420	17421	-	no	NP_465820.1	phage coat protein
+lmo2297		17421	18011	-	no	NP_465821.1	scaffolding protein
+lmo2298		18090	19229	-	no	NP_465822.1	protein gp4

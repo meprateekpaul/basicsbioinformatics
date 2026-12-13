@@ -1,0 +1,17 @@
+locus_tag	gene	start	end	strand	pseudo	protein_id	product
+PA3717		304	645	+	no	NP_252406.1	FkbP-type peptidyl-prolyl cis-trans isomerase
+PA3718		744	1985	-	no	NP_252407.1	major facilitator superfamily transporter
+PA3719	armR	2133	2294	-	no	NP_252408.1	MexR antirepressor ArmR
+PA3720		2302	2727	-	no	NP_252409.2	hypothetical protein
+PA3721	nalC	2932	3573	+	no	NP_252410.1	transcriptional regulator
+PA3722		3586	3936	-	no	NP_252411.1	hypothetical protein
+PA3723		4125	5231	-	no	NP_252412.1	FMN oxidoreductase
+PA3724	lasB	5401	6897	-	no	NP_252413.1	elastase LasB
+PA3725	recJ	7184	8899	-	no	NP_252414.1	single-stranded-DNA-specific exonuclease RecJ
+PA3726		8943	9482	-	no	NP_252415.1	hypothetical protein
+PA3727		9589	10281	-	no	NP_252416.1	hypothetical protein
+PA3728		10300	15540	-	no	NP_252417.1	hypothetical protein
+PA3729		15690	17756	-	no	NP_252418.1	hypothetical protein
+PA3730		17792	18433	-	no	NP_252419.1	hypothetical protein
+PA3731		18489	19184	-	no	NP_252420.1	hypothetical protein
+PA3732		19199	19819	-	no	NP_252421.2	hypothetical protein

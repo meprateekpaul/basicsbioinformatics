@@ -1,0 +1,2 @@
+USA                      Database  Name           Accession      Type Length %GC    Organism            Description 
+fasta::data/genomes/lambda_NC_001416.fasta:NC_001416.1 -              NC_001416.1    -              N    48502  49.86                      Enterobacteria phage lambda, complete genome

@@ -1,0 +1,617 @@
+locus_tag	gene	type	start	end	strand	length_bp	pseudo	protein_id	product
+BU_RS00060	mnmG	CDS	197	2083	+	1887	no	WP_010895896.1	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG
+BU_RS00065	atpB	CDS	2278	3102	+	825	no	WP_010895897.1	F0F1 ATP synthase subunit A
+BU_RS00070	atpE	CDS	3139	3378	+	240	no	WP_009873965.1	F0F1 ATP synthase subunit C
+BU_RS00075		CDS	3497	3982	+	486	no	WP_010895898.1	F0F1 ATP synthase subunit B
+BU_RS00080		CDS	3982	4515	+	534	no	WP_010895899.1	F0F1 ATP synthase subunit delta
+BU_RS00085	atpA	CDS	4530	6068	+	1539	no	WP_009873968.1	F0F1 ATP synthase subunit alpha
+BU_RS00090	atpG	CDS	6101	6973	+	873	no	WP_010895900.1	F0F1 ATP synthase subunit gamma
+BU_RS00095	atpD	CDS	6997	8394	+	1398	no	WP_009873970.1	F0F1 ATP synthase subunit beta
+BU_RS00100	atpC	CDS	8421	8837	+	417	no	WP_009873971.1	ATP synthase F1 subunit epsilon
+BU_RS00105	gyrB	CDS	8911	11322	-	2412	no	WP_010895901.1	DNA topoisomerase (ATP-hydrolyzing) subunit B
+BU_RS00110	dnaN	CDS	11449	12549	-	1101	no	WP_010895902.1	DNA polymerase III subunit beta
+BU_RS00115	dnaA	CDS	12554	13918	-	1365	no	WP_009873974.1	chromosomal replication initiator protein DnaA
+BU_RS00120	rpmH	CDS	14369	14512	+	144	no	WP_009873975.1	50S ribosomal protein L34
+BU_RS00125	rnpA	CDS	14525	14872	+	348	no	WP_010895903.1	ribonuclease P protein component
+BU_RS00130	yidC	CDS	15011	16609	+	1599	no	WP_010895904.1	membrane protein insertase YidC
+BU_RS00135	mnmE	CDS	16648	18009	+	1362	no	WP_009873978.1	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis GTPase MnmE
+BU_RS00140		tRNA	18029	18101	-	73	no		tRNA-Phe
+BU_RS00145		CDS	18376	18666	+	291	no	WP_009873979.1	co-chaperone GroES
+BU_RS00150	groL	CDS	18715	20361	+	1647	no	WP_009873980.1	chaperonin GroEL
+BU_RS00155	efp	CDS	21027	21596	+	570	no	WP_014498809.1	elongation factor P
+BU_RS00160	dnaC	CDS	21614	22354	-	741	no	WP_009873982.1	replicative helicase loader DnaC
+BU_RS00165	dnaT	CDS	22354	22848	-	495	no	WP_009873983.1	primosomal protein DnaT
+BU_RS00170	rsmD	CDS	22945	23520	-	576	no	WP_009873984.1	16S rRNA (guanine(966)-N(2))-methyltransferase RsmD
+BU_RS00175	ftsY	CDS	23651	24787	+	1137	no	WP_010895906.1	signal recognition particle-docking protein FtsY
+BU_RS00180	rpoH	CDS	24950	25804	+	855	no	WP_009873986.1	RNA polymerase sigma factor RpoH
+BU_RS00185	glmS	CDS	25945	27774	-	1830	no	WP_009873987.1	glutamine--fructose-6-phosphate transaminase (isomerizing)
+BU_RS00190	glmU	CDS	27844	29223	-	1380	no	WP_009873988.1	bifunctional UDP-N-acetylglucosamine diphosphorylase/glucosamine-1-phosphate N-acetyltransferase GlmU
+BU_RS00195		CDS	29403	29972	+	570	no	WP_010895907.1	HAD hydrolase family protein
+BU_RS03215		CDS	30017	30220	+	204	no	WP_269445964.1	HAD hydrolase family protein
+BU_RS00200	metE	CDS	31191	33467	+	2277	no	WP_009873990.1	5-methyltetrahydropteroyltriglutamate-- homocysteine S-methyltransferase
+BU_RS00205	purH	CDS	33590	35167	-	1578	no	WP_010895909.1	bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase
+BU_RS00210		CDS	35308	35586	-	279	no	WP_010895910.1	HU family DNA-binding protein
+BU_RS00220	rpoC	CDS	36321	40544	-	4224	no	WP_010895911.1	DNA-directed RNA polymerase subunit beta'
+BU_RS00225	rpoB	CDS	40622	44650	-	4029	no	WP_010895912.1	DNA-directed RNA polymerase subunit beta
+BU_RS00230	rplL	CDS	44871	45239	-	369	no	WP_009873996.1	50S ribosomal protein L7/L12
+BU_RS00235	rplJ	CDS	45306	45803	-	498	no	WP_009873997.1	50S ribosomal protein L10
+BU_RS00240	rplA	CDS	46069	46764	-	696	no	WP_010895913.1	50S ribosomal protein L1
+BU_RS00245	rplK	CDS	46767	47195	-	429	no	WP_009873999.1	50S ribosomal protein L11
+BU_RS00250	nusG	CDS	47243	47788	-	546	no	WP_009874000.1	transcription termination/antitermination protein NusG
+BU_RS00255	secE	CDS	47791	48174	-	384	no	WP_010895914.1	preprotein translocase subunit SecE
+BU_RS00260		tRNA	48489	48561	-	73	no		tRNA-Thr
+BU_RS00265		tRNA	48577	48648	-	72	no		tRNA-Gly
+BU_RS00270		tRNA	48671	48755	-	85	no		tRNA-Tyr
+BU_RS00275		tRNA	48771	48843	-	73	no		tRNA-Thr
+BU_RS00280	murB	CDS	48981	50051	-	1071	no	WP_010895915.1	UDP-N-acetylmuramate dehydrogenase
+BU_RS00285	metF	CDS	50166	51044	+	879	no	WP_010895916.1	methylenetetrahydrofolate reductase
+BU_RS00290	argE	CDS	51056	52201	-	1146	no	WP_010895917.1	acetylornithine deacetylase
+BU_RS00295	argC	CDS	52362	53366	+	1005	no	WP_009874005.1	N-acetyl-gamma-glutamyl-phosphate reductase
+BU_RS00300	argB	CDS	53387	54160	+	774	no	WP_009874006.1	acetylglutamate kinase
+BU_RS00305		CDS	54190	55401	+	1212	no	WP_009874007.1	argininosuccinate synthase
+BU_RS00310	argH	CDS	55473	56852	+	1380	no	WP_010895918.1	argininosuccinate lyase
+BU_RS00315		CDS	56934	57368	+	435	no	WP_010895919.1	rhodanese-like domain-containing protein
+BU_RS00320	secB	CDS	57475	57903	+	429	no	WP_009874010.1	protein-export chaperone SecB
+BU_RS00325	cysE	CDS	58005	58829	+	825	no	WP_009874011.1	serine O-acetyltransferase
+BU_RS00330	rpoD	CDS	58935	60773	-	1839	no	WP_009874012.1	RNA polymerase sigma factor RpoD
+BU_RS00335	dnaG	CDS	60941	62674	-	1734	no	WP_010895920.1	DNA primase
+BU_RS00340	rpsU	CDS	62755	62970	-	216	no	WP_009874014.1	30S ribosomal protein S21
+BU_RS00345	tsaD	CDS	63204	64214	+	1011	no	WP_009874015.1	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex transferase subunit TsaD
+BU_RS00350	ribB	CDS	64192	64839	-	648	no	WP_009874016.1	3,4-dihydroxy-2-butanone-4-phosphate synthase
+BU_RS00355	rfaE1	CDS	65111	66058	-	948	no	WP_009874017.1	D-glycero-beta-D-manno-heptose-7-phosphate kinase
+BU_RS00360		CDS	66272	67516	+	1245	no	WP_009874018.1	tRNA CCA-pyrophosphorylase
+BU_RS00365		CDS	67542	68339	-	798	no	WP_009874019.1	undecaprenyl-diphosphate phosphatase
+BU_RS00370	crr	CDS	68425	68910	-	486	no	WP_010895921.1	PTS glucose transporter subunit IIA
+BU_RS00375	ptsI	CDS	68960	70675	-	1716	no	WP_010895922.1	phosphoenolpyruvate-protein phosphotransferase PtsI
+BU_RS00380		CDS	70824	71081	-	258	no	WP_009874022.1	HPr family phosphocarrier protein
+BU_RS00385	cysK	CDS	71230	72177	-	948	no	WP_010895923.1	cysteine synthase A
+BU_RS00390	ligA	CDS	72432	74459	+	2028	no	WP_010895924.1	NAD-dependent DNA ligase LigA
+BU_RS00395		tRNA	74472	74544	-	73	no		tRNA-Lys
+BU_RS00400		tRNA	74573	74645	-	73	no		tRNA-Val
+BU_RS00405	gltX	CDS	74771	76174	+	1404	no	WP_010895925.1	glutamate--tRNA ligase
+BU_RS00410		tRNA	76348	76420	+	73	no		tRNA-Ala
+BU_RS00415	fliE	CDS	76514	76810	-	297	no	WP_009874026.1	flagellar hook-basal body complex protein FliE
+BU_RS00420	fliF	CDS	77074	78711	+	1638	no	WP_010895926.1	flagellar basal-body MS-ring/collar protein FliF
+BU_RS00425	fliG	CDS	78708	79703	+	996	no	WP_010895927.1	flagellar motor switch protein FliG
+BU_RS00430		CDS	79696	80358	+	663	no	WP_010895928.1	flagellar assembly protein FliH
+BU_RS00435		CDS	80316	81719	+	1404	no	WP_010895929.1	FliI/YscN family ATPase
+BU_RS00440		CDS	81749	82186	+	438	no	WP_010895930.1	flagellar export protein FliJ
+BU_RS00445		CDS	82195	82533	+	339	no	WP_010895931.1	hypothetical protein
+BU_RS00450		CDS	82765	83331	+	567	no	WP_231834385.1	flagellar hook-length control protein FliK
+BU_RS00455		CDS	83437	84339	+	903	no	WP_164927324.1	FliM/FliN family flagellar motor switch protein
+BU_RS00460	fliN	CDS	84332	84733	+	402	no	WP_010895934.1	flagellar motor switch protein FliN
+BU_RS03185	fliP	CDS	84823	85884	+	1062	no	WP_407843038.1	flagellar type III secretion system pore protein FliP
+BU_RS00470	fliQ	CDS	85956	86225	+	270	no	WP_009874036.1	flagellar biosynthesis protein FliQ
+BU_RS00475	fliR	CDS	86225	87001	+	777	no	WP_010895936.1	flagellar biosynthetic protein FliR
+BU_RS00480	rpmG	CDS	87154	87321	-	168	no	WP_010895937.1	50S ribosomal protein L33
+BU_RS00485	rpmB	CDS	87332	87559	-	228	no	WP_010895938.1	50S ribosomal protein L28
+BU_RS00490		CDS	87905	90817	+	2913	no	WP_010895939.1	translocation/assembly module TamB domain-containing protein
+BU_RS00495	ppa	CDS	90833	91381	-	549	no	WP_009874041.1	inorganic diphosphatase
+BU_RS00500	pmbA	CDS	91575	92915	+	1341	no	WP_010895940.1	metalloprotease PmbA
+BU_RS00505	rnpB	ncRNA	92987	93359	-	373	no		RNase P RNA component class A
+BU_RS00510	rsmI	CDS	93393	94241	-	849	no	WP_009874044.1	16S rRNA (cytidine(1402)-2'-O)-methyltransferase
+BU_RS00515		CDS	94380	95600	+	1221	no	WP_009874045.1	3-oxoacyl-ACP synthase I
+BU_RS00520	tal	CDS	95840	96790	+	951	no	WP_009874046.1	transaldolase
+BU_RS00525	tkt	CDS	96845	98842	+	1998	no	WP_010895941.1	transketolase
+BU_RS00530	dapE	CDS	98947	100074	+	1128	no	WP_010895942.1	succinyl-diaminopimelate desuccinylase
+BU_RS00535		CDS	100232	100486	-	255	no	WP_009874049.1	hypothetical protein
+BU_RS00540	dapA	CDS	100464	101348	-	885	no	WP_010895943.1	4-hydroxy-tetrahydrodipicolinate synthase
+BU_RS00545	aroC	CDS	101924	102988	-	1065	no	WP_009874051.1	chorismate synthase
+BU_RS00555	smrB	CDS	103284	103844	+	561	no	WP_009874053.1	endonuclease SmrB
+BU_RS00560	hisG	CDS	104169	105068	+	900	no	WP_009874054.1	ATP phosphoribosyltransferase
+BU_RS00565	hisD	CDS	105077	106384	+	1308	no	WP_009874055.1	histidinol dehydrogenase
+BU_RS00570	hisC	CDS	106381	107487	+	1107	no	WP_010895944.1	histidinol-phosphate transaminase
+BU_RS00575	hisB	CDS	107477	108538	+	1062	no	WP_009874057.1	bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB
+BU_RS00580	hisH	CDS	108538	109128	+	591	no	WP_010895945.1	imidazole glycerol phosphate synthase subunit HisH
+BU_RS00585	hisA	CDS	109133	109873	+	741	no	WP_009874059.1	1-(5-phosphoribosyl)-5-[(5- phosphoribosylamino)methylideneamino]imidazole-4- carboxamide isomerase
+BU_RS00590	hisF	CDS	109852	110628	+	777	no	WP_010895946.1	imidazole glycerol phosphate synthase subunit HisF
+BU_RS00595	hisIE	CDS	110622	111269	+	648	no	WP_010895947.1	bifunctional phosphoribosyl-AMP cyclohydrolase/phosphoribosyl-ATP diphosphatase HisIE
+BU_RS00600	gndA	CDS	111628	113034	+	1407	no	WP_010895948.1	NADP-dependent phosphogluconate dehydrogenase
+BU_RS00605	dcd	CDS	113236	113817	+	582	no	WP_010895949.1	dCTP deaminase
+BU_RS00610	metG	CDS	113965	115608	+	1644	no	WP_009874064.1	methionine--tRNA ligase
+BU_RS00615	tilS	CDS	115656	116978	-	1323	no	WP_010895950.1	tRNA lysidine(34) synthetase TilS
+BU_RS00620		tRNA	117008	117081	-	74	no		tRNA-Val
+BU_RS00625		CDS	117204	117830	+	627	no	WP_010895951.1	riboflavin synthase subunit alpha
+BU_RS00630	rsxA	CDS	117867	118448	+	582	no	WP_009874067.1	electron transport complex subunit RsxA
+BU_RS00635		CDS	118451	118954	+	504	no	WP_010895952.1	RnfABCDGE type electron transport complex subunit B
+BU_RS00640	rsxC	CDS	119057	120538	+	1482	yes		electron transport complex subunit RsxC
+BU_RS00645		CDS	120586	121629	+	1044	no	WP_010895954.1	RnfABCDGE type electron transport complex subunit D
+BU_RS03160		CDS	121626	121769	+	144	no	WP_009874072.1	hypothetical protein
+BU_RS00650		CDS	121790	122272	+	483	no	WP_231834389.1	RnfABCDGE type electron transport complex subunit G
+BU_RS00655		CDS	122247	122930	+	684	no	WP_010895956.1	electron transport complex subunit E
+BU_RS00660	nth	CDS	122941	123573	+	633	no	WP_009874075.1	endonuclease III
+BU_RS00665	priA	CDS	123596	125776	+	2181	no	WP_010895957.1	replication restart helicase PriA
+BU_RS00670	tyrS	CDS	125936	127204	+	1269	no	WP_010895958.1	tyrosine--tRNA ligase
+BU_RS00675		CDS	127212	127604	-	393	no	WP_009874078.1	iron-sulfur cluster assembly accessory protein
+BU_RS00680	ydiK	CDS	127828	128910	+	1083	no	WP_010895959.1	AI-2E family transporter YdiK
+BU_RS00685		CDS	129262	130308	+	1047	no	WP_009874080.1	3-deoxy-7-phosphoheptulonate synthase
+BU_RS00690	thrS	CDS	130460	132388	+	1929	no	WP_010895960.1	threonine--tRNA ligase
+BU_RS00695	infC	CDS	132392	132931	+	540	no	WP_010895961.1	translation initiation factor IF-3
+BU_RS00700	rpmI	CDS	133018	133215	+	198	no	WP_009874083.1	50S ribosomal protein L35
+BU_RS00705	rplT	CDS	133258	133614	+	357	no	WP_010895962.1	50S ribosomal protein L20
+BU_RS00710	pheS	CDS	133809	134798	+	990	no	WP_010895963.1	phenylalanine--tRNA ligase subunit alpha
+BU_RS00715	pheT	CDS	134808	137195	+	2388	no	WP_010895964.1	phenylalanine--tRNA ligase subunit beta
+BU_RS00720		CDS	137200	137508	+	309	no	WP_009874087.1	integration host factor subunit alpha
+BU_RS00725	queA	CDS	137550	138623	+	1074	no	WP_010895965.1	tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA
+BU_RS00730	tgt	CDS	138664	139776	+	1113	no	WP_010895966.1	tRNA guanosine(34) transglycosylase Tgt
+BU_RS00735	yajC	CDS	139801	140136	+	336	no	WP_009874090.1	preprotein translocase subunit YajC
+BU_RS00740	glyS	CDS	140188	142260	-	2073	no	WP_009874091.1	glycine--tRNA ligase subunit beta
+BU_RS00745	glyQ	CDS	142235	143173	-	939	no	WP_009874092.1	glycine--tRNA ligase subunit alpha
+BU_RS00750	nfo	CDS	143868	144713	+	846	no	WP_009874093.1	deoxyribonuclease IV
+BU_RS00755	rplY	CDS	144748	145035	+	288	no	WP_009874094.1	50S ribosomal protein L25
+BU_RS00760		CDS	145105	145875	-	771	no	WP_009874095.1	DedA family protein
+BU_RS00765		CDS	146062	147354	+	1293	no	WP_010895967.1	peptidylprolyl isomerase
+BU_RS00770	rsmA	CDS	147408	148229	+	822	no	WP_010895968.1	16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))- dimethyltransferase RsmA
+BU_RS00775	apaH	CDS	148274	149098	+	825	no	WP_010895969.1	bis(5'-nucleosyl)-tetraphosphatase (symmetrical) ApaH
+BU_RS00780	folA	CDS	149125	149610	-	486	no	WP_009874099.1	type 3 dihydrofolate reductase
+BU_RS00785	carB	CDS	149700	152939	-	3240	no	WP_010895970.1	carbamoyl-phosphate synthase large subunit
+BU_RS00790	carA	CDS	152953	154104	-	1152	no	WP_407843035.1	glutamine-hydrolyzing carbamoyl-phosphate synthase small subunit
+BU_RS00795	dapB	CDS	154326	155135	-	810	no	WP_010895972.1	4-hydroxy-tetrahydrodipicolinate reductase
+BU_RS00800	ispH	CDS	155139	156098	-	960	no	WP_009874103.1	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+BU_RS00805	lspA	CDS	156163	156645	-	483	no	WP_010895973.1	signal peptidase II
+BU_RS00810	ileS	CDS	156645	159467	-	2823	no	WP_010895974.1	isoleucine--tRNA ligase
+BU_RS00815	ribF	CDS	159484	160425	-	942	no	WP_009874106.1	bifunctional riboflavin kinase/FAD synthetase
+BU_RS00820	rpsT	CDS	160640	160909	+	270	no	WP_009874107.1	30S ribosomal protein S20
+BU_RS00825	dnaJ	CDS	160960	162093	-	1134	no	WP_009874108.1	molecular chaperone DnaJ
+BU_RS00830	dnaK	CDS	162206	164119	-	1914	no	WP_009874109.1	molecular chaperone DnaK
+BU_RS00835	ndhC	CDS	164454	164858	+	405	no	WP_009874110.1	NADH-quinone oxidoreductase subunit A
+BU_RS00840		CDS	164892	165566	+	675	no	WP_009874111.1	NuoB/complex I 20 kDa subunit family protein
+BU_RS00845	nuoC	CDS	165657	167459	+	1803	no	WP_010895975.1	NADH-quinone oxidoreductase subunit C/D
+BU_RS00850	nuoE	CDS	167482	167970	+	489	no	WP_009874113.1	NADH-quinone oxidoreductase subunit NuoE
+BU_RS00855	nuoF	CDS	167967	169301	+	1335	no	WP_010895976.1	NADH-quinone oxidoreductase subunit NuoF
+BU_RS00860	nuoG	CDS	169395	172115	+	2721	no	WP_010895977.1	NADH-quinone oxidoreductase subunit NuoG
+BU_RS00865	nuoH	CDS	172127	173095	+	969	no	WP_010895978.1	NADH-quinone oxidoreductase subunit NuoH
+BU_RS00870	nuoI	CDS	173120	173662	+	543	no	WP_010895979.1	NADH-quinone oxidoreductase subunit NuoI
+BU_RS00875	nuoJ	CDS	173672	174184	+	513	no	WP_009874118.1	NADH-quinone oxidoreductase subunit J
+BU_RS00880	nuoK	CDS	174215	174517	+	303	no	WP_009874119.1	NADH-quinone oxidoreductase subunit NuoK
+BU_RS00885	nuoL	CDS	174514	176358	+	1845	no	WP_010895980.1	NADH-quinone oxidoreductase subunit L
+BU_RS00890	nuoM	CDS	176455	177972	+	1518	no	WP_010895981.1	NADH-quinone oxidoreductase subunit M
+BU_RS00895		CDS	177979	179439	+	1461	no	WP_164927326.1	NADH-quinone oxidoreductase subunit N
+BU_RS00900	folC	CDS	180565	181800	+	1236	no	WP_010895983.1	bifunctional tetrahydrofolate synthase/dihydrofolate synthase
+BU_RS00910		CDS	182107	182301	+	195	no	WP_231834386.1	hypothetical protein
+BU_RS00915		CDS	182379	183326	-	948	no	WP_009874126.1	ribose-phosphate pyrophosphokinase
+BU_RS00920	ispE	CDS	183446	184330	-	885	no	WP_009874127.1	4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase
+BU_RS00925	prfA	CDS	184538	185623	+	1086	no	WP_009874128.1	peptide chain release factor 1
+BU_RS00930	prmC	CDS	185620	186453	+	834	no	WP_009874129.1	peptide chain release factor N(5)-glutamine methyltransferase
+BU_RS00935	sirB1	CDS	186613	187422	+	810	no	WP_009874130.1	invasion regulator SirB1
+BU_RS00940	nadE	CDS	187430	188236	-	807	no	WP_009874131.1	NAD(+) synthase
+BU_RS00945		CDS	188320	189537	+	1218	no	WP_010895984.1	acetate kinase
+BU_RS00950	pta	CDS	189582	191708	+	2127	no	WP_010895985.1	phosphate acetyltransferase
+BU_RS00955	yfaE	CDS	191740	192003	-	264	no	WP_009874134.1	class I ribonucleotide reductase maintenance protein YfaE
+BU_RS00960	nrdB	CDS	192006	193136	-	1131	no	WP_009874135.1	class Ia ribonucleoside-diphosphate reductase subunit beta
+BU_RS00965	nrdA	CDS	193204	195489	-	2286	no	WP_009874136.1	class 1a ribonucleoside-diphosphate reductase subunit alpha
+BU_RS00970	gyrA	CDS	195562	198054	-	2493	no	WP_010895986.1	DNA topoisomerase (ATP-hydrolyzing) subunit A
+BU_RS00975		CDS	198321	199037	+	717	no	WP_010895987.1	DUF2076 domain-containing protein
+BU_RS00980		CDS	199160	199753	-	594	no	WP_009874139.1	peroxiredoxin C
+BU_RS00985	ung	CDS	199831	200493	+	663	no	WP_010895988.1	uracil-DNA glycosylase
+BU_RS00990	grpE	CDS	200569	201135	-	567	no	WP_010895989.1	nucleotide exchange factor GrpE
+BU_RS00995	nadK	CDS	201252	202130	+	879	no	WP_009874142.1	NAD(+) kinase
+BU_RS01000		CDS	202263	202571	+	309	no	WP_010895990.1	outer membrane protein assembly factor BamE
+BU_RS01005	ssrA	tmRNA	202611	202977	-	367	no		transfer-messenger RNA
+BU_RS01010	grxD	CDS	203108	203434	+	327	no	WP_009874144.1	Grx4 family monothiol glutaredoxin
+BU_RS01015	rnt	CDS	203578	204243	-	666	no	WP_009874145.1	ribonuclease T
+BU_RS01020		CDS	204463	205074	+	612	no	WP_009874146.1	Fe-Mn family superoxide dismutase
+BU_RS01025	pth	CDS	205262	205795	+	534	no	WP_010895991.1	aminoacyl-tRNA hydrolase
+BU_RS01030	ychF	CDS	205836	206924	+	1089	no	WP_009874148.1	redox-regulated ATPase YchF
+BU_RS01035	thrC	CDS	207000	208289	-	1290	no	WP_009874149.1	threonine synthase
+BU_RS01040	thrB	CDS	208296	209225	-	930	no	WP_010895992.1	homoserine kinase
+BU_RS01045	thrA	CDS	209246	211696	-	2451	no	WP_010895993.1	bifunctional aspartate kinase/homoserine dehydrogenase I
+BU_RS01050	hpt	CDS	212355	212855	+	501	no	WP_010895994.1	hypoxanthine phosphoribosyltransferase
+BU_RS01055	panC	CDS	212899	213756	-	858	no	WP_009874153.1	pantoate--beta-alanine ligase
+BU_RS01060	panB	CDS	213771	214562	-	792	no	WP_010895995.1	3-methyl-2-oxobutanoate hydroxymethyltransferase
+BU_RS01065	dksA	CDS	214678	215133	-	456	no	WP_010895996.1	RNA polymerase-binding protein DksA
+BU_RS01070	truA	CDS	215390	216190	+	801	no	WP_010895997.1	tRNA pseudouridine(38-40) synthase TruA
+BU_RS01075	mrcB	CDS	216262	218544	+	2283	no	WP_010895998.1	penicillin-binding protein 1B
+BU_RS01080	secA	CDS	218774	221401	+	2628	no	WP_010895999.1	preprotein translocase subunit SecA
+BU_RS01085		CDS	221477	221851	+	375	no	WP_010896000.1	NUDIX domain-containing protein
+BU_RS01090	coaE	CDS	221834	222487	-	654	no	WP_010896001.1	dephospho-CoA kinase
+BU_RS01095		CDS	222543	223592	+	1050	no	WP_009874161.1	GMP reductase
+BU_RS01100	aceE	CDS	223819	226482	+	2664	no	WP_010896002.1	pyruvate dehydrogenase (acetyl-transferring), homodimeric type
+BU_RS01105		CDS	226495	227703	+	1209	no	WP_009874163.1	2-oxo acid dehydrogenase subunit E2
+BU_RS01110	lpdA	CDS	227748	229169	+	1422	no	WP_009874164.1	dihydrolipoyl dehydrogenase
+BU_RS01120	speD	CDS	229342	230139	-	798	no	WP_010896004.1	adenosylmethionine decarboxylase
+BU_RS01125	speE	CDS	230158	231018	-	861	no	WP_009874167.1	polyamine aminopropyltransferase
+BU_RS01130		CDS	231294	231992	-	699	no	WP_010896005.1	5'-methylthioadenosine/adenosylhomocysteine nucleosidase
+BU_RS01135	erpA	CDS	232056	232400	-	345	no	WP_010896006.1	iron-sulfur cluster insertion protein ErpA
+BU_RS01140	ftsZ	CDS	232634	233788	-	1155	no	WP_010896007.1	cell division protein FtsZ
+BU_RS01145	ftsA	CDS	233846	235102	-	1257	no	WP_009874171.1	cell division protein FtsA
+BU_RS01150		CDS	235298	236220	-	923	yes		D-alanine--D-alanine ligase
+BU_RS01155	murC	CDS	236217	237671	-	1455	no	WP_009874172.1	UDP-N-acetylmuramate--L-alanine ligase
+BU_RS01160	murG	CDS	237714	238778	-	1065	no	WP_010896008.1	undecaprenyldiphospho-muramoylpentapeptide beta-N-acetylglucosaminyltransferase
+BU_RS01165	ftsW	CDS	238775	239932	-	1158	no	WP_407843036.1	cell division protein FtsW
+BU_RS01170	murD	CDS	239971	241293	-	1323	no	WP_010896009.1	UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase
+BU_RS01175	mraY	CDS	241293	242366	-	1074	no	WP_010896010.1	phospho-N-acetylmuramoyl-pentapeptide- transferase
+BU_RS01180	murF	CDS	242360	243727	-	1368	no	WP_010896011.1	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D- alanine ligase
+BU_RS01185	murE	CDS	243724	245217	-	1494	no	WP_010896012.1	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase
+BU_RS01190	ftsI	CDS	245218	246957	-	1740	no	WP_010896013.1	penicillin-binding transpeptidase domain-containing protein
+BU_RS01195	ftsL	CDS	247022	247275	-	254	yes		cell division protein FtsL
+BU_RS01200	rsmH	CDS	247278	248216	-	939	no	WP_009874180.1	16S rRNA (cytosine(1402)-N(4))-methyltransferase RsmH
+BU_RS01205	ilvN	CDS	248338	248814	-	477	no	WP_010896015.1	acetolactate synthase small subunit
+BU_RS01210		CDS	248819	250534	-	1716	no	WP_009874182.1	acetolactate synthase 3 large subunit
+BU_RS03245		CDS	250805	251880	-	1076	yes		FAD:protein FMN transferase
+BU_RS01225	degP	CDS	252152	253588	+	1437	no	WP_010896016.1	serine endoprotease DegP
+BU_RS01230	dapD	CDS	253632	254456	-	825	no	WP_009874185.1	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase
+BU_RS01235	map	CDS	254517	255311	-	795	no	WP_009874186.1	type I methionyl aminopeptidase
+BU_RS01240	rpsB	CDS	255574	256308	+	735	no	WP_009874187.1	30S ribosomal protein S2
+BU_RS01245	tsf	CDS	256385	257191	+	807	no	WP_009874188.1	translation elongation factor Ts
+BU_RS01250	pyrH	CDS	257242	257970	+	729	no	WP_009874189.1	UMP kinase
+BU_RS01255	frr	CDS	258051	258608	+	558	no	WP_010896017.1	ribosome recycling factor
+BU_RS01260	ispC	CDS	258691	259887	+	1197	no	WP_010896018.1	1-deoxy-D-xylulose-5-phosphate reductoisomerase
+BU_RS01265	uppS	CDS	259980	260735	+	756	no	WP_010896019.1	polyprenyl diphosphate synthase
+BU_RS01270	bamA	CDS	260969	262822	+	1854	no	WP_010896020.1	outer membrane protein assembly factor BamA
+BU_RS01275	dnaE	CDS	262859	266344	+	3486	no	WP_010896021.1	DNA polymerase III subunit alpha
+BU_RS01280		CDS	266472	268190	-	1719	no	WP_010896022.1	proline--tRNA ligase
+BU_RS01285	flhB	CDS	268530	269681	+	1152	no	WP_010896023.1	flagellar biosynthesis protein FlhB
+BU_RS01290	flhA	CDS	269674	271764	+	2091	no	WP_010896024.1	flagellar biosynthesis protein FlhA
+BU_RS01295	argS	CDS	271888	273612	-	1725	no	WP_009874199.1	arginine--tRNA ligase
+BU_RS01300		rRNA	274037	275584	+	1548	no		16S ribosomal RNA
+BU_RS01305		tRNA	275640	275716	+	77	no		tRNA-Ile
+BU_RS01310		tRNA	275731	275803	+	73	no		tRNA-Ala
+BU_RS01315	gloB	CDS	275795	276550	-	756	no	WP_009874200.1	hydroxyacylglutathione hydrolase
+BU_RS03170	rnhA	CDS	276591	277060	-	470	yes		ribonuclease HI
+BU_RS01330	dnaQ	CDS	277113	277826	+	714	no	WP_010896025.1	DNA polymerase III subunit epsilon
+BU_RS01335		tRNA	277898	277971	+	74	no		tRNA-Asp
+BU_RS01340	lpcA	CDS	278052	278633	+	582	no	WP_009874204.1	D-sedoheptulose 7-phosphate isomerase
+BU_RS01345	gpt	CDS	278740	279216	+	477	no	WP_009874205.1	xanthine phosphoribosyltransferase
+BU_RS01350		CDS	279317	279901	+	585	no	WP_010896026.1	nucleotide exchange factor GrpE
+BU_RS01355		CDS	279980	280279	-	300	no	WP_010896027.1	RnfH family protein
+BU_RS01360	smpB	CDS	280373	280861	+	489	no	WP_009874208.1	SsrA-binding protein SmpB
+BU_RS01365	tadA	CDS	280870	281355	+	486	no	WP_010896028.1	tRNA adenosine(34) deaminase TadA
+BU_RS01370	acpS	CDS	281356	281736	-	381	no	WP_009874210.1	holo-ACP synthase
+BU_RS01375	era	CDS	281861	282712	-	852	no	WP_010896029.1	GTPase Era
+BU_RS01380	rnc	CDS	282709	283389	-	681	no	WP_009874212.1	ribonuclease III
+BU_RS01385	lepB	CDS	283520	284464	-	945	no	WP_009874213.1	signal peptidase I
+BU_RS01390	lepA	CDS	284480	286273	-	1794	no	WP_164927332.1	translation elongation factor 4
+BU_RS01395	mnmA	CDS	286508	287614	+	1107	no	WP_010896031.1	tRNA 2-thiouridine(34) synthase MnmA
+BU_RS01400	hflD	CDS	287650	288285	+	636	no	WP_009874216.1	high frequency lysogenization protein HflD
+BU_RS01405	purB	CDS	288324	289694	+	1371	no	WP_009874217.1	adenylosuccinate lyase
+BU_RS01410		CDS	289793	290383	+	591	no	WP_231834388.1	transglycosylase SLT domain-containing protein
+BU_RS01415		CDS	290497	291279	+	783	no	WP_010896033.1	enoyl-ACP reductase
+BU_RS01420	rnb	CDS	291466	293415	+	1950	no	WP_010896034.1	exoribonuclease II
+BU_RS01425		CDS	293524	294171	+	648	no	WP_010896035.1	YchE family NAAT transporter
+BU_RS01430	lipB	CDS	294209	294844	+	636	no	WP_009874222.1	lipoyl(octanoyl) transferase LipB
+BU_RS01435	lipA	CDS	294963	295934	+	972	no	WP_010896036.1	lipoyl synthase
+BU_RS01440	pyrF	CDS	296039	296749	+	711	no	WP_010896037.1	orotidine-5'-phosphate decarboxylase
+BU_RS01445	ribA	CDS	296797	297381	+	585	no	WP_009874225.1	GTP cyclohydrolase II
+BU_RS01450		CDS	297485	297892	-	408	no	WP_009874226.1	H-NS family histone-like protein
+BU_RS01455	cls	CDS	298238	299698	-	1461	no	WP_010896038.1	cardiolipin synthase
+BU_RS01460	yciA	CDS	300079	300486	-	408	no	WP_009874228.1	acyl-CoA thioester hydrolase YciA
+BU_RS01465		CDS	300523	301056	-	534	no	WP_010896039.1	septation protein A
+BU_RS01470		CDS	301084	301827	-	744	no	WP_010896040.1	YciC family protein
+BU_RS01475	trpA	CDS	301932	302741	-	810	no	WP_009874231.1	tryptophan synthase subunit alpha
+BU_RS01480	trpB	CDS	302716	303926	-	1211	yes		tryptophan synthase subunit beta
+BU_RS01485	trpCF	CDS	303964	305325	-	1362	no	WP_010896042.1	bifunctional indole-3-glycerol-phosphate synthase TrpC/phosphoribosylanthranilate isomerase TrpF
+BU_RS01490	trpD	CDS	305306	306334	-	1029	no	WP_009874234.1	anthranilate phosphoribosyltransferase
+BU_RS01495		CDS	306569	307492	+	924	no	WP_010896043.1	DMT family transporter
+BU_RS01500	rluB	CDS	307521	308273	+	753	no	WP_010896044.1	23S rRNA pseudouridine(2605) synthase RluB
+BU_RS01505	sohB	CDS	308348	309358	+	1011	no	WP_010896045.1	protease SohB
+BU_RS01510	topA	CDS	309445	312030	+	2586	no	WP_010896046.1	type I DNA topoisomerase
+BU_RS01515		CDS	312083	312883	-	801	no	WP_009874239.1	inositol monophosphatase family protein
+BU_RS01520		CDS	313130	314221	+	1092	no	WP_009874240.1	dual-specificity RNA methyltransferase RlmN
+BU_RS01525	ispG	CDS	314272	315378	+	1107	no	WP_010896047.1	flavodoxin-dependent (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase
+BU_RS01530	hisS	CDS	315404	316675	+	1272	no	WP_010896048.1	histidine--tRNA ligase
+BU_RS01535	glyA	CDS	316735	317988	+	1254	no	WP_010896049.1	serine hydroxymethyltransferase
+BU_RS01540	bioD	CDS	318076	318750	-	675	no	WP_010896050.1	dethiobiotin synthase
+BU_RS01545	bioB	CDS	319115	320146	-	1032	no	WP_010896051.1	biotin synthase BioB
+BU_RS01550	bioA	CDS	320225	321511	+	1287	no	WP_009874246.1	adenosylmethionine--8-amino-7-oxononanoate transaminase
+BU_RS01555	pgl	CDS	321520	322524	-	1005	no	WP_010896052.1	6-phosphogluconolactonase
+BU_RS01560	mfd	CDS	322648	325086	-	2439	no	WP_010896053.1	transcription-repair coupling factor
+BU_RS01565		CDS	325561	326760	+	1200	no	WP_009874249.1	lipoprotein-releasing ABC transporter permease subunit
+BU_RS01570	lolD	CDS	326753	327439	+	687	no	WP_010896054.1	lipoprotein-releasing ABC transporter ATP-binding protein LolD
+BU_RS03190		CDS	327457	327867	+	411	no	WP_231834384.1	hypothetical protein
+BU_RS03195		CDS	328071	328694	+	624	no	WP_226988354.1	FtsX-like permease family protein
+BU_RS01580	gap	CDS	328776	329774	+	999	no	WP_009874251.1	type I glyceraldehyde-3-phosphate dehydrogenase
+BU_RS01585	fldA	CDS	330105	330620	-	516	no	WP_009874252.1	flavodoxin FldA
+BU_RS01590	phrB	CDS	330827	332278	+	1452	no	WP_010896056.1	deoxyribodipyrimidine photo-lyase
+BU_RS01595		CDS	332275	333018	+	744	no	WP_009874254.1	Nif3-like dinuclear metal center hexameric protein
+BU_RS01600		CDS	333143	335872	+	2730	no	WP_010896057.1	2-oxoglutarate dehydrogenase E1 component
+BU_RS01605	sucB	CDS	335888	337150	+	1263	no	WP_010896058.1	dihydrolipoyllysine-residue succinyltransferase
+BU_RS01610	gpmA	CDS	337248	337943	+	696	no	WP_010896059.1	2,3-diphosphoglycerate-dependent phosphoglycerate mutase
+BU_RS01615	pfkA	CDS	338127	339089	+	963	no	WP_009874258.1	6-phosphofructokinase
+BU_RS01620		CDS	339155	339946	+	792	no	WP_010896060.1	MIP/aquaporin family protein
+BU_RS01625	tpiA	CDS	339955	340722	-	768	no	WP_009874260.1	triose-phosphate isomerase
+BU_RS01630	ihfB	CDS	340821	341105	-	285	no	WP_009874261.1	integration host factor subunit beta
+BU_RS01635	rpsA	CDS	341201	342877	-	1677	no	WP_009874262.1	30S ribosomal protein S1
+BU_RS03220		CDS	343005	343391	-	387	no	WP_014498899.1	(d)CMP kinase
+BU_RS03225		CDS	343406	343660	-	255	no	WP_164927334.1	(d)CMP kinase
+BU_RS01650	aroA	CDS	343716	344999	-	1284	no	WP_009874265.1	3-phosphoshikimate 1-carboxyvinyltransferase
+BU_RS01655	serC	CDS	345066	346151	-	1086	no	WP_009874266.1	3-phosphoserine/phosphohydroxythreonine transaminase
+BU_RS01660	serS	CDS	346190	347473	-	1284	no	WP_009874267.1	serine--tRNA ligase
+BU_RS01665	trxB	CDS	347821	348780	+	960	no	WP_010896061.1	thioredoxin-disulfide reductase
+BU_RS01670	infA	CDS	348887	349105	+	219	no	WP_009874269.1	translation initiation factor IF-1
+BU_RS01675	aspS	CDS	349274	351034	+	1761	no	WP_010896062.1	aspartate--tRNA ligase
+BU_RS01680	znuB	CDS	351045	351833	-	789	no	WP_010896063.1	zinc ABC transporter permease subunit ZnuB
+BU_RS01685	znuC	CDS	351891	352607	-	717	no	WP_009874272.1	zinc ABC transporter ATP-binding protein ZnuC
+BU_RS01690	pyk	CDS	353925	355367	-	1443	no	WP_010896064.1	pyruvate kinase
+BU_RS01695	zwf	CDS	355650	357125	+	1476	no	WP_010896065.1	glucose-6-phosphate dehydrogenase
+BU_RS01700	htpX	CDS	357310	358188	+	879	no	WP_009874275.1	protease HtpX
+BU_RS01705	cspC	CDS	358537	358746	+	210	no	WP_009874276.1	transcription antiterminator/RNA stability regulator CspE
+BU_RS01710		CDS	359049	360614	+	1566	no	WP_010896066.1	TerC family protein
+BU_RS01715	tsaB	CDS	360644	361309	+	666	no	WP_010896067.1	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex dimerization subunit type 1 TsaB
+BU_RS01720	minE	CDS	361455	361706	-	252	no	WP_010896068.1	cell division topological specificity factor MinE
+BU_RS01725	minD	CDS	361710	362522	-	813	no	WP_010896069.1	septum site-determining protein MinD
+BU_RS01730	minC	CDS	362549	363262	-	714	no	WP_009874282.1	septum site-determining protein MinC
+BU_RS03230		CDS	363490	363666	+	177	no	WP_009874283.1	hypothetical protein
+BU_RS01735	rsmC	CDS	363663	364505	+	843	no	WP_010896070.1	16S rRNA (guanine(1207)-N(2))-methyltransferase RsmC
+BU_RS01740		tRNA	364527	364610	-	84	no		tRNA-Leu
+BU_RS01745		tRNA	364866	364950	+	85	no		tRNA-Ser
+BU_RS01750		CDS	365056	366105	-	1050	no	WP_010896071.1	OmpA family protein
+BU_RS01755	murJ	CDS	366242	367777	-	1536	no	WP_010896072.1	murein biosynthesis integral membrane protein MurJ
+BU_RS01760	pyrC	CDS	368052	369104	+	1053	no	WP_010896073.1	dihydroorotase
+BU_RS01765		CDS	369124	369552	-	429	no	WP_164927335.1	flagellar protein FlgN
+BU_RS01770	flgA	CDS	369604	370284	-	681	no	WP_010896075.1	flagellar basal body P-ring formation chaperone FlgA
+BU_RS01775	flgB	CDS	370568	370968	+	401	yes		flagellar basal body rod protein FlgB
+BU_RS01780	flgC	CDS	370977	371387	+	411	no	WP_010896077.1	flagellar basal body rod protein FlgC
+BU_RS01785		CDS	371399	372109	+	711	no	WP_009874294.1	flagellar hook assembly protein FlgD
+BU_RS01790		CDS	372150	373376	+	1227	no	WP_009874295.1	flagellar hook protein FlgE
+BU_RS01795	flgF	CDS	373403	374161	+	759	no	WP_009874296.1	flagellar basal-body rod protein FlgF
+BU_RS01800	flgG	CDS	374179	374961	+	783	no	WP_009874297.1	flagellar basal-body rod protein FlgG
+BU_RS01805		CDS	375045	375761	+	717	no	WP_009874298.1	flagellar basal body L-ring protein FlgH
+BU_RS01810		CDS	375942	377099	+	1158	no	WP_009874299.1	flagellar basal body P-ring protein FlgI
+BU_RS01815		CDS	377099	377398	+	300	no	WP_009874300.1	rod-binding protein
+BU_RS01820		CDS	377500	379131	+	1632	no	WP_010896078.1	flagellar hook-associated protein FlgK
+BU_RS01825	rne	CDS	379296	382004	-	2709	no	WP_010896079.1	ribonuclease E
+BU_RS01830	rluC	CDS	382339	383283	+	945	no	WP_009874303.1	23S rRNA pseudouridine(955/2504/2580) synthase RluC
+BU_RS01835	rpmF	CDS	383329	383493	+	165	no	WP_009874304.1	50S ribosomal protein L32
+BU_RS03235		CDS	383914	384393	+	480	no	WP_009874305.1	ACP S-malonyltransferase
+BU_RS03240		CDS	384354	384872	+	519	no	WP_264370732.1	ACP S-malonyltransferase
+BU_RS01850	fabG	CDS	384859	385593	+	735	no	WP_009874307.1	3-oxoacyl-[acyl-carrier-protein] reductase
+BU_RS01855	acpP	CDS	385670	385912	+	243	no	WP_010896080.1	acyl carrier protein
+BU_RS01860	tmk	CDS	385983	386621	+	639	no	WP_010896081.1	dTMP kinase
+BU_RS01865		CDS	386618	387598	+	981	no	WP_010896082.1	DNA polymerase III subunit delta' C-terminal domain-containing protein
+BU_RS01870		CDS	387632	388426	+	795	no	WP_009874311.1	TatD family hydrolase
+BU_RS01875	ptsG	CDS	388523	389956	+	1434	no	WP_009874312.1	PTS glucose transporter subunit IIBC
+BU_RS01880		CDS	389976	390320	+	345	no	WP_009874313.1	histidine triad nucleotide-binding protein
+BU_RS01885		CDS	390379	390906	+	528	no	WP_164927336.1	LpoB-related protein
+BU_RS01890		CDS	391155	392303	-	1149	no	WP_010896084.1	porin
+BU_RS01895	asnS	CDS	392443	393843	-	1401	no	WP_010896085.1	asparagine--tRNA ligase
+BU_RS01900	pncB	CDS	393991	395190	-	1200	no	WP_009874317.1	nicotinate phosphoribosyltransferase
+BU_RS01910	pyrD	CDS	395463	396475	+	1013	yes		quinone-dependent dihydroorotate dehydrogenase
+BU_RS01915	rlmKL	CDS	396651	398756	+	2106	no	WP_009874320.1	bifunctional 23S rRNA (guanine(2069)-N(7))-methyltransferase RlmK/23S rRNA (guanine(2445)-N(2))-methyltransferase RlmL
+BU_RS01920		CDS	398776	400566	+	1791	no	WP_010896086.1	ATP-binding cassette domain-containing protein
+BU_RS01925		CDS	400570	401544	-	975	no	WP_010896087.1	oxygen-dependent tRNA uridine(34) hydroxylase TrhO
+BU_RS01930		CDS	401601	404468	-	2868	no	WP_010896088.1	valine--tRNA ligase
+BU_RS01935		CDS	404545	406044	-	1500	no	WP_010896089.1	leucyl aminopeptidase
+BU_RS01940	argF	CDS	406304	407320	+	1017	no	WP_010896090.1	ornithine carbamoyltransferase
+BU_RS01945	pyrB	CDS	407439	408371	+	933	no	WP_010896091.1	aspartate carbamoyltransferase
+BU_RS01950	pyrI	CDS	408379	408843	+	465	no	WP_009874328.1	aspartate carbamoyltransferase regulatory subunit
+BU_RS01955		CDS	408889	409275	+	387	no	WP_009874329.1	Rid family detoxifying hydrolase
+BU_RS01960		CDS	409362	411167	-	1806	no	WP_009874330.1	DEAD/DEAH family ATP-dependent RNA helicase
+BU_RS01965	pnp	CDS	411548	413671	-	2124	no	WP_009874331.1	polyribonucleotide nucleotidyltransferase
+BU_RS01970	rpsO	CDS	413873	414142	-	270	no	WP_009874332.1	30S ribosomal protein S15
+BU_RS01975	truB	CDS	414247	415185	-	939	no	WP_009874333.1	tRNA pseudouridine(55) synthase TruB
+BU_RS01980	rbfA	CDS	415223	415585	-	363	no	WP_009874334.1	30S ribosome-binding factor RbfA
+BU_RS01985	infB	CDS	415631	418225	-	2595	no	WP_009874335.1	translation initiation factor IF-2
+BU_RS01990	nusA	CDS	418243	419733	-	1491	no	WP_009874336.1	transcription termination factor NusA
+BU_RS01995		tRNA	420075	420160	-	86	no		tRNA-Leu
+BU_RS02000	secG	CDS	420206	420535	-	330	no	WP_009874337.1	preprotein translocase subunit SecG
+BU_RS02005	glmM	CDS	420797	422131	-	1335	no	WP_009874338.1	phosphoglucosamine mutase
+BU_RS02010	ftsH	CDS	422351	424186	-	1836	no	WP_010896092.1	ATP-dependent zinc metalloprotease FtsH
+BU_RS02015	rlmE	CDS	424252	424872	-	621	no	WP_010896093.1	23S rRNA (uridine(2552)-2'-O)-methyltransferase RlmE
+BU_RS02020	greA	CDS	424946	425422	-	477	no	WP_165439039.1	transcription elongation factor GreA
+BU_RS02025		CDS	425949	426191	+	243	no	WP_009874342.1	BolA/IbaG family iron-sulfur metabolism protein
+BU_RS02030	murA	CDS	426253	427503	+	1251	no	WP_010896094.1	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+BU_RS02035	rplU	CDS	427642	427968	+	327	no	WP_009874344.1	50S ribosomal protein L21
+BU_RS02040	rpmA	CDS	427973	428227	+	255	no	WP_009874345.1	50S ribosomal protein L27
+BU_RS02045	cgtA	CDS	428379	429383	+	1005	no	WP_009874346.1	Obg family GTPase CgtA
+BU_RS02050	rpsI	CDS	429451	429843	-	393	no	WP_009874347.1	30S ribosomal protein S9
+BU_RS02055	rplM	CDS	429864	430292	-	429	no	WP_009874348.1	50S ribosomal protein L13
+BU_RS02060		CDS	430544	431701	+	1158	no	WP_010896095.1	chorismate mutase
+BU_RS02065	ffh	CDS	431883	433238	+	1356	no	WP_010896096.1	signal recognition particle protein
+BU_RS02070	rpsP	CDS	433347	433586	+	240	no	WP_009874351.1	30S ribosomal protein S16
+BU_RS02075	rimM	CDS	433588	434118	+	531	no	WP_010896097.1	ribosome maturation factor RimM
+BU_RS02080	trmD	CDS	434133	434846	+	714	no	WP_009874353.1	tRNA (guanosine(37)-N1)-methyltransferase TrmD
+BU_RS02085	rplS	CDS	434945	435292	+	348	no	WP_010896098.1	50S ribosomal protein L19
+BU_RS02090	tldD	CDS	435376	436827	-	1452	no	WP_010896099.1	metalloprotease TldD
+BU_RS02095	aroQ	CDS	436985	437437	+	453	no	WP_009874357.1	type II 3-dehydroquinate dehydratase
+BU_RS02100	fis	CDS	437630	437926	-	297	no	WP_009874358.1	DNA-binding transcriptional regulator Fis
+BU_RS02105	rluD	CDS	438095	439033	-	939	no	WP_009874359.1	23S rRNA pseudouridine(1911/1915/1917) synthase RluD
+BU_RS02110		CDS	439198	439938	+	741	no	WP_009874360.1	outer membrane protein assembly factor BamD
+BU_RS02115	alaS	CDS	440103	442739	+	2637	no	WP_010896100.1	alanine--tRNA ligase
+BU_RS02120	csrA	CDS	442934	443107	+	174	no	WP_009874362.1	carbon storage regulator CsrA
+BU_RS02125		tRNA	443266	443357	+	92	no		tRNA-Ser
+BU_RS02130		tRNA	443375	443448	+	74	no		tRNA-Arg
+BU_RS02135	gshA	CDS	443565	445121	+	1557	no	WP_010896101.1	glutamate--cysteine ligase
+BU_RS02140	metK	CDS	445268	446404	-	1137	no	WP_009874364.1	methionine adenosyltransferase
+BU_RS02145		CDS	446762	447391	+	630	yes		endonuclease
+BU_RS02150		CDS	447363	448124	+	762	no	WP_009874366.1	16S rRNA (uracil(1498)-N(3))-methyltransferase
+BU_RS02155	rpiA	CDS	448198	448869	-	672	no	WP_009874367.1	ribose-5-phosphate isomerase RpiA
+BU_RS02160		tRNA	449056	449130	-	75	no		tRNA-Gln
+BU_RS02165		tRNA	449223	449304	-	82	no		tRNA-Leu
+BU_RS02170		tRNA	449316	449392	-	77	no		tRNA-Met
+BU_RS02175	glnS	CDS	449495	451210	+	1716	no	WP_010896103.1	glutamine--tRNA ligase
+BU_RS02180		CDS	451384	453021	+	1638	no	WP_010896104.1	CTP synthase
+BU_RS02185	eno	CDS	453051	454355	+	1305	no	WP_010896105.1	phosphopyruvate hydratase
+BU_RS02190		CDS	454513	455517	-	1005	no	WP_009874371.1	peptidoglycan DD-metalloendopeptidase family protein
+BU_RS02195	ispF	CDS	455608	456093	-	486	no	WP_009874372.1	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase
+BU_RS02200	ispD	CDS	456109	456822	-	714	no	WP_010896106.1	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+BU_RS02205		CDS	456905	457120	-	216	no	WP_010896107.1	FtsB/FtsL family cell division protein
+BU_RS02210	cysC	CDS	457178	457798	-	621	no	WP_010896108.1	adenylyl-sulfate kinase
+BU_RS02215	cysN	CDS	457799	459220	-	1422	no	WP_010896109.1	sulfate adenylyltransferase subunit CysN
+BU_RS02220	cysD	CDS	459239	460147	-	909	no	WP_009874377.1	sulfate adenylyltransferase subunit CysD
+BU_RS02225	cysG	CDS	460157	461578	-	1422	no	WP_009874378.1	siroheme synthase CysG
+BU_RS02230		CDS	461917	462651	-	735	no	WP_010896110.1	phosphoadenylyl-sulfate reductase
+BU_RS02235	cysI	CDS	462667	464376	-	1710	no	WP_009874380.1	assimilatory sulfite reductase (NADPH) hemoprotein subunit
+BU_RS02240		CDS	464376	466181	-	1806	no	WP_010896111.1	assimilatory sulfite reductase (NADPH) flavoprotein subunit
+BU_RS02245	mutS	CDS	466372	468780	-	2409	no	WP_010896112.1	DNA mismatch repair protein MutS
+BU_RS02250		CDS	468937	469575	+	639	no	WP_009874383.1	DsbA family protein
+BU_RS02255		CDS	469696	470556	+	861	no	WP_010896113.1	5'-3' exonuclease
+BU_RS02260	yihA	CDS	470619	471236	-	618	no	WP_009874385.1	ribosome biogenesis GTP-binding protein YihA/YsxC
+BU_RS02265	typA	CDS	471487	473310	+	1824	no	WP_010896114.1	translational GTPase TypA
+BU_RS02270	gmk	CDS	473433	474056	-	624	no	WP_009874387.1	guanylate kinase
+BU_RS02275	ygfZ	CDS	474156	475115	-	960	no	WP_009874388.1	tRNA-modifying protein YgfZ
+BU_RS02280	prfB	CDS	475285	476383	+	1099	no	WP_226988357.1	peptide chain release factor 2
+BU_RS02285	lysS	CDS	476393	477913	+	1521	no	WP_009874390.1	lysine--tRNA ligase
+BU_RS02290	lysA	CDS	477979	479226	+	1248	no	WP_010896115.1	diaminopimelate decarboxylase
+BU_RS02295	lgt	CDS	479292	480137	+	846	no	WP_010896116.1	prolipoprotein diacylglyceryl transferase
+BU_RS02300	thyA	CDS	480151	480945	+	795	no	WP_010896117.1	thymidylate synthase
+BU_RS02305	miaB	CDS	481012	482331	+	1320	no	WP_010896118.1	tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB
+BU_RS02310	ybeY	CDS	482504	482821	+	318	no	WP_231834390.1	rRNA maturation RNase YbeY
+BU_RS02315	corC	CDS	482902	483777	+	876	no	WP_009874397.1	CNNM family magnesium/cobalt transport protein CorC
+BU_RS02320	leuS	CDS	483881	486460	+	2580	no	WP_010896120.1	leucine--tRNA ligase
+BU_RS02325	holA	CDS	486500	487495	+	996	no	WP_009874399.1	DNA polymerase III subunit delta
+BU_RS02330	nadD	CDS	487518	488162	+	645	no	WP_009874400.1	nicotinate (nicotinamide) nucleotide adenylyltransferase
+BU_RS02335	tusA	CDS	488223	488453	+	231	no	WP_009874401.1	sulfurtransferase TusA
+BU_RS02340	asd	CDS	488600	489715	-	1116	no	WP_010896121.1	aspartate-semialdehyde dehydrogenase
+BU_RS02345		CDS	490011	490601	+	591	no	WP_010896122.1	YhgN family NAAT transporter
+BU_RS02350		CDS	490715	491887	+	1173	no	WP_010896123.1	phosphoglycerate kinase
+BU_RS02355	fbaA	CDS	491903	492979	+	1077	no	WP_009874405.1	class II fructose-bisphosphate aldolase
+BU_RS02360	mscS	CDS	493115	493960	+	846	no	WP_010896124.1	small-conductance mechanosensitive channel MscS
+BU_RS02365	recC	CDS	494019	497231	+	3213	no	WP_010896125.1	exodeoxyribonuclease V subunit gamma
+BU_RS02370	recB	CDS	497248	500772	+	3525	no	WP_010896126.1	exodeoxyribonuclease V subunit beta
+BU_RS02375	recD	CDS	500778	502586	+	1809	no	WP_010896127.1	exodeoxyribonuclease V subunit alpha
+BU_RS02380	argA	CDS	502625	503953	-	1329	no	WP_009874409.1	amino-acid N-acetyltransferase
+BU_RS02385		tRNA	504136	504212	-	77	no		tRNA-Met
+BU_RS02390	mltA	CDS	504321	505400	+	1080	no	WP_009874410.1	murein transglycosylase A
+BU_RS02395	ribE	CDS	505439	505921	+	483	no	WP_010896128.1	6,7-dimethyl-8-ribityllumazine synthase
+BU_RS02400	thiL	CDS	505951	506922	+	972	no	WP_009874412.1	thiamine-phosphate kinase
+BU_RS03210	ribD	CDS	506978	508069	+	1092	yes		bifunctional diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino)uracil reductase RibD
+BU_RS02415	nusB	CDS	508106	508537	+	432	no	WP_010896129.1	transcription antitermination factor NusB
+BU_RS02420	dxs	CDS	508592	510418	-	1827	no	WP_010896130.1	1-deoxy-D-xylulose-5-phosphate synthase
+BU_RS02425		CDS	510476	511324	-	849	no	WP_009874417.1	polyprenyl synthetase family protein
+BU_RS02430		CDS	511376	512548	-	1173	no	WP_010896131.1	MFS transporter
+BU_RS02435		CDS	512622	512966	+	345	no	WP_009874419.1	TusE/DsrC/DsvC family sulfur relay protein
+BU_RS02440	cyoE	CDS	512987	513844	-	858	no	WP_009874420.1	heme o synthase
+BU_RS02445	cyoD	CDS	513872	514189	-	318	no	WP_009874421.1	cytochrome o ubiquinol oxidase subunit IV
+BU_RS02450	cyoC	CDS	514189	514806	-	618	no	WP_009874422.1	cytochrome o ubiquinol oxidase subunit III
+BU_RS02455	cyoB	CDS	514803	516791	-	1989	no	WP_010896132.1	cytochrome o ubiquinol oxidase subunit I
+BU_RS02460	cyoA	CDS	516796	517686	-	891	no	WP_010896133.1	ubiquinol oxidase subunit II
+BU_RS02465		CDS	517985	518299	+	315	no	WP_009874425.1	BolA family protein
+BU_RS02470	tig	CDS	518435	519763	+	1329	no	WP_010896134.1	trigger factor
+BU_RS02475	clpP	CDS	519898	520524	+	627	no	WP_010896135.1	ATP-dependent Clp endopeptidase proteolytic subunit ClpP
+BU_RS02480	clpX	CDS	520623	521912	+	1290	no	WP_009874428.1	ATP-dependent protease ATP-binding subunit ClpX
+BU_RS02485	lon	CDS	522104	524437	+	2334	no	WP_010896136.1	endopeptidase La
+BU_RS02490		CDS	524579	526450	+	1872	no	WP_010896137.1	SurA N-terminal domain-containing protein
+BU_RS02495		CDS	527423	529192	+	1770	no	WP_010896138.1	SmdA family multidrug ABC transporter permease/ATP-binding protein
+BU_RS02500		CDS	529194	530936	+	1743	no	WP_164927337.1	SmdB family multidrug efflux ABC transporter permease/ATP-binding protein
+BU_RS02505	ffs	ncRNA	530941	531036	-	96	no		signal recognition particle sRNA small type
+BU_RS02510	dnaX	CDS	531231	532316	+	1086	no	WP_009874434.1	DNA polymerase III subunit gamma/tau
+BU_RS02515		CDS	532636	532965	+	330	no	WP_009874435.1	YbaB/EbfC family nucleoid-associated protein
+BU_RS02520	htpG	CDS	533111	534985	+	1875	no	WP_009874437.1	molecular chaperone HtpG
+BU_RS02525	adk	CDS	535058	535705	+	648	no	WP_009874438.1	adenylate kinase
+BU_RS02530		tRNA	535710	535783	-	74	no		tRNA-Arg
+BU_RS02535	folD	CDS	535936	536793	+	858	no	WP_010896140.1	bifunctional methylenetetrahydrofolate dehydrogenase/methenyltetrahydrofolate cyclohydrolase FolD
+BU_RS02540	cysS	CDS	536790	538184	-	1395	no	WP_010896141.1	cysteine--tRNA ligase
+BU_RS02545	ybeD	CDS	538445	538708	+	264	no	WP_009874441.1	DUF493 family protein YbeD
+BU_RS02550	cspE	CDS	538815	539024	-	210	no	WP_009874442.1	transcription antiterminator/RNA stability regulator CspE
+BU_RS02555	rrf	rRNA	539313	539428	-	116	no		5S ribosomal RNA
+BU_RS02560		rRNA	539539	542451	-	2913	no		23S ribosomal RNA
+BU_RS02570		tRNA	542615	542687	-	73	no		tRNA-Glu
+BU_RS02575	aroE	CDS	542838	543659	-	822	no	WP_009874444.1	shikimate dehydrogenase
+BU_RS02580		CDS	543652	544179	-	528	no	WP_010896142.1	L-threonylcarbamoyladenylate synthase type 1 TsaC
+BU_RS02585		CDS	544277	544750	-	474	no	WP_009874446.1	DUF494 family protein
+BU_RS02590	def	CDS	544994	545515	+	522	no	WP_009874447.1	peptide deformylase
+BU_RS02595	fmt	CDS	545523	546467	+	945	no	WP_009874448.1	methionyl-tRNA formyltransferase
+BU_RS02600	rplQ	CDS	546594	546986	-	393	no	WP_010896143.1	50S ribosomal protein L17
+BU_RS02605		CDS	547031	548020	-	990	no	WP_010896144.1	DNA-directed RNA polymerase subunit alpha
+BU_RS02610	rpsD	CDS	548049	548669	-	621	no	WP_009874451.1	30S ribosomal protein S4
+BU_RS02615	rpsK	CDS	548695	549090	-	396	no	WP_009874452.1	30S ribosomal protein S11
+BU_RS02620	rpsM	CDS	549108	549464	-	357	no	WP_009874453.1	30S ribosomal protein S13
+BU_RS02625	rpmJ	CDS	549558	549674	-	117	no	WP_009874454.1	50S ribosomal protein L36
+BU_RS02630	secY	CDS	549700	551013	-	1314	no	WP_010896145.1	preprotein translocase subunit SecY
+BU_RS02635	rplO	CDS	551024	551458	-	435	no	WP_009874456.1	50S ribosomal protein L15
+BU_RS02640	rpmD	CDS	551463	551642	-	180	no	WP_009874457.1	50S ribosomal protein L30
+BU_RS02645	rpsE	CDS	551652	552155	-	504	no	WP_009874458.1	30S ribosomal protein S5
+BU_RS02650	rplR	CDS	552171	552539	-	369	no	WP_009874459.1	50S ribosomal protein L18
+BU_RS02655	rplF	CDS	552541	553077	-	537	no	WP_009874460.1	50S ribosomal protein L6
+BU_RS02660	rpsH	CDS	553088	553480	-	393	no	WP_009874461.1	30S ribosomal protein S8
+BU_RS02665	rpsN	CDS	553509	553814	-	306	no	WP_009874462.1	30S ribosomal protein S14
+BU_RS02670	rplE	CDS	553832	554371	-	540	no	WP_009874463.1	50S ribosomal protein L5
+BU_RS02675	rplX	CDS	554386	554700	-	315	no	WP_009874464.1	50S ribosomal protein L24
+BU_RS02680	rplN	CDS	554726	555094	-	369	no	WP_009874465.1	50S ribosomal protein L14
+BU_RS02685	rpsQ	CDS	555209	555463	-	255	no	WP_029585610.1	30S ribosomal protein S17
+BU_RS02690	rpmC	CDS	555460	555657	-	198	no	WP_010896146.1	50S ribosomal protein L29
+BU_RS02695	rplP	CDS	555657	556067	-	411	no	WP_009874468.1	50S ribosomal protein L16
+BU_RS02700	rpsC	CDS	556088	556789	-	702	no	WP_010896147.1	30S ribosomal protein S3
+BU_RS02705	rplV	CDS	556808	557140	-	333	no	WP_009874470.1	50S ribosomal protein L22
+BU_RS02710	rpsS	CDS	557176	557454	-	279	no	WP_009874471.1	30S ribosomal protein S19
+BU_RS02715	rplB	CDS	557474	558295	-	822	no	WP_009874472.1	50S ribosomal protein L2
+BU_RS02720	rplW	CDS	558310	558612	-	303	no	WP_009874473.1	50S ribosomal protein L23
+BU_RS02725	rplD	CDS	558609	559214	-	606	no	WP_010896148.1	50S ribosomal protein L4
+BU_RS02730	rplC	CDS	559232	559861	-	630	no	WP_010896149.1	50S ribosomal protein L3
+BU_RS02735	rpsJ	CDS	559892	560203	-	312	no	WP_009874476.1	30S ribosomal protein S10
+BU_RS02740	tuf	CDS	560535	561719	-	1185	no	WP_009874477.1	elongation factor Tu
+BU_RS02745	fusA	CDS	561787	563895	-	2109	no	WP_009874478.1	elongation factor G
+BU_RS02750	rpsG	CDS	564010	564480	-	471	no	WP_009874479.1	30S ribosomal protein S7
+BU_RS02755	rpsL	CDS	564522	564896	-	375	no	WP_009874480.1	30S ribosomal protein S12
+BU_RS02760	tusB	CDS	565030	565317	-	288	no	WP_009874481.1	sulfurtransferase complex subunit TusB
+BU_RS02765	tusC	CDS	565329	565688	-	360	no	WP_010896150.1	sulfurtransferase complex subunit TusC
+BU_RS02770	tusD	CDS	565707	566093	-	387	no	WP_009874483.1	sulfurtransferase complex subunit TusD
+BU_RS02775	fkpA	CDS	566176	566940	-	765	no	WP_009874484.1	FKBP-type peptidyl-prolyl cis-trans isomerase
+BU_RS02780		CDS	567364	568590	-	1227	no	WP_010896152.1	aspartate aminotransferase family protein
+BU_RS02785	tsgA	CDS	568906	570072	+	1167	no	WP_009874486.1	MFS transporter TsgA
+BU_RS02790	trpS	CDS	570134	571141	-	1008	no	WP_010896153.1	tryptophan--tRNA ligase
+BU_RS02795	rpe	CDS	571164	571850	-	687	no	WP_009874488.1	ribulose-phosphate 3-epimerase
+BU_RS02800	aroB	CDS	572734	573825	-	1092	no	WP_009874489.1	3-dehydroquinate synthase
+BU_RS02805	aroK	CDS	573843	574364	-	522	no	WP_009874490.1	shikimate kinase AroK
+BU_RS02810		tRNA	574865	574949	+	85	no		tRNA-Ser
+BU_RS02815	deoD	CDS	574967	575671	-	705	no	WP_010896154.1	purine-nucleoside phosphorylase
+BU_RS02820		CDS	575715	576938	-	1224	no	WP_010896155.1	phosphopentomutase
+BU_RS02825		CDS	576996	578576	-	1581	no	WP_010896156.1	peptide chain release factor 3
+BU_RS02830		CDS	579687	580265	-	579	no	WP_010896157.1	NfuA family Fe-S biogenesis protein
+BU_RS02835		CDS	580878	581393	-	516	no	WP_009874495.1	single-stranded DNA-binding protein
+BU_RS02840	dnaB	CDS	582063	583460	+	1398	no	WP_009874496.1	replicative DNA helicase
+BU_RS02845	gshB	CDS	583707	584669	+	963	no	WP_010896158.1	glutathione synthase
+BU_RS02850	ruvX	CDS	584680	585087	+	408	no	WP_010896159.1	Holliday junction resolvase RuvX
+BU_RS02855		CDS	585205	585807	+	603	no	WP_009874499.1	YggS family pyridoxal phosphate-dependent enzyme
+BU_RS02860	hemW	CDS	585850	586980	+	1131	no	WP_009874500.1	radical SAM family heme chaperone HemW
+BU_RS02865	trmB	CDS	586987	587706	-	720	no	WP_009874501.1	tRNA (guanosine(46)-N7)-methyltransferase TrmB
+BU_RS02870	mutY	CDS	587804	588856	+	1053	no	WP_010896160.1	A/G-specific adenine glycosylase
+BU_RS02875		CDS	588876	589109	+	234	no	WP_029585621.1	oxidative damage protection protein
+BU_RS02880	murI	CDS	589203	589991	+	789	no	WP_010896161.1	glutamate racemase
+BU_RS02885	sbcB	CDS	589988	591504	-	1517	yes		exodeoxyribonuclease I
+BU_RS02890		CDS	591503	591811	+	309	no	WP_009874506.1	DUF496 family protein
+BU_RS02895		tRNA	591820	591892	-	73	no		tRNA-Asn
+BU_RS02900		tRNA	592027	592099	+	73	no		tRNA-Ile
+BU_RS02905	pyrE	CDS	592193	592834	+	642	no	WP_009874507.1	orotate phosphoribosyltransferase
+BU_RS02910	dut	CDS	592846	593310	-	465	no	WP_009874508.1	dUTP diphosphatase
+BU_RS02915	cysQ	CDS	593354	594103	-	750	no	WP_029585623.1	3'(2'),5'-bisphosphate nucleotidase CysQ
+BU_RS02920	rplI	CDS	594138	594590	-	453	no	WP_009874510.1	50S ribosomal protein L9
+BU_RS02925	rpsR	CDS	594639	594866	-	228	no	WP_009874511.1	30S ribosomal protein S18
+BU_RS02930	rpsF	CDS	594992	595333	-	342	no	WP_009874512.1	30S ribosomal protein S6
+BU_RS02935	rnr	CDS	595499	597694	-	2196	no	WP_014498791.1	ribonuclease R
+BU_RS02940		CDS	597824	599125	-	1302	no	WP_009874514.1	adenylosuccinate synthase
+BU_RS02945	hflC	CDS	599175	600107	-	933	no	WP_010896164.1	protease modulator HflC
+BU_RS02950	hflK	CDS	600110	601330	-	1221	no	WP_010896165.1	FtsH protease activity modulator HflK
+BU_RS02955	miaA	CDS	601487	602395	-	909	no	WP_010896166.1	tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA
+BU_RS02960	mutL	CDS	602433	604187	-	1755	no	WP_010896167.1	DNA mismatch repair endonuclease MutL
+BU_RS02965		CDS	604287	605444	-	1158	no	WP_010896168.1	mannitol-1-phosphate 5-dehydrogenase
+BU_RS02970		CDS	605486	607384	-	1899	no	WP_009874520.1	PTS mannitol transporter subunit IICBA
+BU_RS02975	pgi	CDS	607559	609208	-	1650	no	WP_010896169.1	glucose-6-phosphate isomerase
+BU_RS02980	orn	CDS	609522	610076	+	555	no	WP_010896170.1	oligoribonuclease
+BU_RS02985		tRNA	610164	610239	+	76	no		tRNA-Gly
+BU_RS02990		CDS	610528	611241	+	714	no	WP_009874524.1	N-acetylmuramoyl-L-alanine amidase
+BU_RS02995	rpmE	CDS	611349	611567	-	219	no	WP_009874525.1	50S ribosomal protein L31
+BU_RS03165		CDS	611778	611936	+	159	no	WP_009874527.1	hypothetical protein
+BU_RS03000	hslV	CDS	612155	612685	+	531	no	WP_010896171.1	ATP-dependent protease subunit HslV
+BU_RS03005	hslU	CDS	612698	614029	+	1332	no	WP_010896172.1	ATP-dependent protease ATPase subunit HslU
+BU_RS03010		CDS	614236	614709	+	474	no	WP_009874530.1	Hsp20 family protein
+BU_RS03015		CDS	614786	615544	+	759	no	WP_009874531.1	ferredoxin--NADP(+) reductase
+BU_RS03020	epmA	CDS	615562	616536	-	975	no	WP_010896173.1	elongation factor P--(R)-beta-lysine ligase
+BU_RS03025	coaD	CDS	616608	617105	+	498	no	WP_010896174.1	pantetheine-phosphate adenylyltransferase
+BU_RS03175		CDS	617192	618295	-	1104	no	WP_010896175.1	hypothetical protein
+BU_RS03035		CDS	618288	618626	-	339	no	WP_010896176.1	hypothetical protein
+BU_RS03040		CDS	618781	619521	+	741	no	WP_010896177.1	class I SAM-dependent methyltransferase
+BU_RS03045		CDS	619604	621076	-	1473	no	WP_010896178.1	inorganic phosphate transporter
+BU_RS03050		CDS	621227	622459	-	1233	no	WP_010896179.1	MFS transporter
+BU_RS03055	dapF	CDS	622493	623317	-	825	no	WP_197524185.1	diaminopimelate epimerase
+BU_RS03060	cyaY	CDS	623535	623885	+	351	no	WP_010896181.1	iron donor protein CyaY
+BU_RS03065	hemC	CDS	624014	624958	+	945	no	WP_009874541.1	hydroxymethylbilane synthase
+BU_RS03070		CDS	624955	625302	+	348	no	WP_009874542.1	uroporphyrinogen-III synthase
+BU_RS03075		CDS	625299	625712	+	414	no	WP_014498803.1	uroporphyrinogen-III synthase
+BU_RS03080		tRNA	625718	625794	-	77	no		tRNA-Pro
+BU_RS03085		tRNA	625831	625906	-	76	no		tRNA-His
+BU_RS03090		tRNA	625936	626009	-	74	no		tRNA-Arg
+BU_RS03095	rho	CDS	626196	627455	-	1260	no	WP_009874544.1	transcription termination factor Rho
+BU_RS03100	trxA	CDS	627585	627911	-	327	no	WP_009874545.1	thioredoxin TrxA
+BU_RS03105	rep	CDS	628113	630050	-	1938	no	WP_009874546.1	DNA helicase Rep
+BU_RS03110	ilvC	CDS	630120	631595	-	1476	no	WP_029585629.1	ketol-acid reductoisomerase
+BU_RS03115	ilvD	CDS	631640	633493	-	1854	no	WP_009874548.1	dihydroxy-acid dehydratase
+BU_RS03120		tRNA	633736	633809	-	74	no		tRNA-Trp
+BU_RS03125		CDS	633980	635194	+	1215	no	WP_009874549.1	IscS subfamily cysteine desulfurase
+BU_RS03130	iscU	CDS	635225	635608	+	384	no	WP_009874550.1	Fe-S cluster assembly scaffold IscU
+BU_RS03135	hscB	CDS	635703	636227	+	525	no	WP_010896182.1	Fe-S protein assembly co-chaperone HscB
+BU_RS03140	hscA	CDS	636239	638074	+	1836	no	WP_009874552.1	Fe-S protein assembly chaperone HscA
+BU_RS03145	fdx	CDS	638074	638409	+	336	no	WP_009874553.1	ISC system 2Fe-2S type ferredoxin
+BU_RS03150	der	CDS	638406	639767	-	1362	no	WP_009874554.1	ribosome biogenesis GTPase Der
+BU_RS03155		CDS	639860	640441	-	582	no	WP_009874555.1	YfgM family protein
