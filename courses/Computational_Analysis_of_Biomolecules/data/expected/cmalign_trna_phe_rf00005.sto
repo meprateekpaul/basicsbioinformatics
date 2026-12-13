@@ -1,0 +1,10 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.5
+
+#=GS tRNA-Phe_yeast DE PDB:1EHZ chain A, Saccharomyces cerevisiae
+
+tRNA-Phe_yeast         GCGGAUUUAGCUCAGUuGGGAGAGCGCCAGACUGAAGAUCUGGAGGuCCUGUGUUCGAUCCACAGAAUUCGCaccA
+#=GR tRNA-Phe_yeast PP ****************9666***************************************************84444
+#=GC SS_cons           (((((((,,<<<<___.____>>>>,<<<<<_______>>>>>,,,.,<<<<<_______>>>>>)))))))...:
+#=GC RF                ggggaugUAGCuuAaU.GGUAaaGCauugGaCUuauAAuCcaaAgg.cgcgGGUUCgAaUCCcgccaucccc...A
+//

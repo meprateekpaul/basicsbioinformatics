@@ -1,0 +1,23 @@
+i	j	bases	type	distance_A	status
+1	72	GC	WC	2.88	secondary
+2	71	CG	WC	2.97	secondary
+3	70	GC	WC	2.87	secondary
+4	69	GU	GU	2.91	secondary
+5	68	AU	WC	2.88	secondary
+6	67	UA	WC	2.78	secondary
+7	66	UA	WC	2.73	secondary
+10	25	GC	WC	2.92	secondary
+11	24	CG	WC	2.82	secondary
+12	23	UA	WC	2.95	secondary
+13	22	CG	WC	2.9	secondary
+27	43	CG	WC	2.98	secondary
+28	42	CG	WC	2.98	secondary
+29	41	AU	WC	2.87	secondary
+30	40	GC	WC	3.05	secondary
+31	39	AU	cloverleaf (distorted in 1EHZ)	3.18	secondary
+49	65	CG	WC	3.04	secondary
+50	64	UA	WC	2.79	secondary
+51	63	GC	WC	2.8	secondary
+52	62	UA	WC	2.82	secondary
+53	61	GC	WC	2.87	secondary
+19	56	GC	WC	2.93	tertiary (crosses cloverleaf)

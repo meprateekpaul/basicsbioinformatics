@@ -1,0 +1,1875 @@
+# fasta36 -q -E 10 expected/_tmp/lgb2.fa sequences/course_search_library.fasta
+FASTA searches a protein or DNA sequence data bank
+ version 36.3.8i Nov, 2022
+Please cite:
+ W.R. Pearson & D.J. Lipman PNAS (1988) 85:2444-2448
+
+Query: expected/_tmp/lgb2.fa
+  1>>>sp|P02240|LGB2_LUPLU - 154 aa
+Library: sequences/course_search_library.fasta
+    10869 residues in    90 sequences
+
+Statistics: (shuffled [282]) MLE statistics: Lambda= 0.2220;  K=0.01478
+ statistics sampled from 54 (54) to 281 sequences
+Algorithm: FASTA (3.8 Nov 2011) [optimized]
+Parameters: BL50 matrix (15:-5), open/ext: -10/-2
+ ktup: 2, E-join: 1 (0.822), E-opt: 0.2 (0.6), width:  16
+ Scan time:  0.000
+
+The best scores are:                                      opt bits E(90)
+seed|LGB1_LUPLU/28-146                             ( 119)  683 228.3   3e-63
+seed|LGB1_MEDSA/27-142                             ( 116)  458 156.3 1.4e-41
+seed|HBP1_CASGL/27-146                             ( 120)  383 132.3 2.5e-34
+seed|HBP2_CASGL/33-152                             ( 120)  365 126.5 1.4e-32
+seed|GLB3_LAMSP/30-141                             ( 112)  152 58.3 4.4e-12
+sp|Q9NPG2|NGB_HUMAN                                ( 151)  148 57.0 1.4e-11
+seed|A0ABY4E6T8_VITST/26-133                       ( 108)  135 52.9 1.8e-10
+seed|GLB1_PARCH/37-153                             ( 117)  128 50.6 9.4e-10
+seed|GLB2_CHITH/38-156                             ( 119)  125 49.7 1.9e-09
+seed|GLB10_CHITH/27-145                            ( 119)  119 47.7 7.1e-09
+sp|Q8WWM9|CYGB_HUMAN                               ( 190)  116 46.8 2.2e-08
+seed|GLB2_TYLHE/32-143                             ( 112)  109 44.5 6.1e-08
+sp|P69891|HBG1_HUMAN                               ( 147)  108 44.2   1e-07
+seed|GLB73_CHITH/39-157                            ( 119)  104 42.9   2e-07
+seed|GLB1_CHITH/37-154                             ( 118)  100 41.6 4.8e-07
+sp|P02144|MYG_HUMAN                                ( 154)   97 40.7 1.2e-06
+seed|GLB_TUBTU/29-139                              ( 111)   95 40.0 1.4e-06
+seed|HBB0_MOUSE/26-142                             ( 117)   90 38.4 4.3e-06
+sp|P02100|HBE_HUMAN                                ( 147)   90 38.4 5.5e-06
+seed|HBA_SQUAC/26-136                              ( 111)   88 37.8 6.4e-06
+seed|Q7D9X0_MYCTO/60-162                           ( 103)   87 37.5 7.4e-06
+seed|HBA_LEPPA/26-138                              ( 113)   84 36.5 1.6e-05
+seed|GLB13_CAEEL/126-244                           ( 119)   83 36.2 2.1e-05
+sp|P02008|HBAZ_HUMAN                               ( 142)   82 35.9 3.1e-05
+seed|GLB3_TYLHE/33-143                             ( 111)   80 35.2 3.8e-05
+seed|GLB1B_ANATR/37-152                            ( 116)   80 35.2   4e-05
+seed|HBB2_XENLA/26-142                             ( 117)   80 35.2   4e-05
+seed|GLB6_CHITH/38-156                             ( 119)   79 34.9 5.1e-05
+seed|HBA1_XENBO/27-137                             ( 111)   74 33.3 0.00014
+seed|HBA3_PLEWA/27-137                             ( 111)   72 32.7 0.00022
+seed|HBAZ_CAPHI/27-137                             ( 111)   70 32.0 0.00035
+sp|P02042|HBD_HUMAN                                ( 147)   71 32.4 0.00037
+seed|HBB_LEPPA/25-142                              ( 118)   70 32.0 0.00037
+seed|HMP_ECOLI/26-131                              ( 106)   69 31.7 0.00042
+seed|GLB4_LUMTE/36-146                             ( 111)   68 31.4 0.00054
+seed|HBB_SQUAC/25-137                              ( 113)   68 31.4 0.00055
+seed|GLB1_TYLHE/30-137                             ( 108)   65 30.4   0.001
+seed|HBA1_IGUIG/26-136                             ( 111)   63 29.8  0.0016
+seed|GLB4_TYLHE/33-143                             ( 111)   62 29.5  0.0021
+sp|P68871|HBB_HUMAN                                ( 147)   63 29.8  0.0022
+seed|GLBC_NIPBR/44-161                             ( 118)   61 29.2  0.0027
+seed|HBA_HETPO/33-143                              ( 111)   51 26.0   0.024
+seed|MYG_GALGA/23-138                              ( 116)   48 25.0   0.048
+seed|HBB_ALLMI/25-141                              ( 117)   46 24.4   0.076
+seed|HBBN_AMMLE/20-136                             ( 117)   45 24.0   0.095
+seed|HBB1_CYGMA/26-142                             ( 117)   45 24.0   0.095
+seed|HBA1_PLEWA/27-137                             ( 111)   42 23.1    0.17
+seed|HBB_HETPO/25-136                              ( 112)   41 22.8    0.22
+seed|MYG_HETPO/23-138                              ( 116)   37 21.5    0.55
+seed|HBB1_XENBO/25-141                             ( 117)   36 21.2     0.7
+seed|GLB1_GLYDI/28-141                             ( 114)   35 20.8    0.85
+seed|GLB_PAREP/30-144                              ( 115)   35 20.8    0.86
+seed|HBB_AQUCT/19-135                              ( 117)   35 20.8    0.87
+seed|GLB8_CHITH/25-143                             ( 119)   35 20.8    0.88
+seed|HBAT_HORSE/27-137                             ( 111)   33 20.2     1.3
+seed|HBAM_AQUCT/26-129                             ( 104)   32 19.9     1.5
+seed|HBF1_URECA/28-141                             ( 114)   32 19.9     1.6
+seed|Q18311_CAEEL/52-175                           ( 124)   32 19.9     1.8
+sp|P10599|THIO_HUMAN                               ( 105)   31 19.5     1.9
+seed|GLB1_PHRSO/26-136                             ( 111)   31 19.5       2
+seed|HBA_PANCK/26-137                              ( 112)   31 19.5       2
+seed|GLB_CERRH/29-142                              ( 114)   31 19.5       2
+seed|GLB_APLJU/26-139                              ( 114)   31 19.5       2
+seed|GLBT_CHITH/29-142                             ( 114)   31 19.5       2
+seed|GLBH_TRICO/45-161                             ( 117)   31 19.5     2.1
+seed|GLB_BUSCA/29-147                              ( 119)   30 19.2     2.6
+sp|P99999|CYC_HUMAN                                ( 105)   29 18.9     2.9
+seed|A0A3P7CCD7_NIPBR/27-142                       ( 116)   29 18.9     3.2
+seed|MYG_ALLMI/27-143                              ( 117)   29 18.9     3.2
+seed|GLB_PSEDC/45-162                              ( 118)   29 18.9     3.3
+sp|P69905|HBA_HUMAN                                ( 142)   29 18.9     3.9
+seed|GLBH_CAEEL/32-147                             ( 116)   28 18.6       4
+seed|Q20638_CAEEL/94-218                           ( 125)   28 18.6     4.3
+seed|GLBP1_GLYDI/29-141                            ( 113)   27 18.3     4.8
+sp|P00698|LYSC_CHICK                               ( 147)   28 18.6       5
+sp|P61626|LYSC_HUMAN                               ( 148)   28 18.6     5.1
+seed|Q21978_CAEEL/191-314                          ( 124)   27 18.3     5.3
+seed|GLB2_LUMTE/31-141                             ( 111)   26 17.9     5.9
+seed|HBA1_BOSGR/26-136                             ( 111)   26 17.9     5.9
+seed|MYG_CYPCA/23-136                              ( 114)   26 17.9       6
+sp|P0DP23|CALM1_HUMAN                              ( 149)   27 18.3     6.3
+seed|GLB_ASCSU/45-162                              ( 118)   25 17.6     7.7
+seed|HBAD_ERYML/26-136                             ( 111)   24 17.3       9
+seed|HBAD_PASMO/26-136                             ( 111)   24 17.3       9
+seed|GLB3_CHITH/36-147                             ( 112)   24 17.3     9.1
+sp|P61823|RNAS1_BOVIN                              ( 150)   25 17.6     9.7
+
+>>seed|LGB1_LUPLU/28-146                                  (119 aa)
+ initn: 699 init1: 683 opt: 683  Z-score: 1203.0  bits: 228.3 E(90): 3e-63
+Smith-Waterman score: 683; 88.2% identity (98.3% similar) in 119 aa overlap (28-146:1-119)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                  :::: :::::::.::::::::::.::::::::.
+seed|L                            HRFFTLVLEIAPGAKDLFSFLKGSSEVPQNNPD
+                                          10        20        30   
+
+               70        80        90       100       110       120
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+       :::::::::::.:::::::::.:.:..:::::.::::::::::.::::::::::::::::
+seed|L LQAHAGKVFKLTYEAAIQLQVNGAVASDATLKSLGSVHVSKGVVDAHFPVVKEAILKTIK
+            40        50        60        70        80        90   
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       :::: :::::::.:::::::::::.:        
+seed|L EVVGDKWSEELNTAWTIAYDELAIII        
+           100       110                 
+
+>>seed|LGB1_MEDSA/27-142                                  (116 aa)
+ initn: 376 init1: 250 opt: 458  Z-score: 813.8  bits: 156.3 E(90): 1.4e-41
+Smith-Waterman score: 458; 64.4% identity (83.9% similar) in 118 aa overlap (30-146:3-116)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                    :. .::: ::::: ::::::...:: :..:.
+seed|L                            VFFYTVVLEKAPAAKGLFSFLKNSAEV-QDSPQ
+                                          10        20         30  
+
+               70        80         90       100       110         
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTG-VVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+       ::::: ::: :: ..:.::..:: ::. ::::   :..:: :::.: :: :::::.::::
+seed|L LQAHAEKVFGLVRDSAVQLRATGGVVLGDATL---GAIHVRKGVVDPHFVVVKEALLKTI
+             40        50        60           70        80         
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       ::..: :::::::.:: .::: :: .:        
+seed|L KEAAGDKWSEELNTAWEVAYDALATAI        
+      90       100       110              
+
+>>seed|HBP1_CASGL/27-146                                  (120 aa)
+ initn: 364 init1: 194 opt: 383  Z-score: 683.7  bits: 132.3 E(90): 2.5e-34
+Smith-Waterman score: 383; 47.9% identity (79.0% similar) in 119 aa overlap (29-146:2-120)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                   :.: :..: :: .: .::::: ..:.:.:::.
+seed|H                            LRLFALIIEAAPESKYVFSFLKDSNEIPENNPK
+                                          10        20        30   
+
+               70        80         90       100       110         
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDA-TLKNLGSVHVSKGVADAHFPVVKEAILKTI
+       :.:::. .:: . :.: .:.  : .: :  ::: :::.:... ..: :: :.: :.: ::
+seed|H LKAHAAVIFKTICESATELRQKGHAVWDNNTLKRLGSIHLKNKITDPHFEVMKGALLGTI
+            40        50        60        70        80        90   
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       ::..  .::.:...::: ::..:. .:        
+seed|H KEAIKENWSDEMGQAWTEAYNQLVATI        
+           100       110       120        
+
+>>seed|HBP2_CASGL/33-152                                  (120 aa)
+ initn: 345 init1: 192 opt: 365  Z-score: 652.6  bits: 126.5 E(90): 1.4e-32
+Smith-Waterman score: 365; 50.0% identity (80.0% similar) in 120 aa overlap (29-146:2-120)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVP-QNNP
+                                   .::. ..::::.:. ::::::  :.:: . ::
+seed|H                            LKFFLKIFEIAPSAQKLFSFLKD-SNVPLERNP
+                                          10        20         30  
+
+      60        70        80         90       100       110        
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTG-VVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKT
+       .:..:: .:: .. :.:.::. .: :.: ...::.::. : ..:::: :: :.: :.:.:
+seed|H KLKSHAMSVFLMTCESAVQLRKAGKVTVRESSLKKLGASHFKHGVADEHFEVTKFALLET
+             40        50        60        70        80        90  
+
+      120       130       140       150    
+sp|P02 IKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       :::.:   :: :...::  :::.:. .:        
+seed|H IKEAVPETWSPEMKNAWGEAYDKLVAAI        
+            100       110       120        
+
+>>seed|GLB3_LAMSP/30-141                                  (112 aa)
+ initn: 115 init1:  54 opt: 152  Z-score: 284.5  bits: 58.3 E(90): 4.4e-12
+Smith-Waterman score: 152; 28.3% identity (62.8% similar) in 113 aa overlap (28-140:1-106)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                  : ..  :.. ::.:.:::. ..: .    ..: 
+seed|G                            HFIWTHVFKDAPSARDLFKRVRGDN---IHTPA
+                                          10        20           30
+
+               70        80        90       100       110       120
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+       ..::: .:.  .      :.  ::. :.  : .:.: : :.::. :.. ::.....  ..
+seed|G FRAHATRVLGGLDMCIALLDDEGVLNTQ--LAHLASQHSSRGVSAAQYDVVEHSVMMGVE
+               40        50          60        70        80        
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       . .: .  ..  .::    :              
+seed|G HEIGQNVFDK--DAWQACLDVITGGI        
+       90         100       110          
+
+>>sp|Q9NPG2|NGB_HUMAN                                     (151 aa)
+ initn: 123 init1:  75 opt: 148  Z-score: 275.2  bits: 57.0 E(90): 1.4e-11
+Smith-Waterman score: 148; 22.3% identity (53.4% similar) in 148 aa overlap (4-148:1-146)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQN---
+          . . .  :...::.  . .  .:   .:  .. . :    ::..       :..   
+sp|Q9N    MERPEPELIRQSWRAVSRSPLEHGTVLFARLFALEPDLLPLFQYNCRQFSSPEDCLS
+                  10        20        30        40        50       
+
+        60        70        80        90       100       110       
+sp|P02 NPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILK
+       .::.  :  ::. :: .::.  .:  .   .  : .::  : . ::  . : .: :..: 
+sp|Q9N SPEFLDHIRKVM-LVIDAAVT-NVEDLSSLEEYLASLGRKHRAVGVKLSSFSTVGESLLY
+        60         70         80        90       100       110     
+
+       120       130       140       150    
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+        ... .:  ..    .::.  :  .. ....      
+sp|Q9N MLEKCLGPAFTPATRAAWSQLYGAVVQAMSRGWDGE 
+         120       130       140       150  
+
+>>seed|A0ABY4E6T8_VITST/26-133                            (108 aa)
+ initn: 134 init1: 119 opt: 135  Z-score: 255.4  bits: 52.9 E(90): 1.8e-10
+Smith-Waterman score: 135; 31.6% identity (65.8% similar) in 79 aa overlap (67-145:30-107)
+
+         40        50        60        70        80        90      
+sp|P02 IAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGS
+                                     :.. ..  :: : .. .. .   ..:... 
+seed|A  TTFYKNLFAKHPEVRPLFDMGRQESLEQPKALAMTVLAAAQ-NIENLPAILPAVKKIAV
+                10        20        30        40         50        
+
+        100       110       120       130       140       150    
+sp|P02 VHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+        : . ::: ::.:.: . .: .::::.:   .... .::  ::  .: :         
+seed|A KHCQAGVAAAHYPIVGQELLGAIKEVLGDAATDDILDAWGKAYGVIADVF        
+       60        70        80        90       100                
+
+>>seed|GLB1_PARCH/37-153                                  (117 aa)
+ initn:  81 init1:  40 opt: 128  Z-score: 242.6  bits: 50.6 E(90): 9.4e-10
+Smith-Waterman score: 128; 21.2% identity (60.2% similar) in 118 aa overlap (30-146:3-117)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVP-QNNP
+                                    .:: ..   :::.. :  . : :    ... 
+seed|G                            TDLFIRIFAYDPAAQNKFPQMAGMSASQLRSSR
+                                          10        20        30   
+
+      60        70        80        90       100       110         
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+       ..:::: .: ... :   .:.     .    : .:. .:  . :. ::. .  .......
+seed|G QMQAHAIRVSSIMSEYIEELDSD---ILPELLATLARTHDLNKVGPAHYDLFAKVLMEAL
+            40        50           60        70        80        90
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       .  .:. ....  ..:. :.. .  :.        
+seed|G QAELGSDFNQKTRDSWAKAFSIVQAVL        
+              100       110               
+
+>>seed|GLB2_CHITH/38-156                                  (119 aa)
+ initn:  57 init1:  41 opt: 125  Z-score: 237.3  bits: 49.7 E(90): 1.9e-09
+Smith-Waterman score: 125; 25.0% identity (66.3% similar) in 104 aa overlap (40-142:22-115)
+
+      10        20        30        40        50        60         
+sp|P02 ALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVF
+                                     :.::: . ::::..       . .:::.. 
+seed|G          VDILYYIFKANPDIMAKFPQFAGKDLET-LKGTGQ-------FATHAGRIV
+                        10        20         30               40   
+
+      70         80        90       100       110       120        
+sp|P02 KLVYE-AAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWS
+        .: : .:.. . ... . .. .:.... : ..:.  :.:   . .... ..  :  .:.
+seed|G GFVSEIVALMGNSANMPAMETLIKDMAANHKARGIPKAQFNEFRASLVSYLQSKV--SWN
+            50        60        70        80        90         100 
+
+      130       140       150    
+sp|P02 EELNSAWTIAYDELAIVIKKEMNDAA
+       . :..::: . :..            
+seed|G DSLGAAWTQGLDNVFNMM        
+             110                 
+
+>>seed|GLB10_CHITH/27-145                                 (119 aa)
+ initn:  56 init1:  56 opt: 119  Z-score: 226.9  bits: 47.7 E(90): 7.1e-09
+Smith-Waterman score: 119; 23.5% identity (56.5% similar) in 115 aa overlap (34-146:7-119)
+
+            10        20        30        40        50         60  
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTS-EVPQNNPELQ
+                                     :..  :     :  . : . :. ... .. 
+seed|G                         VEILYTVFKAHPDIMAKFPKFAGKDLEAIKDTADFA
+                                       10        20        30      
+
+             70        80        90        100       110       120 
+sp|P02 AHAGKVFKLVYEAAIQLQVTGVVVTDATL-KNLGSVHVSKGVADAHFPVVKEAILKTIKE
+       .::.... .  : .  :  .:  ..  :: ..::  : ..:.. :.:   .:..   .: 
+seed|G VHASRIIGFFGEYVTLLGSSGNQAAIRTLLHDLGVFHKTRGITKAQFGEFRETMTAYLKG
+         40        50        60        70        80        90      
+
+             130       140       150    
+sp|P02 VVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+           ::. ... .:  :.:.   ::        
+seed|G --HNKWNADISHSWDDAFDKAFSVI        
+          100       110                 
+
+>>sp|Q8WWM9|CYGB_HUMAN                                    (190 aa)
+ initn:  76 init1:  53 opt: 116  Z-score: 218.1  bits: 46.8 E(90): 2.2e-08
+Smith-Waterman score: 116; 24.3% identity (57.4% similar) in 136 aa overlap (4-135:19-151)
+
+                              10        20        30        40     
+sp|P02                MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLF
+                         :.:..   :.. : .. ::       ...  .   :.::. :
+sp|Q8W MEKVPGEMEIERRERSEELSEAERKAVQAMWARLYANCEDVGVAILVRFFVNFPSAKQYF
+               10        20        30        40        50        60
+
+          50           60        70        80        90       100  
+sp|P02 SFLKGTSEVP---QNNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKG
+       : .:   : :   . .:.:. :: .:.  .  .. .:.    :  ...:  .:..:. : 
+sp|Q8W SQFKHM-EDPLEMERSPQLRKHACRVMGALNTVVENLHDPDKV--SSVLALVGKAHALKH
+                70        80        90       100         110       
+
+             110       120       130       140       150           
+sp|P02 -VADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA       
+        :  ..: ... .::... :  .. .  : . ::                          
+sp|Q8W KVEPVYFKILSGVILEVVAEEFASDFPPETQRAWAKLRGLIYSHVTAAYKEVGWVQQVPN
+       120       130       140       150       160       170       
+
+sp|Q8W ATTPPATLPSSGP
+       180       190
+
+>>seed|GLB2_TYLHE/32-143                                  (112 aa)
+ initn:  78 init1:  44 opt: 109  Z-score: 210.1  bits: 44.5 E(90): 6.1e-08
+Smith-Waterman score: 109; 24.5% identity (61.8% similar) in 102 aa overlap (41-142:14-107)
+
+               20        30        40        50        60        70
+sp|P02 LVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFK
+                                     :.:::. ..: .    ..: ..:: ..::.
+seed|G                  IALWKSMFAQDNDARDLFKRVHGED---VHSPAFEAHMARVFN
+                                10        20           30        40
+
+               80        90       100       110       120       130
+sp|P02 LVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEE
+        . ..  .:  :   : .: :..: . :.. :..   : ... ..  ..   .:  ...:
+seed|G GLDRVISSL--TDEPVLNAQLEHLRQQHIKLGITGHMFNLMRTGLAYVLPAQLGRCFDKE
+                 50        60        70        80        90        
+
+              140       150    
+sp|P02 LNSAWTIAYDELAIVIKKEMNDAA
+          ::.  .::.            
+seed|G ---AWAACWDEVIYPGI       
+         100       110         
+
+>>sp|P69891|HBG1_HUMAN                                    (147 aa)
+ initn:  81 init1:  51 opt: 108  Z-score: 206.2  bits: 44.2 E(90): 1e-07
+Smith-Waterman score: 108; 23.2% identity (60.1% similar) in 138 aa overlap (1-135:1-131)
+
+               10        20         30        40        50         
+sp|P02 MGALTESQAALVKSSWEEFNA-NIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNP
+       :: .:: . : . : : . :. .   .:   ...:   .    : :. :...: . ..::
+sp|P69 MGHFTEEDKATITSLWGKVNVEDAGGETLGRLLVVYPWTQRFFDSFGNLSSASAI-MGNP
+               10        20        30        40        50          
+
+      60        70        80         90       100        110       
+sp|P02 ELQAHAGKVFKLVYEAAIQLQ-VTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAILK
+       ...::. ::.  . .:. .:. . :      :. .:. .: .:  .:  .: .. .... 
+sp|P69 KVKAHGKKVLTSLGDATKHLDDLKG------TFAQLSELHCDKLHVDPENFKLLGNVLVT
+      60        70        80              90       100       110   
+
+       120       130       140       150    
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       ..    : ... :....:                   
+sp|P69 VLAIHFGKEFTPEVQASWQKMVTAVASALSSRYH   
+           120       130       140          
+
+>>seed|GLB73_CHITH/39-157                                 (119 aa)
+ initn:  79 init1:  46 opt: 104  Z-score: 201.0  bits: 42.9 E(90): 2e-07
+Smith-Waterman score: 104; 19.6% identity (68.5% similar) in 92 aa overlap (56-146:30-119)
+
+          30        40        50        60        70         80    
+sp|P02 HTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEA-AIQLQVTGV
+                                     ...  . .:: .. ... :. :.. . ...
+seed|G  VDILAAVFAAYPDIQAKFPQFAGKDLASIKDTGAFATHATRIVSFLSEVIALSGNESNA
+                10        20        30        40        50         
+
+           90       100       110       120       130       140    
+sp|P02 VVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAI
+        .... ...::. : ..::. :.:   . :..  ... :  .:.... .::. : :.   
+seed|G SAVNSLVSKLGDDHKARGVSAAQFGEFRTALVAYLSNHV--SWGDNVAAAWNKALDNTYA
+      60        70        80        90         100       110       
+
+          150    
+sp|P02 VIKKEMNDAA
+       ..        
+seed|G IV        
+                 
+
+>>seed|GLB1_CHITH/37-154                                  (118 aa)
+ initn:  67 init1:  45 opt: 100  Z-score: 194.1  bits: 41.6 E(90): 4.8e-07
+Smith-Waterman score: 100; 25.5% identity (58.2% similar) in 110 aa overlap (34-140:7-112)
+
+            10        20        30        40        50         60  
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTS-EVPQNNPELQ
+                                     :..  :  .  :: . : . .  ...:...
+seed|G                         VDILYAVFKANPDIQTAFSQFAGKDLDSIKGTPDFS
+                                       10        20        30      
+
+             70        80         90       100       110       120 
+sp|P02 AHAGKVFKLVYEAAIQLQVTGVVVTD-ATLKNLGSVHVSKGVADAHFPVVKEAILKTIKE
+        :::.:  :  :.   :   . . :  :  :..:. : :.. . :..   .....  .: 
+seed|G KHAGRVVGLFSEVMDLLGNDANTPTILAKAKDFGKSHKSRA-SPAQLDNFRKSLVVYLK-
+         40        50        60        70         80        90     
+
+              130       140       150    
+sp|P02 VVGA-KWSEELNSAWTIAYDELAIVIKKEMNDAA
+         :: ::.  ..:.:. . :              
+seed|G --GATKWDSAVESSWAPVLDFVFSTL        
+            100       110                
+
+>>sp|P02144|MYG_HUMAN                                     (154 aa)
+ initn:  52 init1:  52 opt:  97  Z-score: 186.8  bits: 40.7 E(90): 1.2e-06
+Smith-Waterman score: 97; 23.8% identity (57.6% similar) in 151 aa overlap (1-143:1-144)
+
+               10        20        30        40           50       
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAK---DLFSFLKGTSEVPQN
+       :: :....  :: . : . .:.:: : .. .: ...  : .    : :. ::. .:. . 
+sp|P02 MG-LSDGEWQLVLNVWGKVEADIPGHGQEVLIRLFKGHPETLEKFDKFKHLKSEDEM-KA
+                10        20        30        40        50         
+
+        60        70        80        90       100        110      
+sp|P02 NPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKG-VADAHFPVVKEAIL
+       . .:. :.. :  :.  ..: :.  :    .: .: :.. :..:  .   ..  ..: :.
+sp|P02 SEDLKKHGATV--LTALGGI-LKKKGH--HEAEIKPLAQSHATKHKIPVKYLEFISECII
+       60          70         80          90       100       110   
+
+        120           130       140       150    
+sp|P02 KTIKEV----VGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       ....       ::  .  .:.:  .   ..:           
+sp|P02 QVLQSKHPGDFGADAQGAMNKALELFRKDMASNYKELGFQG 
+           120       130       140       150     
+
+>>seed|GLB_TUBTU/29-139                                   (111 aa)
+ initn:  47 init1:  33 opt:  95  Z-score: 185.9  bits: 40.0 E(90): 1.4e-06
+Smith-Waterman score: 95; 25.2% identity (57.3% similar) in 103 aa overlap (34-131:7-104)
+
+            10        20        30        40        50        60   
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQA
+                                     ... ::  . ::. . : .     . :..:
+seed|G                         LKLWNSIFRDAPEIRGLFKRVDGDNAY---SAEFEA
+                                       10        20           30   
+
+            70        80        90       100       110       120   
+sp|P02 HAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVV
+       :: .:.  . . .:.: .   .. :: : .: : :. ...   .. :  . .: .. . .
+seed|G HAERVLGGL-DMTISL-LDDQAAFDAQLAHLKSQHAERNIKADYYGVFVNELLAVLPDYL
+            40          50        60        70        80        90 
+
+                130       140       150    
+sp|P02 GAK-----WSEELNSAWTIAYDELAIVIKKEMNDAA
+       :.:     ::: :                       
+seed|G GTKLDFKAWSECLGVITGAI                
+             100       110                 
+
+>>seed|HBB0_MOUSE/26-142                                  (117 aa)
+ initn:  88 init1:  46 opt:  90  Z-score: 176.9  bits: 38.4 E(90): 4.3e-06
+Smith-Waterman score: 90; 23.4% identity (62.8% similar) in 94 aa overlap (43-135:19-106)
+
+             20        30        40        50        60        70  
+sp|P02 KSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLV
+                                     : :. :.... . ..::...::. ::.   
+seed|H             GETLGRLLIVYPWTQRFFDKFGNLSSAQAI-MGNPRIKAHGKKVL---
+                           10        20        30         40       
+
+             80        90       100        110       120       130 
+sp|P02 YEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAILKTIKEVVGAKWSEEL
+         ... : : ..     :. .:. .: .:  ::  .: .. . .. ...   : ... : 
+seed|H --TSLGLAVKNMDNLKETFAHLSELHCDKLHADPENFKLLGNMLVIVLSSYFGKEFTAEA
+             50        60        70        80        90       100  
+
+             140       150    
+sp|P02 NSAWTIAYDELAIVIKKEMNDAA
+       ..::                   
+seed|H QAAWQKLVVGVATAL        
+            110               
+
+>>sp|P02100|HBE_HUMAN                                     (147 aa)
+ initn:  61 init1:  46 opt:  90  Z-score: 175.1  bits: 38.4 E(90): 5.5e-06
+Smith-Waterman score: 90; 20.6% identity (56.1% similar) in 155 aa overlap (1-151:1-147)
+
+               10        20        30        40           50       
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLF-SF--LKGTSEVPQN
+       :  .:  . : : : : ..:  . .   . .  .: . : .. .: ::  :.. : .  .
+sp|P02 MVHFTAEEKAAVTSLWSKMN--VEEAGGEALGRLLVVYPWTQRFFDSFGNLSSPSAI-LG
+               10        20          30        40        50        
+
+        60        70        80        90       100        110      
+sp|P02 NPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAIL
+       ::...::. ::.    .:     . ..     .. .:. .: .:  .:  .: .. ....
+sp|P02 NPKVKAHGKKVLTSFGDA-----IKNMDNLKPAFAKLSELHCDKLHVDPENFKLLGNVMV
+        60        70             80        90       100       110  
+
+        120       130       140       150    
+sp|P02 KTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+         .    : ... :...::    . .::.. ....   
+sp|P02 IILATHFGKEFTPEVQAAWQKLVSAVAIALAHKYH   
+            120       130       140          
+
+>>seed|HBA_SQUAC/26-136                                   (111 aa)
+ initn:  65 init1:  45 opt:  88  Z-score: 173.8  bits: 37.8 E(90): 6.4e-06
+Smith-Waterman score: 88; 30.1% identity (60.2% similar) in 83 aa overlap (39-119:12-85)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     :..:  :: .   ..   :. ...::.:::
+seed|H                    AESLARMFATTPSTKTYFSKF---TDFSANGKRVKAHGGKV
+                                  10        20           30        
+
+       70        80         90       100        110       120      
+sp|P02 FKLVYEAAIQLQ-VTGVVVTDATLKNLGSVHVSKGVADAH-FPVVKEAILKTIKEVVGAK
+       .. : .:. .:. :.:       :  :. .: .   .: : ::.. . :: :.       
+seed|H LNAVADATDHLDNVAG------HLDPLAVLHGTTLCVDPHNFPLLTQCILVTLAAHLTEL
+       40        50              60        70        80        90  
+
+        130       140       150    
+sp|P02 WSEELNSAWTIAYDELAIVIKKEMNDAA
+                                   
+seed|H KPETHCALDKFLCEVATAL         
+            100       110          
+
+>>seed|Q7D9X0_MYCTO/60-162                                (103 aa)
+ initn: 106 init1:  56 opt:  87  Z-score: 172.7  bits: 37.5 E(90): 7.4e-06
+Smith-Waterman score: 95; 24.3% identity (51.3% similar) in 115 aa overlap (29-143:2-100)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                   ::.   . .  ...:::         : .   
+seed|Q                            RRFYAHWFALDASVRDLF---------PPDMGA
+                                          10                 20    
+
+               70        80        90       100       110       120
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+        .:  :.... ::   .  ..   :   : : .::  : . ::  ... ....:.  :..
+seed|Q QRAAFGQALHWVYGELVAQRAEEPV---AFLAQLGRDHRKYGVLPTQYDTLRRALYTTLR
+           30        40           50        60        70        80 
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       . .:    .   .::: : :: :           
+seed|Q DYLG----HPSRGAWTDAVDEAAGQS        
+                  90       100           
+
+>>seed|HBA_LEPPA/26-138                                   (113 aa)
+ initn:  57 init1:  37 opt:  84  Z-score: 166.7  bits: 36.5 E(90): 1.6e-05
+Smith-Waterman score: 84; 25.8% identity (56.7% similar) in 97 aa overlap (39-134:12-101)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     :..:. :  . :  .   :: ... :. ::
+seed|H                    GEALARMFSCYPGTKSYFPHF-G-HDFSANNEKVKHHGKKV
+                                  10        20          30         
+
+       70        80        90       100        110       120       
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAILKTIKEVVGAKW
+          . ... .:.       .. :..:.  :. . ..:  .:  . :::. ::    : :.
+seed|H VDAIGQGVQHLHD-----LSSCLHTLSEKHARELMVDPCNFQYLIEAIMTTIAAHYGEKF
+      40        50             60        70        80        90    
+
+       130       140       150    
+sp|P02 SEELNSAWTIAYDELAIVIKKEMNDAA
+       . :.: :                    
+seed|H TPEINCAAEKCLGQIVHVL        
+          100       110           
+
+>>seed|GLB13_CAEEL/126-244                                (119 aa)
+ initn:  47 init1:  33 opt:  83  Z-score: 164.6  bits: 36.2 E(90): 2.1e-05
+Smith-Waterman score: 83; 21.8% identity (53.6% similar) in 110 aa overlap (29-135:2-108)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                   ..:..::   :  : .:.. :  .   . .:.
+seed|G                            SKIFFMVLTAQPDIKAIFGLEKIPTGRLKYDPR
+                                          10        20        30   
+
+               70        80        90       100          110       
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVS---KGVADAHFPVVKEAILK
+       .. ::    : .  .  .:.  : .  .. ..:::. ::.   .:   ... .  : . .
+seed|G FRQHALVYTKTLDFVIRNLDYPGKL--EVYFENLGKRHVAMQGRGFEPGYWETFAECMTQ
+            40        50          60        70        80        90 
+
+       120       130       140       150    
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       .  :  . .    :. ::                   
+seed|G AAVEWEANRQRPTLG-AWRNLISCIISFM        
+             100        110                 
+
+>>sp|P02008|HBAZ_HUMAN                                    (142 aa)
+ initn:  49 init1:  32 opt:  82  Z-score: 161.5  bits: 35.9 E(90): 3.1e-05
+Smith-Waterman score: 82; 19.4% identity (57.5% similar) in 134 aa overlap (3-135:2-126)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+         .::... ... : : .....      . .  ..   : .:  :  .    ..  .. .
+sp|P02  MSLTKTERTIIVSMWAKISTQADTIGTETLERLFLSHPQTKTYFPHF----DLHPGSAQ
+                10        20        30        40            50     
+
+               70        80        90       100        110         
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTI
+       :.::..::   : .:. ...  :     ..:..:. .:.    .: ..: .... .: :.
+sp|P02 LRAHGSKVVAAVGDAVKSIDDIG-----GALSKLSELHAYILRVDPVNFKLLSHCLLVTL
+          60        70             80        90       100       110
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+            : .. : ..::                   
+sp|P02 AARFPADFTAEAHAAWDKFLSVVSSVLTEKYR   
+              120       130       140     
+
+>>seed|GLB3_TYLHE/33-143                                  (111 aa)
+ initn:  62 init1:  45 opt:  80  Z-score: 160.0  bits: 35.2 E(90): 3.8e-05
+Smith-Waterman score: 80; 26.1% identity (58.0% similar) in 119 aa overlap (31-146:4-111)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQ-NNP
+                                     :  .. . : :: .:    :  .: . .. 
+seed|G                            QAIFQELFALDPNAKGVF----GRVNVDKPSEA
+                                          10            20         
+
+      60        70        80        90       100        110        
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSK-GVADAHFPVVKEAILKT
+       . .::. .:.. . . :..:     .. .  ::.:.  :  . ::  ..:  ...:.::.
+seed|G DWKAHVIRVINGL-DLAVNLLEDPKALQEE-LKHLARQHRERSGVKAVYFDEMEKALLKV
+      30        40         50         60        70        80       
+
+      120       130        140       150    
+sp|P02 IKEVVGAKWSEELNS-AWTIAYDELAIVIKKEMNDAA
+       . .:     : ..:: ::   . ..: ::        
+seed|G LPQV-----SSHFNSGAWDRCFTRIADVI        
+        90            100       110         
+
+>>seed|GLB1B_ANATR/37-152                                 (116 aa)
+ initn:  49 init1:  49 opt:  80  Z-score: 159.6  bits: 35.2 E(90): 4e-05
+Smith-Waterman score: 80; 21.0% identity (60.0% similar) in 105 aa overlap (34-135:7-105)
+
+            10        20        30        40        50        60   
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQA
+                                     ... . ::.  :. : :   . ..: .:..
+seed|G                         LMLMANLFKTSSAARTKFARL-GDVSAGKDNSKLRG
+                                       10        20         30     
+
+            70        80           90       100       110       120
+sp|P02 HAGKVFKLVYEAAIQLQVTGVVVTD---ATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+       :.   . :.:  :.:  . ..  .:    ......  :... ..  .:  .   . .:.:
+seed|G HS---ITLMY--ALQNFIDALDNVDRLKCVVEKFAVNHINRQISADEFGEIVGPLRQTLK
+             40          50        60        70        80        90
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+         .:. ..:.  :::                   
+seed|G ARMGSYFDEDTVSAWASLVAVVQAAL        
+              100       110              
+
+>>seed|HBB2_XENLA/26-142                                  (117 aa)
+ initn:  56 init1:  37 opt:  80  Z-score: 159.6  bits: 35.2 E(90): 4e-05
+Smith-Waterman score: 80; 20.0% identity (61.0% similar) in 105 aa overlap (34-135:7-106)
+
+            10        20        30        40        50          60 
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQ--NNPEL
+                                     .: . : ..  :: . . :.     .: ..
+seed|H                         HDALGRLLIVYPWTQRYFSNFGNLSNSAAVAGNAKV
+                                       10        20        30      
+
+              70        80        90       100        110       120
+sp|P02 QAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAILKTIK
+       :::. ::.. : .:     .. .  . ..:..:...:...  .:  .:     ... .. 
+seed|H QAHGKKVLSAVGNA-----ISHIDSVKSSLQQLSKIHATELFVDPENFKRFGGVLVIVLG
+         40        50             60        70        80        90 
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+         .:. .. ....::                   
+seed|H AKLGTAFTPKVQAAWEKFIAVLVDGL        
+             100       110               
+
+>>seed|GLB6_CHITH/38-156                                  (119 aa)
+ initn:  55 init1:  39 opt:  79  Z-score: 157.7  bits: 34.9 E(90): 5.1e-05
+Smith-Waterman score: 79; 19.8% identity (58.1% similar) in 86 aa overlap (56-140:30-113)
+
+          30        40        50        60        70         80    
+sp|P02 HTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEA-AIQLQVTGV
+                                     ...  . .:: .. ... :. ..  . ...
+seed|G  VDILYAVFKAYPDIMAKFPQFAGKDLDSIKDSAAFATHATRIVSFLSEVISLAGSDANI
+                10        20        30        40        50         
+
+           90       100       110       120       130       140    
+sp|P02 VVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAI
+        . .   :.:.. :  .::.  .:   . :..  .:  ..     :  .:::.: :    
+seed|G PAIQNLAKELATSHKPRGVSKDQFTEFRTALFTYLKAHINFDGPTE--TAWTLALDTTYA
+      60        70        80        90       100         110       
+
+          150    
+sp|P02 VIKKEMNDAA
+                 
+seed|G ML        
+                 
+
+>>seed|HBA1_XENBO/27-137                                  (111 aa)
+ initn:  49 init1:  34 opt:  74  Z-score: 149.6  bits: 33.3 E(90): 0.00014
+Smith-Waterman score: 74; 25.6% identity (57.9% similar) in 121 aa overlap (28-145:5-107)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                  .:.:.    . : .:  :     : .  .:. .
+seed|H                        GEALYRMFL----VNPKTKTYFP----TFDFHHNSKQ
+                                          10            20         
+
+               70        80         90       100        110        
+sp|P02 LQAHAGKVFKLVYEAAIQLQ-VTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKT
+       ..::. ::   . ::. .:. ..:      .:..:...:.    .: ..::.. . ::  
+seed|H ISAHGKKVVDALNEASNHLDNIAG------SLSKLSDLHAYDLRVDPGNFPLLAHNILV-
+      30        40        50              60        70        80   
+
+      120       130       140        150    
+sp|P02 IKEVVGAKWSEELNSAWTIAYDE-LAIVIKKEMNDAA
+          ::. .. .... :   : :. :: :         
+seed|H ---VVAMNFPKQFDPATHKALDKFLATVSSVL     
+                90       100       110      
+
+>>seed|HBA3_PLEWA/27-137                                  (111 aa)
+ initn:  90 init1:  49 opt:  72  Z-score: 146.1  bits: 32.7 E(90): 0.00022
+Smith-Waterman score: 72; 20.2% identity (63.1% similar) in 84 aa overlap (53-135:22-100)
+
+             30        40        50        60        70        80  
+sp|P02 IPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVT
+                                     ..  .. ... :.:::.. . ::: ...  
+seed|H          GEALDRLFASFGQTRTYFSHFDLSPGSADVKRHGGKVLSAIGEAAKHIDSM
+                        10        20        30        40        50 
+
+             90       100        110       120       130       140 
+sp|P02 GVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDE
+            : .:..:...:. .  .: ..: .... :  ..     : .. . ..::      
+seed|H -----DQALSKLSDLHAYNLRVDPGNFQLLSHCIQAVLAAHFPADFTPQCQAAWDKFLAA
+                   60        70        80        90       100      
+
+             150    
+sp|P02 LAIVIKKEMNDAA
+                    
+seed|H VSAVL        
+        110         
+
+>>seed|HBAZ_CAPHI/27-137                                  (111 aa)
+ initn:  60 init1:  31 opt:  70  Z-score: 142.7  bits: 32.0 E(90): 0.00035
+Smith-Waterman score: 70; 22.4% identity (57.1% similar) in 98 aa overlap (39-135:12-100)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     : ::  :  .    .. ... .:.::..::
+seed|H                    TETLERLFSCYPQAKTYFPHF----DLHSGSAQLRAHGSKV
+                                  10        20            30       
+
+       70        80        90       100        110       120       
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTIKEVVGAKW
+             ::.   : ..  . ..:..:. .:.    .: ..:  ... .: :.     : .
+seed|H V-----AAVGDAVKSIDNVTSALSKLSELHAYVLRVDPVNFKFLSHCLLVTLASHFPADF
+             40        50        60        70        80        90  
+
+       130       140       150    
+sp|P02 SEELNSAWTIAYDELAIVIKKEMNDAA
+       . . ..::                   
+seed|H TADAHAAWDKFLSIVSGVL        
+            100       110         
+
+>>sp|P02042|HBD_HUMAN                                     (147 aa)
+ initn:  61 init1:  46 opt:  71  Z-score: 142.2  bits: 32.4 E(90): 0.00037
+Smith-Waterman score: 71; 20.3% identity (58.0% similar) in 138 aa overlap (1-135:1-131)
+
+               10        20        30        40         50         
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLF-SFLKGTS-EVPQNN
+       :  ::  . . :.. : . :..         .::  . : .. .: ::   .: .. ..:
+sp|P02 MVHLTPEEKTAVNALWGKVNVDAVGGEALGRLLV--VYPWTQRFFESFGDLSSPDAVMGN
+               10        20        30          40        50        
+
+       60        70        80        90       100        110       
+sp|P02 PELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAILK
+       :...::. ::.    ..  .:.        .:...:. .: .:  .:  .: .. .... 
+sp|P02 PKVKAHGKKVLGAFSDGLAHLDNL-----KGTFSQLSELHCDKLHVDPENFRLLGNVLVC
+       60        70        80             90       100       110   
+
+       120       130       140       150    
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       .. .  : ... ....:.                   
+sp|P02 VLARNFGKEFTPQMQAAYQKVVAGVANALAHKYH   
+           120       130       140          
+
+>>seed|HBB_LEPPA/25-142                                   (118 aa)
+ initn:  55 init1:  40 opt:  70  Z-score: 142.2  bits: 32.0 E(90): 0.00037
+Smith-Waterman score: 70; 27.6% identity (56.2% similar) in 105 aa overlap (34-133:7-105)
+
+            10        20        30        40           50        60
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLF-SF--LKGTSEVPQNNPE
+                                     :: . : .:  : ::  :.. . . .:: .
+seed|H                         ANTLERVLIVFPWTKRYFNSFGDLSSPGAIKHNN-K
+                                       10        20        30      
+
+               70        80        90       100        110         
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAH-FPVVKEAILKTI
+       ..::. ::.  . : . ..   : .   . : ::. .:  :  .: : : :. . .   .
+seed|H VSAHGRKVLAAIIECTRHF---GNI--KGHLANLSHLHSEKLHVDPHNFRVLGQCLRIEL
+          40        50             60        70        80        90
+
+     120        130       140       150    
+sp|P02 KEVVGAK-WSEELNSAWTIAYDELAIVIKKEMNDAA
+         ..: : .. : :.                     
+seed|H AAALGFKEFTPERNAYFQKFMDVISHSL        
+              100       110                
+
+>>seed|HMP_ECOLI/26-131                                   (106 aa)
+ initn:  52 init1:  36 opt:  69  Z-score: 141.3  bits: 31.7 E(90): 0.00042
+Smith-Waterman score: 69; 27.3% identity (61.8% similar) in 55 aa overlap (91-145:53-105)
+
+               70        80        90       100       110       120
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+                                     ...... :.:  .   .. .: : .: :. 
+seed|H QRNGDQREALFNAIAAYASNIENLPALLPAVEKIAQKHTSFQIKPEQYNIVGEHLLATLD
+             30        40        50        60        70        80  
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       :. .   ..:. .::  ::  :: :         
+seed|H EMFSP--GQEVLDAWGKAYGVLANVF        
+               90       100              
+
+>>seed|GLB4_LUMTE/36-146                                  (111 aa)
+ initn:  43 init1:  43 opt:  68  Z-score: 139.2  bits: 31.4 E(90): 0.00054
+Smith-Waterman score: 68; 25.6% identity (65.1% similar) in 86 aa overlap (39-123:12-92)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     :..: ::  .:   . :... :...:  .:
+seed|G                    RAVFDDLFKHYPTSKALFERVK--IDEPESG-EFKSHLVRV
+                                  10        20           30        
+
+       70        80        90       100        110       120       
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVS-KGVADAHFPVVKEAILKTIKEVVGAKW
+        . . .  :.: .  ..: .. : .:.. :.. :::.  .:  . ::. ... .:.    
+seed|G ANGL-DLLINL-LDDTLVLQSHLGHLADQHIQRKGVTKEYFRGIGEAFARVLPQVLSCFN
+       40          50        60        70        80        90      
+
+       130       140       150    
+sp|P02 SEELNSAWTIAYDELAIVIKKEMNDAA
+                                  
+seed|G VDAWNRCFHRLVARI            
+        100       110             
+
+>>seed|HBB_SQUAC/25-137                                   (113 aa)
+ initn:  63 init1:  43 opt:  68  Z-score: 139.1  bits: 31.4 E(90): 0.00055
+Smith-Waterman score: 68; 18.8% identity (55.4% similar) in 112 aa overlap (25-136:2-103)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                               :  .:.:.    . : .:  :  .: ...   ..  
+seed|H                        AKALERLFV----VYPWTKTYF--VKFNGKFHASDST
+                                          10          20        30 
+
+               70        80        90       100       110       120
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+       .:.::::: . .  :  ... .    .. . :.   .::.      .: .. . .   . 
+seed|H VQTHAGKVVSALTVAYNHIDDVKPHFVELSKKHYEELHVDP----ENFKLLANCLEVELG
+              40        50        60        70            80       
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       ...  ... :...::.                  
+seed|H HALHKEFTPEVQAAWSKFSNVVVDAL        
+        90       100       110           
+
+>>seed|GLB1_TYLHE/30-137                                  (108 aa)
+ initn:  62 init1:  46 opt:  65  Z-score: 134.2  bits: 30.4 E(90): 0.001
+Smith-Waterman score: 65; 24.0% identity (52.9% similar) in 104 aa overlap (42-144:14-105)
+
+              20        30        40        50        60        70 
+sp|P02 VKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKL
+                                     ..::. ..: .     .::..::  .::  
+seed|G                  IDVFNNFFRTNPDRSLFNRVNGDNVY---SPEFKAHMVRVFAG
+                                10        20           30        40
+
+              80        90       100       110       120        130
+sp|P02 VYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVV-GAKWSEE
+        ..  :.. .    : : .: . .. : . :.    : .  .....:: : . ::     
+seed|G -FDILISV-LDDKPVLDQALAHYAAFHKQFGTIP--FKAFGQTMFQTIAEHIHGAD----
+                 50        60        70          80        90      
+
+              140       150    
+sp|P02 LNSAWTIAYDELAIVIKKEMNDAA
+         .::   : :  .          
+seed|G -IGAWRACYAEQIVTGI       
+             100               
+
+>>seed|HBA1_IGUIG/26-136                                  (111 aa)
+ initn:  44 init1:  30 opt:  63  Z-score: 130.5  bits: 29.8 E(90): 0.0016
+Smith-Waterman score: 63; 26.8% identity (61.0% similar) in 82 aa overlap (39-119:12-84)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     ::.:  :. .    ..  .. ...::. ::
+seed|H                    VEALTRLFLAYPATKTYFAHF----DLNPGSAQIKAHGKKV
+                                  10        20            30       
+
+       70        80        90       100        110       120       
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTIKEVVGAKW
+          . .:. .:.     . :: : .:...:. :  .: ..: .. . :: ::        
+seed|H VDALTQAVNNLDD----IPDA-LAKLADLHAEKLRVDPVNFGLLGHCILVTIAAHNHGPL
+        40        50             60        70        80        90  
+
+       130       140       150    
+sp|P02 SEELNSAWTIAYDELAIVIKKEMNDAA
+                                  
+seed|H KADVALSMDKFLTKVAKTL        
+            100       110         
+
+>>seed|GLB4_TYLHE/33-143                                  (111 aa)
+ initn:  67 init1:  35 opt:  62  Z-score: 128.8  bits: 29.5 E(90): 0.0021
+Smith-Waterman score: 62; 26.1% identity (53.8% similar) in 119 aa overlap (30-146:3-111)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                    .:  ..::  :.: ::   : ..    ..::
+seed|G                            RLLFEELFEIDGATKGLF---KRVNVDDTHSPE
+                                          10           20        30
+
+               70        80         90       100        110        
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVT-DATLKNLGSVHVSK-GVADAHFPVVKEAILKT
+         ::   :...:      . : :   : .. . .:.  : .. :   ..:    .:. ..
+seed|G EFAH---VLRVVNGLDTLIGVLGDSDTLNSLIDHLAEQHKARAGFKTVYFKEFGKALNHV
+                  40        50        60        70        80       
+
+      120       130       140       150    
+sp|P02 IKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       . ::..  .. :   ::.  .: :. ::        
+seed|G LPEVASC-FNPE---AWNHCFDGLVDVI        
+        90           100       110         
+
+>>sp|P68871|HBB_HUMAN                                     (147 aa)
+ initn:  64 init1:  49 opt:  63  Z-score: 128.3  bits: 29.8 E(90): 0.0022
+Smith-Waterman score: 63; 19.6% identity (57.2% similar) in 138 aa overlap (1-135:1-131)
+
+               10        20        30        40          50        
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLF-SFLK-GTSEVPQNN
+       :  ::  . . : . : .  .:. .   . .  .: . : .. .: ::   .: .. ..:
+sp|P68 MVHLTPEEKSAVTALWGK--VNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGN
+               10          20        30        40        50        
+
+       60        70        80        90       100        110       
+sp|P02 PELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAILK
+       :...::. ::.    ..  .:.        .:. .:. .: .:  .:  .: .. .... 
+sp|P68 PKVKAHGKKVLGAFSDGLAHLDNL-----KGTFATLSELHCDKLHVDPENFRLLGNVLVC
+       60        70        80             90       100       110   
+
+       120       130       140       150    
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       .. .  : ...  ...:.                   
+sp|P68 VLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH   
+           120       130       140          
+
+>>seed|GLBC_NIPBR/44-161                                  (118 aa)
+ initn:  76 init1:  51 opt:  61  Z-score: 126.6  bits: 29.2 E(90): 0.0027
+Smith-Waterman score: 61; 21.9% identity (53.1% similar) in 96 aa overlap (42-135:12-107)
+
+              20        30        40        50        60         70
+sp|P02 VKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV-FK
+                                     ::: .:.::. .   .. . . .  :    
+seed|G                    IDFYKFFFTHHKDLRKFFKGAENFGADDVQKSKRFEKQGTA
+                                  10        20        30        40 
+
+               80         90       100       110       120         
+sp|P02 LVYEAAIQLQV-TGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSE
+       :.  . .  .:  . .:  . ...: . : ..::    . .  . .   . :  ::: : 
+seed|G LLLAVHVLANVYDNQAVFHGFVRELMNRHEKRGVDPKLWKIFFDDVWVPFLESKGAKLSG
+              50        60        70        80        90       100 
+
+     130       140       150    
+sp|P02 ELNSAWTIAYDELAIVIKKEMNDAA
+       . ..::                   
+seed|G DAKAAWKELNKNFNSEA        
+             110                
+
+>>seed|HBA_HETPO/33-143                                   (111 aa)
+ initn:  39 init1:  39 opt:  51  Z-score: 109.8  bits: 26.0 E(90): 0.024
+Smith-Waterman score: 51; 26.5% identity (58.8% similar) in 34 aa overlap (46-79:16-49)
+
+          20        30        40        50        60        70     
+sp|P02 WEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEA
+                                     :..:  ..     : ..::..::   . .:
+seed|H                AEALARMFTVYAATKSYFKDYKDFTAAAPSIKAHGAKVVTALAKA
+                              10        20        30        40     
+
+          80        90       100       110       120       130     
+sp|P02 AIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAW
+         .:                                                        
+seed|H CDHLDDLKTHLHKLATFHGSELKVDPANFQYLSYCLEVALAVHLTEFSPETHCALDKFLT
+          50        60        70        80        90       100     
+
+>>seed|MYG_GALGA/23-138                                   (116 aa)
+ initn:  62 init1:  43 opt:  48  Z-score: 104.2  bits: 25.0 E(90): 0.048
+Smith-Waterman score: 48; 26.9% identity (52.2% similar) in 67 aa overlap (88-154:40-101)
+
+        60        70        80        90       100       110       
+sp|P02 NPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILK
+                                     :..:: ::..  .::  .   ::   :  .
+seed|M QYPESQSYFPKLKNKSLGELKDTADIKAQADTVLKALGNIVKKKG--NHSQPVKALAATH
+      10        20        30        40        50          60       
+
+       120       130       140       150                   
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA               
+          . .  ..  ...   :::   :. .  .:::  :               
+seed|M ITTHKIPPHYFTKIT---TIAVGVLSEMYPSEMNAQAQEAFSGAFKSICSDI
+        70        80           90       100       110      
+
+>>seed|HBB_ALLMI/25-141                                   (117 aa)
+ initn:  41 init1:  41 opt:  46  Z-score: 100.7  bits: 24.4 E(90): 0.076
+Smith-Waterman score: 46; 25.8% identity (56.5% similar) in 62 aa overlap (57-116:32-87)
+
+         30        40        50        60        70        80      
+sp|P02 THRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQ-VTGVV
+                                     .: ..: :. ::.    ::. .:. . :  
+seed|H DALSRMLIVYPWKRRYFEHFGKMCNAHDILHNSKVQEHGKKVLASFGEAVKHLDNIKG--
+              10        20        30        40        50           
+
+          90       100        110       120       130       140    
+sp|P02 VTDATLKNLGSVHVSKGVADA-HFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAI
+            . ::...:  :  .:  .: .. . :.                            
+seed|H ----HFANLSKLHCEKFHVDPENFKLLGDIIIIVLAAHHPEDFSVECHAAFQKLVRQVAA
+          60        70        80        90       100       110     
+
+          150    
+sp|P02 VIKKEMNDAA
+                 
+seed|H AL        
+                 
+
+>>seed|HBBN_AMMLE/20-136                                  (117 aa)
+ initn:  59 init1:  45 opt:  45  Z-score: 99.0  bits: 24.0 E(90): 0.095
+Smith-Waterman score: 45; 37.5% identity (58.3% similar) in 24 aa overlap (61-84:90-113)
+
+               40        50        60        70        80        90
+sp|P02 FILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDAT
+                                     :  : :: :.   .: ..  :.::      
+seed|H AFASLSZLHCBKLHVBPZBFRLLGBVLVVVLARHFGKZFBPZLZAZFZKVVAGVASAL  
+      60        70        80        90       100       110         
+
+              100       110       120       130       140       150
+sp|P02 LKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEM
+
+>>seed|HBB1_CYGMA/26-142                                  (117 aa)
+ initn:  57 init1:  40 opt:  45  Z-score: 99.0  bits: 24.0 E(90): 0.095
+Smith-Waterman score: 47; 20.9% identity (56.5% similar) in 115 aa overlap (24-135:1-106)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKG--TSEVPQNN
+                              ::   : .:    . : ..  :: . .  ..:.  .:
+seed|H                        PKALSRCLI----VYPWTQRHFSGFGNLYNAEAIIGN
+                                          10        20        30   
+
+       60        70        80        90       100        110       
+sp|P02 PELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADA-HFPVVKEAILK
+        .. ::. ::.. . ..  ...     ..::   .:...:  :  .:  .: .... :  
+seed|H ANVAAHGIKVLHGLDRGLKNMDN----IVDA-YAELSTLHSEKLHVDPDNFKLLSDCITI
+            40        50            60         70        80        
+
+       120       130       140       150    
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       ..   .:  .. : ..:.                   
+seed|H VLAAKLGKAFTAETQAAFQKFMAVVVSAL        
+       90       100       110               
+
+>>seed|HBA1_PLEWA/27-137                                  (111 aa)
+ initn:  41 init1:  41 opt:  42  Z-score: 94.2  bits: 23.1 E(90): 0.17
+Smith-Waterman score: 49; 23.1% identity (61.5% similar) in 65 aa overlap (53-116:22-81)
+
+             30        40        50        60        70        80  
+sp|P02 IPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVT
+                                     .. . .  :..:. ::      .:.   :.
+seed|H          AEALYRMFCCMPTTRIYFPAKDLSERSSYLHSHGKKVV-----GALTNAVA
+                        10        20        30             40      
+
+             90       100        110       120       130       140 
+sp|P02 GVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDE
+        .   :.....:.. :. . ..: :.:: . . ::                         
+seed|H HIDDIDTAFSKLSDKHAEELMVDPANFPKLAHNILVVLGIHLKPHFTYSVHRSVDKFLST
+         50        60        70        80        90       100      
+
+             150    
+sp|P02 LAIVIKKEMNDAA
+                    
+seed|H VAYVL        
+        110         
+
+>>seed|HBB_HETPO/25-136                                   (112 aa)
+ initn:  38 init1:  38 opt:  41  Z-score: 92.4  bits: 22.8 E(90): 0.22
+Smith-Waterman score: 41; 26.7% identity (45.3% similar) in 75 aa overlap (25-99:2-69)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                               :   :.::    . : .   :. ::   :    .  
+seed|H                        AKALARMFI----VYPWTTRYFGNLK---EFTACSYG
+                                          10        20           30
+
+               70        80        90       100       110       120
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+       .. :: ::   .  :. .:  .    :: . :.   .::                     
+seed|H VKEHAKKVTGALGVAVTHLGDVKSQFTDLSKKHAEELHVDVESFKLLAKCFVVELGILLK
+               40        50        60        70        80        90
+
+              130       140       150    
+sp|P02 EVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+                                         
+seed|H DKFAPQTQAIWEKYFGVVVDAI            
+              100       110              
+
+>>seed|MYG_HETPO/23-138                                   (116 aa)
+ initn:  46 init1:  33 opt:  37  Z-score: 85.2  bits: 21.5 E(90): 0.55
+Smith-Waterman score: 65; 21.4% identity (56.3% similar) in 103 aa overlap (42-139:15-109)
+
+              20        30        40        50            60       
+sp|P02 VKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVP----QNNPELQAHAGK
+                                     ::::  .:   :.:     :: .:. :.  
+seed|M                 LAILLRLFKEHKETKDLFPKFK---EIPVQQLGNNEDLRKHGVT
+                               10        20           30        40 
+
+        70        80        90       100        110       120      
+sp|P02 VFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKG-VADAHFPVVKEAILKTIKEVVGAK
+       :.. . .    :.  :   :.  .:.:...:..:  .   .: .. .  .:.. :.  . 
+seed|M VLRALGNI---LKQKGKHSTN--VKELADTHINKHKIPPKNFVLITNIAVKVLTEMYPSD
+                 50          60        70        80        90      
+
+        130       140       150    
+sp|P02 WSEELNSAWTIAYDELAIVIKKEMNDAA
+        .  .. ... ..               
+seed|M MTGPMQESFSKVFTVICSDL        
+        100       110              
+
+>>seed|HBB1_XENBO/25-141                                  (117 aa)
+ initn:  51 init1:  36 opt:  36  Z-score: 83.4  bits: 21.2 E(90):  0.7
+Smith-Waterman score: 36; 36.8% identity (57.9% similar) in 19 aa overlap (57-75:32-50)
+
+         30        40        50        60        70        80      
+sp|P02 THRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVTGVVV
+                                     .:  . ::. ::   . ::           
+seed|H EALGRLLWTYPWTQRYFSSFGNLNSADAVFHNEAVAAHGEKVVTSIGEAIKHMDDIKGYY
+              10        20        30        40        50        60 
+
+         90       100       110       120       130       140      
+sp|P02 TDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAIVI
+                                                                   
+seed|H AQLSKYHSETLHVDPCNFKRFGGCLSISLARQFHEEYTPELHAAYEHLFDAIADAL    
+              70        80        90       100       110           
+
+>>seed|GLB1_GLYDI/28-141                                  (114 aa)
+ initn:  35 init1:  35 opt:  35  Z-score: 81.9  bits: 20.8 E(90): 0.85
+Smith-Waterman score: 97; 25.4% identity (55.1% similar) in 118 aa overlap (31-143:4-111)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                     .:  :   :    .:.: .:.:.     : 
+seed|G                            KDCLIKFLSAHPQMAAVFGF-SGASD-----PG
+                                          10        20             
+
+               70        80        90       100            110     
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAH-----FPVVKEAI
+       . : ..::.  .  :. .:   : .:  : .: .:  :  :: .. :     :  .  ..
+seed|G VAALGAKVLAQIGVAVSHLGDEGKMV--AQMKAVGVRH--KGYGNKHIKAQYFEPLGASL
+        30        40        50          60          70        80   
+
+         120       130       140       150    
+sp|P02 LKTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       :..... .:.: .   ..::. :: ...           
+seed|G LSAMEHRIGGKMNAAAKDAWAAAYADISGAL        
+            90       100       110            
+
+>>seed|GLB_PAREP/30-144                                   (115 aa)
+ initn:  35 init1:  35 opt:  35  Z-score: 81.8  bits: 20.8 E(90): 0.86
+Smith-Waterman score: 44; 20.3% identity (55.7% similar) in 79 aa overlap (61-131:30-107)
+
+               40        50        60        70        80        90
+sp|P02 FILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDAT
+                                     .:... : .  .   :: ...   . .:: 
+seed|G  LGAYHALFTAHPQYIIHFSRLEGHTIENVMQSEGIKHYARTLTEAI-VHMLKEISNDAE
+                10        20        30        40         50        
+
+                  100           110       120       130       140  
+sp|P02 LKNL----GSVHVSKGVADAHF----PVVKEAILKTIKEVVGAKWSEELNSAWTIAYDEL
+       .:..    :. :.:. :.  .:    :.  . . . .:.. :    :..           
+seed|G VKKIAAQYGKDHTSRKVTKDEFMSGEPIFTKYFQNLVKDAEGKAAVEKFLKHVFPMM   
+       60        70        80        90       100       110        
+
+            150    
+sp|P02 AIVIKKEMNDAA
+
+>>seed|HBB_AQUCT/19-135                                   (117 aa)
+ initn:  35 init1:  35 opt:  35  Z-score: 81.7  bits: 20.8 E(90): 0.87
+Smith-Waterman score: 58; 17.5% identity (56.3% similar) in 103 aa overlap (34-134:7-105)
+
+            10        20        30        40          50        60 
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLK--GTSEVPQNNPEL
+                                     .: . : ..  :: .   :.... ..: ..
+seed|H                         GEALARLLIVYPWTQRYFSTFGNLGSADAISHNSKV
+                                       10        20        30      
+
+              70        80        90       100       110       120 
+sp|P02 QAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKE
+        ::. .:.  . :.  . .   .  .  . .. : .::.     :.:  . .... .. .
+seed|H LAHGQRVLDSIEEGLKHPZBLKAYYAKLSERHSGELHVDP----ANFYRLGNVLITVMAR
+         40        50        60        70            80        90  
+
+             130       140       150    
+sp|P02 VVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+           ... ::. :                    
+seed|H HFHEEFTPELQCALHSSFCAVGEAL        
+            100       110               
+
+>>seed|GLB8_CHITH/25-143                                  (119 aa)
+ initn:  35 init1:  35 opt:  35  Z-score: 81.5  bits: 20.8 E(90): 0.88
+Smith-Waterman score: 86; 17.8% identity (55.9% similar) in 118 aa overlap (34-146:7-119)
+
+            10        20        30        40        50         60  
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTS-EVPQNNPELQ
+                                     :..  :  .  :  . : . .  ... .. 
+seed|G                         VDILYAVFKANPDIQAKFPQFAGKDLDSIKDSADFA
+                                       10        20        30      
+
+             70        80        90           100       110        
+sp|P02 AHAGKVFKLVYEAAIQLQVTGVVVTDATLKNL----GSVHVSKGVADAHFPVVKEAILKT
+       .:.:..  .  :.   . . :   .  .::.:    .: : ..:.  :.:   . ...  
+seed|G VHSGRIVGFFSEV---IGLIGNPENRPALKTLIDGLASSHKARGIEKAQFEEFRASLVDY
+         40           50        60        70        80        90   
+
+      120       130       140       150    
+sp|P02 IKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       ... .   :.. ..:.: .: ... . :        
+seed|G LSHHLD--WNDTMKSTWDLALNNMFFYI        
+             100       110                 
+
+>>seed|HBAT_HORSE/27-137                                  (111 aa)
+ initn:  43 init1:  29 opt:  33  Z-score: 78.6  bits: 20.2 E(90):  1.3
+Smith-Waterman score: 34; 23.5% identity (88.2% similar) in 17 aa overlap (109-125:94-110)
+
+       80        90       100       110       120       130        
+sp|P02 LQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIA
+                                     :... ...: ...:..:             
+seed|H RELRVDPASFQLLGHCLLVTPARHFPGDFSPTLHASLVKFLSHVISAL            
+            70        80        90       100       110             
+
+      140       150    
+sp|P02 YDELAIVIKKEMNDAA
+
+>>seed|HBAM_AQUCT/26-129                                  (104 aa)
+ initn:  32 init1:  32 opt:  32  Z-score: 77.4  bits: 19.9 E(90):  1.5
+Smith-Waterman score: 82; 23.6% identity (60.0% similar) in 110 aa overlap (39-146:12-104)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     : .:..:: .    ..  .. .: .:.::.
+seed|H                    AESMERLFKNHPETKSFFSRF----DISPGSQDLLTHGGKI
+                                  10        20            30       
+
+       70        80        90       100        110       120       
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSK-GVADAHFPVVKEAILKTIKEVVGAKW
+       :  . ::  .:.         .:..  ..:..:  ... :. ... ::.    ::  :..
+seed|H FGALGEAIKSLD---------NLQKYQDLHTNKLKLSSDHMKLLSAAII----EVFTAHF
+        40                 50        60        70            80    
+
+       130        140       150    
+sp|P02 SEELN-SAWTIAYDELAIVIKKEMNDAA
+       . :.: .::.    :.. ..        
+seed|H GGEVNQAAWNKFLGEVGAIL        
+           90       100            
+
+>>seed|HBF1_URECA/28-141                                  (114 aa)
+ initn:  32 init1:  32 opt:  32  Z-score: 76.7  bits: 19.9 E(90):  1.6
+Smith-Waterman score: 45; 23.4% identity (49.5% similar) in 111 aa overlap (31-135:4-103)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVP----Q
+                                     :.  :   :.  :: .:..  : ::    .
+seed|H                            DSIFFKYLTAYPG--DL-AFFHKFSSVPLYGLR
+                                          10           20        30
+
+         60        70        80        90       100       110      
+sp|P02 NNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAIL
+       .::  .:..  :.. . ...  :  ..     : .:     : . :..  ::      .:
+seed|H SNPAYKAQTLTVINYLDKVVDALGGNA----GALMKAKVPSHDAMGITPKHFG----QLL
+               40        50            60        70            80  
+
+        120       130         140       150    
+sp|P02 KTIKEVVGAKWSEELNS--AWTIAYDELAIVIKKEMNDAA
+       : .  :   ..: . ..  ::                   
+seed|H KLVGGVFQEEFSADPTTVAAWGDAAGVLVAAM        
+             90       100       110            
+
+>>seed|Q18311_CAEEL/52-175                                (124 aa)
+ initn:  32 init1:  32 opt:  32  Z-score: 76.0  bits: 19.9 E(90):  1.8
+Smith-Waterman score: 55; 22.2% identity (55.6% similar) in 90 aa overlap (45-130:16-103)
+
+           20        30        40        50        60        70    
+sp|P02 SWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYE
+                                     ..:  . .: :..:  . . .. .  . :.
+seed|Q                TEIWHKSATRSTSIKLAFGIAENESPMQNAAFLGLSSTIQAFFYK
+                              10        20        30        40     
+
+           80        90          100        110       120       130
+sp|P02 AAIQLQVTGVVVTDATLKNLGSVHV---SKGVADAHF-PVVKEAILKTIKEVVGAKWSEE
+         :  ...   : .:  ..::. ::   :.:  ..::  .    . . : :...:   .:
+seed|Q LIITYELNDDQVREAC-EQLGARHVDFISRGF-NSHFWDIFLVCMAEKIDETLSAYIPDE
+          50        60         70         80        90       100   
+
+              140       150    
+sp|P02 LNSAWTIAYDELAIVIKKEMNDAA
+                               
+seed|Q DKRNEMILAWQRVINSIVHQM   
+           110       120       
+
+>>sp|P10599|THIO_HUMAN                                    (105 aa)
+ initn:  31 init1:  31 opt:  31  Z-score: 75.6  bits: 19.5 E(90):  1.9
+Smith-Waterman score: 31; 50.0% identity (75.0% similar) in 12 aa overlap (112-123:94-105)
+
+              90       100       110       120       130       140 
+sp|P02 TGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDE
+                                     :: .  ::.:.:                  
+sp|P10 DVASECEVKCMPTFQFFKKGQKVGEFSGANKEKLEATINELV                  
+            70        80        90       100                       
+
+             150    
+sp|P02 LAIVIKKEMNDAA
+
+>>seed|GLB1_PHRSO/26-136                                  (111 aa)
+ initn:  31 init1:  31 opt:  31  Z-score: 75.2  bits: 19.5 E(90):    2
+Smith-Waterman score: 41; 18.9% identity (56.8% similar) in 74 aa overlap (71-140:34-105)
+
+               50        60        70        80        90          
+sp|P02 AKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDAT---LKNLGSV
+                                     ::. : .:  :...    :    .:.: ..
+seed|G YNKLFKDSEDISEAFVKAGTGSGIAMKRQALVFGAILQEFVANLNDPTALTLKIKGLCAT
+            10        20        30        40        50        60   
+
+       100        110       120       130       140       150    
+sp|P02 HVSKGVADAH-FPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       : ..:... . :  .   ..  .  ...  ..   ...:: . :              
+seed|G HKTRGITNMELFAFALADLVAYMGTTIS--FTAAQKASWTAVNDVILHQM        
+            70        80        90         100       110         
+
+>>seed|HBA_PANCK/26-137                                   (112 aa)
+ initn:  31 init1:  31 opt:  31  Z-score: 75.1  bits: 19.5 E(90):    2
+Smith-Waterman score: 56; 22.8% identity (52.6% similar) in 114 aa overlap (34-146:7-112)
+
+            10        20        30        40        50        60   
+sp|P02 LTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQA
+                                     .: . : .:  :.     :  : ..:    
+seed|H                         AEALGRMLTVYPQTKTYFAHWADLS--PGSGP--VK
+                                       10        20          30    
+
+            70        80        90       100        110       120  
+sp|P02 HAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTIKEV
+       :. ::.     .::   ::      . : .:. .:.::  .: ..: .. . :  .:   
+seed|H HGKKVIM----GAIGDAVTKFDDLLGGLASLSELHASKLRVDPSNFKILANCITVVIMFY
+                 40        50        60        70        80        
+
+            130       140       150    
+sp|P02 VGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       . . .  :....    ...::...        
+seed|H LPGDFPPEVHASVDKFFQNLALAL        
+       90       100       110          
+
+>>seed|GLB_CERRH/29-142                                   (114 aa)
+ initn:  44 init1:  31 opt:  31  Z-score: 75.0  bits: 19.5 E(90):    2
+Smith-Waterman score: 76; 18.7% identity (63.6% similar) in 107 aa overlap (30-135:3-107)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                    .: :...  : ... :. . . :.. ...  
+seed|G                            ATLFSLLFKQFPDTRNYFTHFGNMSDAEMKTTG
+                                          10        20        30   
+
+                70        80        90       100       110         
+sp|P02 L-QAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+       . .::.  ::  .  . :. .  .  ..  .:: :.  :... .. ..:  ..... . .
+seed|G VGKAHSMAVFAGIG-SMIDSMDDADCMNGLALK-LSRNHIQRKIGASRFGEMRQVFPNFL
+            40         50        60         70        80        90 
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+        :..:.  : ....::                   
+seed|G DEALGGGASGDVKGAWDALLAYL            
+             100       110                
+
+>>seed|GLB_APLJU/26-139                                   (114 aa)
+ initn:  31 init1:  31 opt:  31  Z-score: 75.0  bits: 19.5 E(90):    2
+Smith-Waterman score: 82; 22.6% identity (63.1% similar) in 84 aa overlap (30-112:3-84)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVP-QNNP
+                                    :.. ..   : . ..:. .:: : .  : .:
+seed|G                            ASFLVALFTQFPESANFFNDFKGKSLADIQASP
+                                          10        20        30   
+
+      60        70        80        90       100       110         
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+       .:.  ....:  . : . .   .: .   . :..... :.. ::..:.:  :.       
+seed|G KLRDVSSRIFARLNEFVSNAADAGKM--GSMLQQFATEHAGFGVGSAQFQNVRSMFPGFV
+            40        50          60        70        80        90 
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+                                          
+seed|G ASLSAPAADAAWNSLFGLIISAL            
+             100       110                
+
+>>seed|GLBT_CHITH/29-142                                  (114 aa)
+ initn:  44 init1:  29 opt:  31  Z-score: 75.0  bits: 19.5 E(90):    2
+Smith-Waterman score: 69; 20.4% identity (55.6% similar) in 108 aa overlap (39-146:12-114)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     :.   .:. : .   . ... :.. .: :.
+seed|G                    VEILYFFLNKFPGNFPMFKKLGNDLAAAKGTAEFKDQADKI
+                                  10        20        30        40 
+
+       70        80        90       100       110       120        
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWS
+       . .. ...:.   . .  . : :..::. : . :..  .:   ..:.     :..:    
+seed|G IAFL-QGVIEKLGSDMGGAKALLNQLGTSHKAMGITKDQFDQFRQAL----TELLGNLGF
+               50        60        70        80            90      
+
+      130       140       150    
+sp|P02 EELNSAWTIAYDELAIVIKKEMNDAA
+           .::. . : .  ::        
+seed|G GGNIGAWNATVDLMFHVI        
+        100       110            
+
+>>seed|GLBH_TRICO/45-161                                  (117 aa)
+ initn:  57 init1:  31 opt:  31  Z-score: 74.7  bits: 19.5 E(90):  2.1
+Smith-Waterman score: 34; 25.0% identity (54.2% similar) in 48 aa overlap (94-137:43-86)
+
+            70        80        90       100          110       120
+sp|P02 HAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHF---PVVKEAILKTIK
+                                     : :::..  . : ..     :...: . . 
+seed|G DLRKYFKGAETFTADDIAKSDRFKKLGNQLLLSVHLAADTYDNEMIFRAFVRDTIDRHVD
+             20        30        40        50        60        70  
+
+               130       140       150                  
+sp|P02 EVVGAK-WSEELNSAWTIAYDELAIVIKKEMNDAA              
+       . .  : :.:     :.:                               
+seed|G RGLDPKLWKEF----WSIYQKFLESKGKTLSADQKAAFDAIGTRFNDEA
+             80            90       100       110       
+
+>>seed|GLB_BUSCA/29-147                                   (119 aa)
+ initn:  30 init1:  30 opt:  30  Z-score: 72.9  bits: 19.2 E(90):  2.6
+Smith-Waterman score: 70; 22.5% identity (59.6% similar) in 89 aa overlap (30-117:3-88)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                    .: :...  : .:  :. .  .. . ...  
+seed|G                            SLLFGLLFKTYPDTKKHFKHFDDATFAAMDTTG
+                                          10        20        30   
+
+                70        80        90       100       110         
+sp|P02 L-QAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+       . .::.  ::. .     ...    :  ..  :.:.  :...::. : : .. ::..:  
+seed|G VGKAHGVAVFSGLGSMICSIDDDDCV--BGLAKKLSRNHLARGVSAADFKLL-EAVFKZF
+            40        50          60        70        80         90
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+                                          
+seed|G LDEATQRKATDAQKDADGALLTMLIKAHV      
+              100       110               
+
+>>sp|P99999|CYC_HUMAN                                     (105 aa)
+ initn:  29 init1:  29 opt:  29  Z-score: 72.1  bits: 18.9 E(90):  2.9
+Smith-Waterman score: 29; 52.9% identity (58.8% similar) in 17 aa overlap (123-139:84-98)
+
+            100       110       120       130       140       150  
+sp|P02 NLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMND
+                                     :: : .::   :  :::             
+sp|P99 KNKGIIWGEDTLMEYLENPKKYIPGTKMIFVGIKKKEE--RADLIAYLKKATNE      
+            60        70        80        90         100           
+
+         
+sp|P02 AA
+
+>>seed|A0A3P7CCD7_NIPBR/27-142                            (116 aa)
+ initn:  29 init1:  29 opt:  29  Z-score: 71.4  bits: 18.9 E(90):  3.2
+Smith-Waterman score: 36; 28.9% identity (53.3% similar) in 45 aa overlap (94-137:43-86)
+
+            70        80        90       100       110       120   
+sp|P02 HAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVV
+                                     : :::.  .. : .  : .    .:: . :
+seed|A DLRKYFKGAENFTADDVQKSDRFEKLGSGLLLSVHILANTFDNE-DVFRAFCRETIDRHV
+             20        30        40        50         60        70 
+
+           130        140       150                 
+sp|P02 GAKWSEELNSA-WTIAYDELAIVIKKEMNDAA             
+       :   .  : .: :..                              
+seed|A GRGLDPALWKAFWSVWVAFLESKGGVSGDQKAAWDKLGTVFNDEC
+              80        90       100       110      
+
+>>seed|MYG_ALLMI/27-143                                   (117 aa)
+ initn:  29 init1:  29 opt:  29  Z-score: 71.3  bits: 18.9 E(90):  3.2
+Smith-Waterman score: 59; 20.7% identity (53.4% similar) in 116 aa overlap (28-140:1-111)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKG--TSEVPQNN
+                                  :. .: .:.  : ... :  .:   :..  ...
+seed|M                            HEVIIRLLQEHPETQERFEKFKHMKTADEMKSS
+                                          10        20        30   
+
+       60        70        80        90        100       110       
+sp|P02 PELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVH-VSKGVADAHFPVVKEAILK
+        ... :.. ::  . .   :    . :     :: :.. : . . .   ..  ..: :.:
+seed|M EKMKQHGNTVFTALGNILKQKGNHAEV-----LKPLAKSHALEHKIPVKYLEFISEIIVK
+            40        50        60             70        80        
+
+       120       130       140       150    
+sp|P02 TIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       .: :   : .. . ..:   : .              
+seed|M VIAEKYPADFGADSQAAMRKALELFRNDM        
+       90       100       110               
+
+>>seed|GLB_PSEDC/45-162                                   (118 aa)
+ initn:  29 init1:  29 opt:  29  Z-score: 71.2  bits: 18.9 E(90):  3.3
+Smith-Waterman score: 32; 42.9% identity (100.0% similar) in 7 aa overlap (107-113:10-16)
+
+         80        90       100       110       120       130      
+sp|P02 IQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEELNSAWT
+                                     :.:..:.                       
+seed|G                      IDLYKHMFEHYPAMKKYFKHRENYTPADVQKDPFFIKQG
+                                    10        20        30         
+
+        140       150                                              
+sp|P02 IAYDELAIVIKKEMNDAA                                          
+                                                                   
+seed|G QNILLACHVLCATYDDRETFDAYVGELMARHERDHVKIPNDVWNHFWEHFIEFLGSKTTL
+      40        50        60        70        80        90         
+
+>>sp|P69905|HBA_HUMAN                                     (142 aa)
+ initn:  29 init1:  29 opt:  29  Z-score: 69.8  bits: 18.9 E(90):  3.9
+Smith-Waterman score: 56; 17.4% identity (57.6% similar) in 132 aa overlap (4-134:3-125)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+          :. .. . ::..: . .:.  ..  . .  ..   :..:  :  .    .. ... .
+sp|P69  MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHF----DLSHGSAQ
+                10        20        30        40            50     
+
+               70        80        90       100        110         
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTI
+       ...:. ::       :.   :. :     .:. :...:. :  .: ..: .... .: :.
+sp|P69 VKGHGKKV-----ADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTL
+          60             70        80        90       100       110
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+          . :...  ....                    
+sp|P69 AAHLPAEFTPAVHASLDKFLASVSTVLTSKYR   
+              120       130       140     
+
+>>seed|GLBH_CAEEL/32-147                                  (116 aa)
+ initn:  28 init1:  28 opt:  28  Z-score: 69.6  bits: 18.6 E(90):    4
+Smith-Waterman score: 41; 38.1% identity (66.7% similar) in 21 aa overlap (1-21:94-114)
+
+                                             10        20        30
+sp|P02                               MGALTESQAALVKSSWEEFNANIPKHTHRF
+                                     .: :...: :   .  .::::         
+seed|G RETINRHRIYKMDPALWMAFFTVFTGYLESVGCLNDQQKAAWMALGKEFNAES       
+            70        80        90       100       110             
+
+               40        50        60        70        80        90
+sp|P02 FILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQVTGVVVTDAT
+
+>>seed|Q20638_CAEEL/94-218                                (125 aa)
+ initn:  28 init1:  28 opt:  28  Z-score: 69.0  bits: 18.6 E(90):  4.3
+Smith-Waterman score: 61; 19.1% identity (56.2% similar) in 89 aa overlap (31-115:4-90)
+
+               10        20        30        40         50         
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFL-KGTSEVPQNNP
+                                     .  ...  :  :.:: :. :  ..  ... 
+seed|Q                            SAIYCYIFDHNPNCKQLFPFISKYQGDEWKESK
+                                          10        20        30   
+
+      60        70        80        90       100          110      
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVS---KGVADAHFPVVKEAIL
+       :....: :  . .  : .  ..  .  :.. :  .:. ::.   .:    .. . ..:. 
+seed|Q EFRSQALKFVQTL--AQVVKNIYHMERTESFLYMVGQKHVKFADRGFKHEYWDIFQDAME
+            40          50        60        70        80        90 
+
+        120       130       140       150    
+sp|P02 KTIKEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+                                             
+seed|Q FALEHRLSIMTDLDDNQKRDAVTVWRTLALYTTV    
+             100       110       120         
+
+>>seed|GLBP1_GLYDI/29-141                                 (113 aa)
+ initn:  27 init1:  27 opt:  27  Z-score: 68.1  bits: 18.3 E(90):  4.8
+Smith-Waterman score: 84; 25.7% identity (59.0% similar) in 105 aa overlap (44-143:15-110)
+
+            20        30        40         50        60        70  
+sp|P02 SSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSF-LKGTSEVPQNNPELQAHAGKVFKLV
+                                     .: :  .: .:. ... .:: :.  ..  .
+seed|G                 LEMFTKYFHENPQMMFIFGYSGRTEALKHSSKLQHHGKVIIDQI
+                               10        20        30        40    
+
+             80        90       100          110       120         
+sp|P02 YEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAH---FPVVKEAILKTIKEVVGAKWSE
+        .:. ... .  ..  .::. ::  :  :: .: .   ::..   .: ...: : .    
+seed|G GKAVAEMDNAKQMA--GTLHALGVRH--KGFGDIRAEFFPALGMCLLDAMEEKVPG----
+           50          60          70        80        90          
+
+     130        140       150    
+sp|P02 ELN-SAWTIAYDELAIVIKKEMNDAA
+        :: . :. :: :..           
+seed|G -LNRTLWAAAYREISDAC        
+         100       110           
+
+>>sp|P00698|LYSC_CHICK                                    (147 aa)
+ initn:  28 init1:  28 opt:  28  Z-score: 67.8  bits: 18.6 E(90):    5
+Smith-Waterman score: 30; 50.0% identity (75.0% similar) in 12 aa overlap (30-41:4-15)
+
+               10        20        30        40        50        60
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPE
+                                    ..:::: . : :                   
+sp|P00                           MRSLLILVLCFLPLAALGKVFGRCELAAAMKRHG
+                                         10        20        30    
+
+               70        80        90       100       110       120
+sp|P02 LQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK
+                                                                   
+sp|P00 LDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLC
+           40        50        60        70        80        90    
+
+>>sp|P61626|LYSC_HUMAN                                    (148 aa)
+ initn:  28 init1:  28 opt:  28  Z-score: 67.7  bits: 18.6 E(90):  5.1
+Smith-Waterman score: 29; 36.8% identity (68.4% similar) in 19 aa overlap (90-108:29-46)
+
+      60        70        80        90       100       110         
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+                                     ::: :: .   .:.. :..           
+sp|P61   MKALIVLGLVLLSVTVQGKVFERCELARTLKRLG-MDGYRGISLANWMCLAKWESGYN
+                 10        20        30         40        50       
+
+     120       130       140       150                             
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA                         
+                                                                   
+sp|P61 TRATNYNAGDRSTDYGIFQINSRYWCNDGKTPGAVNACHLSCSALLQDNIADAVACAKRV
+        60        70        80        90       100       110       
+
+>>seed|Q21978_CAEEL/191-314                               (124 aa)
+ initn:  27 init1:  27 opt:  27  Z-score: 67.4  bits: 18.3 E(90):  5.3
+Smith-Waterman score: 48; 22.0% identity (62.0% similar) in 50 aa overlap (31-78:4-51)
+
+               10        20        30        40        50          
+sp|P02 MGALTESQAALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTS--EVPQNN
+                                     :  :.   :  . ::.. .. .  ..:.:.
+seed|Q                            LFVFQRVFSKIPMLRPLFGLSESDDVFDLPDNH
+                                          10        20        30   
+
+       60        70        80        90       100       110        
+sp|P02 PELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKT
+       : .. :: ..:  . . ...                                        
+seed|Q P-VRRHA-RLFTSILHISVKNVDELEAQVAPTVFKYGERHYRPDITPHMTEENVRVFCAQ
+              40        50        60        70        80        90 
+
+>>seed|GLB2_LUMTE/31-141                                  (111 aa)
+ initn:  26 init1:  26 opt:  26  Z-score: 66.5  bits: 17.9 E(90):  5.9
+Smith-Waterman score: 93; 24.0% identity (55.8% similar) in 104 aa overlap (39-142:12-107)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     : ...::. ..: .    ..: . ::: .:
+seed|G                    QAIWRATFAQVPESRSLFKRVHGDDT---SHPAFIAHAERV
+                                  10        20           30        
+
+       70        80        90       100       110       120        
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWS
+       .  .  :   :.  ...  .  : .:   : .. . : .: . : :::...   .:  ..
+seed|G LGGLDIAISTLDQPATLKEE--LDHLQVQHEGRKIPDNYFDAFKTAILHVVAAQLGRCYD
+       40        50          60        70        80        90      
+
+      130       140       150    
+sp|P02 EELNSAWTIAYDELAIVIKKEMNDAA
+       .:   ::    :..            
+seed|G RE---AWDACIDHIEDGI        
+           100       110         
+
+>>seed|HBA1_BOSGR/26-136                                  (111 aa)
+ initn:  26 init1:  26 opt:  26  Z-score: 66.5  bits: 17.9 E(90):  5.9
+Smith-Waterman score: 54; 22.0% identity (62.2% similar) in 82 aa overlap (39-119:12-84)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     :..:  :  .    .. :.. ....:..::
+seed|H                    AEALERMFLSFPTTKTYFPHF----DLSQGSAQVKGHGAKV
+                                  10        20            30       
+
+       70        80        90       100        110       120       
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTIKEVVGAKW
+             ::.   :  .    ..:..:...:. :  .: ..: ......: :.        
+seed|H -----AAALTKAVEHLDDLPGALSELSDLHAHKLRVDPVNFKLLSHSLLVTLASHLPSDF
+             40        50        60        70        80        90  
+
+       130       140       150    
+sp|P02 SEELNSAWTIAYDELAIVIKKEMNDAA
+                                  
+seed|H TPAVHASLDKFLANVSTVL        
+            100       110         
+
+>>seed|MYG_CYPCA/23-136                                   (114 aa)
+ initn:  26 init1:  26 opt:  26  Z-score: 66.3  bits: 17.9 E(90):    6
+Smith-Waterman score: 79; 27.3% identity (63.6% similar) in 88 aa overlap (39-124:12-94)
+
+       10        20        30        40         50        60       
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLF-SFLKGTSEVPQNNPELQAHAGK
+                                     : .. :: .:.  .:.   .:  ..::.. 
+seed|M                    GEVLTRLFKQHPETQKLFPKFVGIASNELAGNAAVKAHGAT
+                                  10        20        30        40 
+
+        70        80        90        100       110       120      
+sp|P02 VFKLVYEAAIQLQVTGVVVTDATLKNLGSVHV-SKGVADAHFPVVKEAILKTIKEVVGAK
+       :.: . :    :.. :  .  : :: :...:. .. .:  .: .. :...:.. : .:  
+seed|M VLKKLGEL---LKARGDHA--AILKPLATTHANTHKIALNNFRLITEVLVKVMAEKAGLD
+                 50          60        70        80        90      
+
+        130       140       150    
+sp|P02 WSEELNSAWTIAYDELAIVIKKEMNDAA
+                                   
+seed|M AGGQSALRRVMDVVIGDI          
+        100       110              
+
+>>sp|P0DP23|CALM1_HUMAN                                   (149 aa)
+ initn:  27 init1:  27 opt:  27  Z-score: 65.9  bits: 18.3 E(90):  6.3
+Smith-Waterman score: 41; 28.6% identity (54.0% similar) in 63 aa overlap (90-152:29-79)
+
+      60        70        80        90       100       110         
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+                                     : :.::.:  : :    . :.  :: :. .
+sp|P0D   MADQLTEEQIAEFKEAFSLFDKDGDGTITTKELGTVMRSLG----QNPT--EAELQDM
+                 10        20        30        40              50  
+
+     120       130       140       150                             
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA                         
+        . : :      ..  :: . :.  .. ..:.:                           
+sp|P0D INEVDA------DGNGTIDFPEFLTMMARKMKDTDSEEEIREAFRVFDKDGNGYISAAEL
+                   60        70        80        90       100      
+
+sp|P0D RHVMTNLGEKLTDEEVDEMIREADIDGDGQVNYEEFVQMMTAK
+        110       120       130       140         
+
+>>seed|GLB_ASCSU/45-162                                   (118 aa)
+ initn:  25 init1:  25 opt:  25  Z-score: 64.3  bits: 17.6 E(90):  7.7
+Smith-Waterman score: 42; 23.9% identity (50.0% similar) in 88 aa overlap (51-135:25-107)
+
+               30        40        50        60        70        80
+sp|P02 ANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVFKLVYEAAIQLQ
+                                     :.:  ::.: .  .. :.  :.   ..   
+seed|G       IDLYKHMFENYPPLRKYFKNREEYTAEDVQNDPFFAKQGQKI--LLACHVLCAT
+                     10        20        30        40          50  
+
+               90       100       110        120         130       
+sp|P02 VTGVVVTDATLKNLGSVHVSKGVADAHFPV-VKEAILKTIKEVVGAKWS--EELNSAWTI
+            . .:  ..: . :.   :   :.:  :   . : ..: .: : .  :  ..::  
+seed|G YDDRETFNAYTRELLDRHARDHV---HMPPEVWTDFWKLFEEYLGKKTTLDEPTKQAWHE
+             60        70           80        90       100         
+
+       140       150    
+sp|P02 AYDELAIVIKKEMNDAA
+                        
+seed|G IGREFAKEI        
+     110                
+
+>>seed|HBAD_ERYML/26-136                                  (111 aa)
+ initn:  24 init1:  24 opt:  24  Z-score: 63.0  bits: 17.3 E(90):    9
+Smith-Waterman score: 48; 24.5% identity (67.9% similar) in 53 aa overlap (90-142:54-103)
+
+      60        70        80        90       100       110         
+sp|P02 ELQAHAGKVFKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTI
+                                     ::..:...:. .  .:   ::  . . : :
+seed|H SPGSKDIIHQGEKVGKALDSALKHLDDIRGTLSQLSDLHAYNLRVD---PVNFQLLSKCI
+            30        40        50        60           70        80
+
+     120       130       140       150    
+sp|P02 KEVVGAKWSEELNSAWTIAYDELAIVIKKEMNDAA
+       .  ....  .: ... :.:.:..            
+seed|H HVSLATHLRNEYSASVTLAWDKFLELVADVL    
+               90       100       110     
+
+>>seed|HBAD_PASMO/26-136                                  (111 aa)
+ initn:  24 init1:  24 opt:  24  Z-score: 63.0  bits: 17.3 E(90):    9
+Smith-Waterman score: 65; 19.6% identity (60.8% similar) in 97 aa overlap (39-134:12-99)
+
+       10        20        30        40        50        60        
+sp|P02 AALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKV
+                                     :..:  :  .    .. :.. ....:. ::
+seed|H                    ADALWRMFHSYPSTKTYFPHF----DLSQGSDQIRGHGKKV
+                                  10        20            30       
+
+       70        80        90       100        110       120       
+sp|P02 FKLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVAD-AHFPVVKEAILKTIKEVVGAKW
+             ::..  . ..   . .:..:...:. .  .: ..:  ... .  ..   .: ..
+seed|H V-----AALSNAIKNLDNLSQALSELSNLHAYNLRVDPVNFKFLSQCLQVSLATRLGKEY
+             40        50        60        70        80        90  
+
+       130       140       150    
+sp|P02 SEELNSAWTIAYDELAIVIKKEMNDAA
+       : :..::                    
+seed|H SPEVHSAVDKFMSAVASVL        
+            100       110         
+
+>>seed|GLB3_CHITH/36-147                                  (112 aa)
+ initn:  24 init1:  24 opt:  24  Z-score: 63.0  bits: 17.3 E(90):  9.1
+Smith-Waterman score: 42; 21.2% identity (54.5% similar) in 99 aa overlap (40-133:22-107)
+
+      10        20        30        40        50        60         
+sp|P02 ALVKSSWEEFNANIPKHTHRFFILVLEIAPAAKDLFSFLKGTSEVPQNNPELQAHAGKVF
+                                     :.::: : .:::.  :     .. ::... 
+seed|G          VGILYAVFKADPSIMAKFTQFAGKDLES-IKGTA--P-----FEIHANRIV
+                        10        20         30               40   
+
+      70        80        90       100       110       120         
+sp|P02 KLVYEAAIQLQVTGVVVTDATLKNLGSVHVSKGVADAHFPVVKEAILKTIK---EVVGAK
+        .  .   .:        .: .... . :  .::.  ..   . .... .:   . .::.
+seed|G GFFSKIIGELPN-----IEADVNTFVASHKPRGVTHDQLNNFRAGFVSYMKAHTDFAGAE
+            50             60        70        80        90        
+
+          130       140       150    
+sp|P02 --WSEELNSAWTIAYDELAIVIKKEMNDAA
+         :.  :..                     
+seed|G AAWGATLDTFFGMI                
+      100       110                  
+
+>>sp|P61823|RNAS1_BOVIN                                   (150 aa)
+ initn:  25 init1:  25 opt:  25  Z-score: 62.4  bits: 17.6 E(90):  9.7
+Smith-Waterman score: 27; 30.0% identity (80.0% similar) in 20 aa overlap (120-138:27-46)
+
+      90       100       110       120       130        140        
+sp|P02 TLKNLGSVHVSKGVADAHFPVVKEAILKTIKEVVGAKWSEE-LNSAWTIAYDELAIVIKK
+                                     ::...::. .. ..:. . :          
+sp|P61     MALKSLVLLSLLVLVLLLVRVQPSLGKETAAAKFERQHMDSSTSAASSSNYCNQMM
+                   10        20        30        40        50      
+
+      150                                                          
+sp|P02 EMNDAA                                                      
+                                                                   
+sp|P61 KSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSS
+         60        70        80        90       100       110      
+
+
+
+154 residues in 1 query   sequences
+10869 residues in 90 library sequences
+ Tcomplib [36.3.8i Nov, 2022] (8 proc in memory [0G])
+ start: Fri Dec 11 00:00:03 2026 done: Fri Dec 11 00:00:03 2026
+ Total Scan time:  0.000 Total Display time:  0.010
+
+Function used was FASTA [36.3.8i Nov, 2022]

@@ -1,0 +1,46 @@
+########################################
+# Program: needle
+# Rundate: Fri 11 Dec 2026 00:00:03
+# Commandline: needle
+#    [-asequence] expected/_tmp/hba.fa
+#    [-bsequence] expected/_tmp/hbb.fa
+#    -gapopen 10
+#    -gapextend 0.5
+#    -outfile expected/needle_hba_hbb.txt
+# Align_format: srspair
+# Report_file: expected/needle_hba_hbb.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: HBA_HUMAN
+# 2: HBB_HUMAN
+# Matrix: EBLOSUM62
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 149
+# Identity:      65/149 (43.6%)
+# Similarity:    90/149 (60.4%)
+# Gaps:           9/149 ( 6.0%)
+# Score: 292.5
+# 
+#
+#=======================================
+
+HBA_HUMAN          1 MV-LSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHF-D     48
+                     || |:|.:|:.|.|.||||  :..|.|.|||.|:.:.:|.|:.:|..| |
+HBB_HUMAN          1 MVHLTPEEKSAVTALWGKV--NVDEVGGEALGRLLVVYPWTQRFFESFGD     48
+
+HBA_HUMAN         49 LS-----HGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLR     93
+                     ||     .|:.:||.|||||..|.::.:||:|::....:.||:||..||.
+HBB_HUMAN         49 LSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLH     98
+
+HBA_HUMAN         94 VDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR    142
+                     |||.||:||.:.|:..||.|...||||.|.|:..|.:|.|:..|..||.
+HBB_HUMAN         99 VDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH    147
+
+
+#---------------------------------------
+#---------------------------------------

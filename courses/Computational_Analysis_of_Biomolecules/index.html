@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBBI-507 · Computational Analysis of Biomolecules</title>
+<style>
+  :root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --accent:#1d4ed8; --bg:#f8fafc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#0f172a; color:#f8fafc; padding:24px 32px; }
+  header h1 { margin:0 0 4px; font-size:24px; }
+  header p { margin:0; color:#cbd5e1; font-size:14px; }
+  nav { display:flex; gap:4px; padding:0 32px; background:#1e293b; flex-wrap:wrap; }
+  nav button { background:none; border:0; color:#cbd5e1; padding:12px 14px; font-size:14px; cursor:pointer; border-bottom:3px solid transparent; }
+  nav button.active { color:#fff; border-bottom-color:#38bdf8; }
+  main { max-width:1100px; margin:0 auto; padding:24px 32px 64px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .card h3 { margin:0 0 6px; font-size:15px; }
+  .meta { color:var(--muted); font-size:12px; margin-bottom:8px; }
+  .links a { font-size:13px; margin-right:12px; color:var(--accent); text-decoration:none; }
+  .links a:hover { text-decoration:underline; }
+  .unit { margin:26px 0 10px; font-size:17px; }
+  select, input { padding:7px 9px; border:1px solid var(--line); border-radius:6px; font-size:14px; }
+  .toolbar { display:flex; gap:10px; margin-bottom:14px; flex-wrap:wrap; }
+  .viewer { background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px 24px; margin-top:16px; }
+  .viewer pre { background:#0f172a; color:#e2e8f0; padding:12px; border-radius:8px; overflow-x:auto; font-size:13px; }
+  .viewer table { border-collapse:collapse; margin:10px 0; font-size:13px; }
+  .viewer td, .viewer th { border:1px solid var(--line); padding:4px 8px; vertical-align:top; }
+  .slide-nav { display:flex; gap:8px; align-items:center; margin:8px 0; }
+  .slide-nav button { padding:6px 12px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+  .badge { display:inline-block; font-size:11px; padding:2px 7px; border-radius:999px; background:#e0e7ff; color:#3730a3; margin-right:6px; }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>CBBI-507 · Computational Analysis of Biomolecules</h1>
+  <p>B.Tech. Bioinformatics · Semester IV · 4 credits (L-T-P 2-0-2) · Durbin et al., <em>Biological Sequence Analysis</em> (1998)</p>
+</header>
+<nav id="tabs">
+  <button data-tab="overview" class="active">Overview</button>
+  <button data-tab="lectures">Lectures &amp; slides</button>
+  <button data-tab="notebooks">Notebooks</button>
+  <button data-tab="practicals">Practical tutorials</button>
+  <button data-tab="assessments">Assessments</button>
+  <button data-tab="references">References</button>
+</nav>
+<main>
+  <section id="overview">
+    <p>How sequence-analysis programs compute what they print. Each algorithm — dynamic-programming alignment, score statistics, hidden Markov models, progressive and profile-HMM alignment, distance and parsimony trees, RNA folding — is written in Python and checked against the real tool (EMBOSS, BLAST, FASTA36, Clustal, MUSCLE, HMMER, PhyML, RNAfold, Infernal) on the same molecules: globins, cytochrome c and yeast tRNA-Phe.</p>
+    <div class="grid" id="overview-cards"></div>
+  </section>
+  <section id="lectures" class="hidden">
+    <div class="toolbar"><select id="lec-select"></select></div>
+    <div class="viewer" id="lec-viewer"></div>
+  </section>
+  <section id="notebooks" class="hidden">
+    <div class="toolbar">
+      <select id="nb-unit"><option value="">All units</option></select>
+      <select id="nb-type"><option value="">All types</option><option value="C">Course</option><option value="P">Practice</option><option value="Q">Quiz</option></select>
+      <select id="nb-role"><option value="Student">Student copies</option><option value="">All (with solutions/keys)</option></select>
+    </div>
+    <div class="grid" id="nb-list"></div>
+  </section>
+  <section id="practicals" class="hidden"><div class="grid" id="prac-list"></div></section>
+  <section id="assessments" class="hidden">
+    <div class="toolbar"><select id="as-select"></select></div>
+    <div class="viewer" id="as-viewer"></div>
+  </section>
+  <section id="references" class="hidden">
+    <div class="toolbar"><select id="ref-select"></select></div>
+    <div class="viewer" id="ref-viewer"></div>
+  </section>
+</main>
+<script src="js/lectures_data.js"></script>
+<script src="js/notebooks_data.js"></script>
+<script src="js/practicals_data.js"></script>
+<script src="js/assessments_data.js"></script>
+<script>
+const GH = "https://github.com/meprateekpaul/basicsbioinformatics/blob/main/courses/Computational_Analysis_of_Biomolecules/";
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+// Small Markdown renderer: headings, code fences, tables, lists, bold, italics, inline code, links.
+function md(text) {
+  const lines = text.split("\n"); let out = [], i = 0;
+  const inline = s => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+    .replace(/\*([^*]+)\*/g, "<i>$1</i>").replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  while (i < lines.length) {
+    let l = lines[i];
+    if (l.startsWith("```")) { let buf = []; i++; while (i < lines.length && !lines[i].startsWith("```")) buf.push(lines[i++]); i++; out.push("<pre>" + esc(buf.join("\n")) + "</pre>"); continue; }
+    if (/^\|/.test(l)) { let rows = []; while (i < lines.length && /^\|/.test(lines[i])) rows.push(lines[i++]);
+      rows = rows.filter(r => !/^\|[\s:|-]+\|$/.test(r));
+      out.push("<table>" + rows.map((r, k) => "<tr>" + r.split("|").slice(1, -1).map(c => (k ? "<td>" : "<th>") + inline(c.trim()) + (k ? "</td>" : "</th>")).join("") + "</tr>").join("") + "</table>"); continue; }
+    let h = l.match(/^(#{1,4})\s+(.*)/); if (h) { out.push(`<h${h[1].length + 1}>${inline(h[2])}</h${h[1].length + 1}>`); i++; continue; }
+    if (/^\s*([-*]|\d+\.)\s+/.test(l)) { let items = []; while (i < lines.length && /^\s*([-*]|\d+\.)\s+/.test(lines[i])) items.push(lines[i++].replace(/^\s*([-*]|\d+\.)\s+/, ""));
+      out.push("<ul>" + items.map(t => "<li>" + inline(t) + "</li>").join("") + "</ul>"); continue; }
+    if (l.trim() === "" || l.trim() === "---") { i++; continue; }
+    out.push("<p>" + inline(l) + "</p>"); i++;
+  }
+  return out.join("\n");
+}
+
+// Tabs
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("active", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("hidden", s.id !== b.dataset.tab));
+});
+
+// Overview
+const units = {}; CAB_LECTURES.forEach(l => (units[l.unit] = units[l.unit] || { name: l.unit_name, lec: [] }).lec.push(l.id));
+document.getElementById("overview-cards").innerHTML = [
+  ["Course plan", "COURSE_PLAN.md", "Lectures, practicals, schedule, assessment, design decisions"],
+  ["Syllabus", "SYLLABUS.md", "Official text, learning outcomes LO1–LO7, topic map"],
+  ["Four-month roadmap", "FOUR_MONTH_ROADMAP.md", "Week-by-week study guide"],
+  ["Data provenance", "data/README.md", "Accessions, dates, tool versions and commands"]
+].map(([t, f, d]) => `<div class="card"><h3>${t}</h3><div class="meta">${d}</div><div class="links"><a href="${GH + f}" target="_blank" rel="noopener">Open on GitHub</a></div></div>`).join("")
+ + Object.entries(units).map(([u, x]) => `<div class="card"><h3>Unit ${u}: ${esc(x.name)}</h3><div class="meta">${x.lec[0]}–${x.lec[x.lec.length - 1]} · ${CAB_NOTEBOOKS.filter(n => n.unit == u && n.role === "Student").length} notebooks</div></div>`).join("");
+
+// Lectures with slide viewer
+const ls = document.getElementById("lec-select");
+CAB_LECTURES.forEach((l, k) => ls.add(new Option(`${l.id} · Unit ${l.unit} · ${l.title}`, k)));
+let cur = 0;
+function showLecture(k, s = 0) {
+  const l = CAB_LECTURES[k], sl = l.slides[s];
+  document.getElementById("lec-viewer").innerHTML =
+    `<div><span class="badge">Unit ${l.unit}</span><span class="badge">${esc(l.lo.split(" ")[0])}</span></div>
+     <h2>${l.id} — ${esc(l.title)}</h2><div class="meta">Syllabus topic: ${esc(l.syllabus_topic)}</div>
+     <div class="links"><a href="${l.github_url}" target="_blank" rel="noopener">Lecture notes</a><a href="${l.slides_github_url}" target="_blank" rel="noopener">Marp slide deck</a></div>
+     <div class="slide-nav"><button id="prev">◀</button><span>Slide ${s + 1} / ${l.slides.length}</span><button id="next">▶</button></div>
+     <h3>${esc(sl.title)}</h3>${sl.content.trim() ? "<pre>" + esc(sl.content) + "</pre>" : ""}<div class="meta">Speaker notes</div><pre>${esc(sl.speaker_notes)}</pre>`;
+  document.getElementById("prev").onclick = () => showLecture(k, Math.max(0, s - 1));
+  document.getElementById("next").onclick = () => showLecture(k, Math.min(l.slides.length - 1, s + 1));
+}
+ls.onchange = () => showLecture(+ls.value); showLecture(0);
+
+// Notebooks
+const nu = document.getElementById("nb-unit");
+Object.entries(units).forEach(([u, x]) => nu.add(new Option(`Unit ${u}: ${x.name}`, u)));
+function showNotebooks() {
+  const u = nu.value, t = document.getElementById("nb-type").value, r = document.getElementById("nb-role").value;
+  document.getElementById("nb-list").innerHTML = CAB_NOTEBOOKS.filter(n => (!u || n.unit == u) && (!t || n.type === t) && (!r || n.role === r))
+    .map(n => `<div class="card"><h3>${esc(n.title)}</h3><div class="meta"><span class="badge">${n.type_label}</span>${n.role !== "Student" ? '<span class="badge">' + n.role + "</span>" : ""}Unit ${n.unit}</div>
+      <div class="meta">${esc(n.summary.replace(/[#*]/g, "").slice(0, 220))}…</div>
+      <div class="links"><a href="${n.colab_url}" target="_blank" rel="noopener">Open in Colab</a><a href="${n.github_url}" target="_blank" rel="noopener">GitHub</a></div></div>`).join("");
+}
+["nb-unit", "nb-type", "nb-role"].forEach(id => document.getElementById(id).onchange = showNotebooks); showNotebooks();
+
+// Practicals
+document.getElementById("prac-list").innerHTML = CAB_PRACTICALS.map(p => `<div class="card"><h3>${esc(p.title)}</h3>
+  <div class="meta">${esc(p.summary.replace(/[#*]/g, "").slice(0, 260))}…</div>
+  <div class="links"><a href="${p.tutorial.colab_url}" target="_blank" rel="noopener">Tutorial (Colab)</a><a href="${p.tutorial.github_url}" target="_blank" rel="noopener">Tutorial (GitHub)</a><a href="${p.solutions.github_url}" target="_blank" rel="noopener">Solutions</a></div></div>`).join("");
+
+// Assessments and references
+function docViewer(selId, viewId, section) {
+  const docs = CAB_DOCUMENTS.filter(d => d.section === section), sel = document.getElementById(selId);
+  docs.forEach((d, k) => sel.add(new Option(`${d.folder} / ${d.filename} — ${d.title}`, k)));
+  const show = k => document.getElementById(viewId).innerHTML = `<div class="links"><a href="${docs[k].github_url}" target="_blank" rel="noopener">Open on GitHub</a></div>` + md(docs[k].content);
+  sel.onchange = () => show(+sel.value); if (docs.length) show(0);
+}
+docViewer("as-select", "as-viewer", "assessments");
+docViewer("ref-select", "ref-viewer", "references");
+</script>
+</body>
+</html>

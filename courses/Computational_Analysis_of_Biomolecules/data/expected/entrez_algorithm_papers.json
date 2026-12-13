@@ -1,0 +1,132 @@
+{
+ "needleman_wunsch": {
+  "query": "Needleman SB[au] AND 1970[dp] AND similarities[ti]",
+  "count": 1,
+  "ids": [
+   "5420325"
+  ],
+  "titles": {
+   "5420325": {
+    "title": "A general method applicable to the search for similarities in the amino acid sequence of two proteins.",
+    "source": "J Mol Biol",
+    "pubdate": "1970 Mar"
+   }
+  }
+ },
+ "smith_waterman": {
+  "query": "Smith TF[au] AND Waterman MS[au] AND 1981[dp]",
+  "count": 3,
+  "ids": [
+   "7300396",
+   "7265238",
+   "7334527"
+  ],
+  "titles": {
+   "7300396": {
+    "title": "Overlapping genes and information theory.",
+    "source": "J Theor Biol",
+    "pubdate": "1981 Jul 21"
+   },
+   "7265238": {
+    "title": "Identification of common molecular subsequences.",
+    "source": "J Mol Biol",
+    "pubdate": "1981 Mar 25"
+   },
+   "7334527": {
+    "title": "Comparative biosequence metrics.",
+    "source": "J Mol Evol",
+    "pubdate": "1981"
+   }
+  }
+ },
+ "gotoh_1982": {
+  "query": "Gotoh O[au] AND 1982[dp] AND improved[ti]",
+  "count": 1,
+  "ids": [
+   "7166760"
+  ],
+  "titles": {
+   "7166760": {
+    "title": "An improved algorithm for matching biological sequences.",
+    "source": "J Mol Biol",
+    "pubdate": "1982 Dec 15"
+   }
+  }
+ },
+ "blast_1990": {
+  "query": "Altschul SF[au] AND 1990[dp] AND basic local alignment[ti]",
+  "count": 1,
+  "ids": [
+   "2231712"
+  ],
+  "titles": {
+   "2231712": {
+    "title": "Basic local alignment search tool.",
+    "source": "J Mol Biol",
+    "pubdate": "1990 Oct 5"
+   }
+  }
+ },
+ "neighbor_joining": {
+  "query": "Saitou N[au] AND Nei M[au] AND 1987[dp]",
+  "count": 1,
+  "ids": [
+   "3447015"
+  ],
+  "titles": {
+   "3447015": {
+    "title": "The neighbor-joining method: a new method for reconstructing phylogenetic trees.",
+    "source": "Mol Biol Evol",
+    "pubdate": "1987 Jul"
+   }
+  }
+ },
+ "phyml_2010": {
+  "query": "Guindon S[au] AND 2010[dp] AND PhyML 3.0[ti]",
+  "count": 1,
+  "ids": [
+   "20525638"
+  ],
+  "titles": {
+   "20525638": {
+    "title": "New algorithms and methods to estimate maximum-likelihood phylogenies: assessing the performance of PhyML 3.0.",
+    "source": "Syst Biol",
+    "pubdate": "2010 May"
+   }
+  }
+ },
+ "viennarna_2011": {
+  "query": "Lorenz R[au] AND 2011[dp] AND ViennaRNA[ti]",
+  "count": 1,
+  "ids": [
+   "22115189"
+  ],
+  "titles": {
+   "22115189": {
+    "title": "ViennaRNA Package 2.0.",
+    "source": "Algorithms Mol Biol",
+    "pubdate": "2011 Nov 24"
+   }
+  }
+ },
+ "fitch_margoliash_1967": {
+  "query": "Fitch WM[au] AND Margoliash E[au] AND 1967[dp]",
+  "count": 2,
+  "ids": [
+   "5610702",
+   "5334057"
+  ],
+  "titles": {
+   "5610702": {
+    "title": "A method for estimating the number of invariant amino acid coding positions in a gene using cytochrome c as a model case.",
+    "source": "Biochem Genet",
+    "pubdate": "1967 Jun"
+   },
+   "5334057": {
+    "title": "Construction of phylogenetic trees.",
+    "source": "Science",
+    "pubdate": "1967 Jan 20"
+   }
+  }
+ }
+}
