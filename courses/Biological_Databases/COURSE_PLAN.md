@@ -1,14 +1,14 @@
-# Biological Databases & Information Systems — Course Plan
+# Biological Databases — Course Plan
 
 > **Programme:** Bachelor of Technology (B.Tech.) in Bioinformatics
 > **Course Code:** CBBI-508 · **Semester:** Semester V
 > **Credits:** 4 (L-T-P 2-0-2)
-> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
+> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JIBB, formerly JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
 
 ---
 
 ## 1. Course Overview
-Database design principles, relational schemas (SQL), indexing biological sequence and structural data, graph databases (Neo4j), RESTful APIs, and cloud multi-omics data integration.
+Types of biological databases and the management of biological data; protein databases (primary sequence, functional, composite, secondary-structure and structural-classification); GenBank and its DNA, cDNA, EST, STS, GSS and HTG divisions; NCBI resources (PubMed, Entrez, BLAST, OMIM, Books, Taxonomy, Structure, LocusLink); and database similarity searching with BLAST, FASTA and the Smith–Waterman method. Practicals cover NCBI, Entrez, BLAST, FASTA, ClustalW, PDB, EMBOSS and KEGG.
 
 ---
 
@@ -40,7 +40,7 @@ Database design principles, relational schemas (SQL), indexing biological sequen
 ## 3. Instructional Architecture & Roadmap
 - **Theory Lectures:** 30 contact hours aligned to modern algorithmic standards.
 - **Laboratory Sessions:** Practical modules with hands-on command-line and programmatic tool suites.
-- **Jupyter Notebooks:** Planned following `../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
+- **Jupyter Notebooks:** Planned following `../../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
 - **Assessment Matrix:** Continuous assessments, quizzes, mid-semester exam, end-semester exam, and project evaluation.
 
 ---

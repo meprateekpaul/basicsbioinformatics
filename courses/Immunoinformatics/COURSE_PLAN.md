@@ -1,14 +1,14 @@
-# Immunoinformatics & Vaccine Design — Course Plan
+# Immunoinformatics — Course Plan
 
 > **Programme:** Bachelor of Technology (B.Tech.) in Bioinformatics
 > **Course Code:** CBBI-510 · **Semester:** Semester IV
 > **Credits:** 3 (L-T-P 2-0-1)
-> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
+> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JIBB, formerly JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
 
 ---
 
 ## 1. Course Overview
-Computational immunology: MHC-peptide binding prediction (NetMHCpan), B-cell and T-cell epitope mapping, reverse vaccinology, immunogenicity prediction, and antibody-antigen interaction modeling.
+Immune system basics (antigens, antibodies, complement, MHC and allele selection, antigen presentation, TAP, T-cell receptors); immune effector mechanisms, autoimmunity, transplantation immunology and vaccine classes; HLA supertypes and their structural modelling; immunological databases (IMGT, IMGT/HLA, IPD, SYFPEITHI, Bcipep); and prediction of peptide–MHC binding and T- and B-cell epitopes with profile, QSAR, SVM, Bayesian and neural-network methods.
 
 ---
 
@@ -37,7 +37,7 @@ Computational immunology: MHC-peptide binding prediction (NetMHCpan), B-cell and
 ## 3. Instructional Architecture & Roadmap
 - **Theory Lectures:** 30 contact hours aligned to modern algorithmic standards.
 - **Laboratory Sessions:** Practical modules with hands-on command-line and programmatic tool suites.
-- **Jupyter Notebooks:** Planned following `../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
+- **Jupyter Notebooks:** Planned following `../../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
 - **Assessment Matrix:** Continuous assessments, quizzes, mid-semester exam, end-semester exam, and project evaluation.
 
 ---

@@ -1,4 +1,4 @@
-# CBBI-602: Molecular Structure Prediction & 3D Visualization
+# CBBI-602: Molecular Structure Prediction and Visualization-I
 
 **B.Tech. Bioinformatics · Semester V · 4 (L-T-P 2-0-2)**  
 *Department of Computational Biology & Bioinformatics, JIBB (formerly JSBB), [SHUATS](https://shuats.edu.in/)*

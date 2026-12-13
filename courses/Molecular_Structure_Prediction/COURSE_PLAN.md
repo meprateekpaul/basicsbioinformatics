@@ -1,4 +1,4 @@
-# Molecular Structure Prediction & 3D Visualization — Course Plan
+# Molecular Structure Prediction and Visualization-I — Course Plan
 
 > **Programme:** Bachelor of Technology (B.Tech.) in Bioinformatics
 > **Course Code:** CBBI-602 · **Semester:** Semester V
@@ -38,7 +38,7 @@ Quantum mechanics and Born-Oppenheimer approximation, ab initio & DFT calculatio
 ## 3. Instructional Architecture & Roadmap
 - **Theory Lectures:** 30 contact hours aligned to modern algorithmic standards.
 - **Laboratory Sessions:** Practical modules with hands-on command-line and programmatic tool suites.
-- **Jupyter Notebooks:** Planned following `../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
+- **Jupyter Notebooks:** Planned following `../../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
 - **Assessment Matrix:** Continuous assessments, quizzes, mid-semester exam, end-semester exam, and project evaluation.
 
 ---

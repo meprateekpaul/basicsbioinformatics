@@ -1,14 +1,14 @@
-# Computational Drug Designing (CADD) & Pharmacoinformatics — Course Plan
+# Computational Drug Designing — Course Plan
 
 > **Programme:** Bachelor of Technology (B.Tech.) in Bioinformatics
 > **Course Code:** CBBI-614 · **Semester:** Semester VII
 > **Credits:** 4 (L-T-P 2-0-2)
-> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
+> **Academic Inspiration & Syllabus Source:** Department of Computational Biology & Bioinformatics, Jacob Institute of Biotechnology & Bioengineering (JIBB, formerly JSBB), [Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)](https://shuats.edu.in/), Prayagraj, UP, India.
 
 ---
 
 ## 1. Course Overview
-Structure-based and ligand-based drug design, pharmacophore modeling, quantitative structure-activity relationships (QSAR), virtual screening pipelines, lead optimization, and ADMET profiling.
+Drugs and receptors, mechanism of drug action, pharmacodynamics and pharmacokinetics (ADMET); structure-based drug design (target identification and validation, lead finding and optimisation, Lipinski's rule, de novo design, virtual screening); ligand-based drug design (2D and 3D QSAR, pharmacophore modelling); and molecular docking (scoring functions, search algorithms; protein–ligand, protein–protein and protein–DNA docking). Practicals use MODELLER, SAVS, SURFACE RACER, ChemSketch/ChemDraw, LigBuilder, HEX, AutoDock and DOCK.
 
 ---
 
@@ -40,7 +40,7 @@ Structure-based and ligand-based drug design, pharmacophore modeling, quantitati
 ## 3. Instructional Architecture & Roadmap
 - **Theory Lectures:** 30 contact hours aligned to modern algorithmic standards.
 - **Laboratory Sessions:** Practical modules with hands-on command-line and programmatic tool suites.
-- **Jupyter Notebooks:** Planned following `../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
+- **Jupyter Notebooks:** Planned following `../../NOTEBOOK_GUIDE.md` (`_C` Course, `_P` Practice, `_Q` Quiz).
 - **Assessment Matrix:** Continuous assessments, quizzes, mid-semester exam, end-semester exam, and project evaluation.
 
 ---
