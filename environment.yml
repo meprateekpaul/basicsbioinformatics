@@ -1,0 +1,23 @@
+# Conda environment for every course in this repository.
+#   conda env create -f environment.yml
+#   conda activate basicsbioinformatics
+# pip users: pip install -r requirements.txt (same packages).
+name: basicsbioinformatics
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - ipykernel
+  - biopython>=1.83
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - requests
+  - nbformat
+  - nbclient
+  - nbval
+  - pytest

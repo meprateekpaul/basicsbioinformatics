@@ -11,8 +11,11 @@ Instructions for adding Jupyter notebooks to any course folder under `basicsbioi
 | **Course** | `C` | Teaches one idea from the unit with explanation and worked examples. Used in the lecture or at the start of the practical. | Mostly the instructor; students run cells and change inputs | No |
 | **Practice** | `P` | Exercises on the same idea, easy to hard, each with a self-check. Used in the practical or as homework. | Students fill `TODO` cells | No, or as part of the lab record |
 | **Quiz** | `Q` | 8–12 short questions with instant right/wrong feedback and a score. Used at the end of a unit. | Students type answers into answer cells | Formative only (see §7) |
+| **Tutorial** | `T` | A guided practical session as a notebook: aim, steps with the reasoning behind each, observation cells, analysis of saved tool output, interpretation questions. Stored in `practicals/Sxx_<Topic>/Sxx_Tutorial.ipynb` with an `Sxx_Tutorial_Solutions.ipynb` beside it. | Instructor writes the explanation; students run cells and fill observation and answer cells | Lab record |
 
 Every unit gets at least one `C`, one `P` and one `Q` notebook. A unit with several distinct ideas gets several `C` notebooks (`C1`, `C2`, …) and still one `P` and one `Q`.
+
+**Tutorials are notebooks, not sheets.** Each practical session is written as one explained notebook (`T`) rather than a Markdown lab sheet. Explanation comes first: between cells, say in short plain paragraphs why a step is done and what the command or function does. For web-server practicals the notebook is a guided walkthrough with the exact accessions and settings, a cell for the student's own observations, and cells that load the saved real output from `data/` and analyse it. Required parts: aim, biological question, steps, "what you should see", observations, interpretation questions (with `assert` checks where the answer can be computed), common mistakes, summary.
 
 **Relation to the official practicals.** The syllabus practicals use web servers and standalone tools (NCBI, BLAST, ClustalW, GLIMMER, VMD). Those stay as the recorded practicals. Notebooks sit beside them: they open up the tool and show what it computes, on small inputs.
 
@@ -189,7 +192,7 @@ A quiz notebook is for self-testing. The answer check below stops a student from
 | 4 | Section C — compute it | 2–3 questions: a short calculation in a code cell, numeric answer |
 | 5 | Score | Score cell, then feedback on which course notebook section to revisit for each wrong answer |
 
-Question mix: about half recall and understanding, half application. Every question is tagged with a learning outcome in a comment, so wrong answers point somewhere.
+Question mix: about half recall and understanding, half application. Every question is tagged with a learning outcome in a comment, so wrong answers point somewhere. Spread the correct options across (a)–(d); no option should be correct for more than about a third of the MCQs.
 
 ### Checker cell (code, directly after the setup cell)
 
@@ -204,13 +207,13 @@ KEY = {                             # filled in by the instructor with make_key(
 REVISIT = {"q1": "U05_C1 §4.1", "q2": "U05_C2 §4.3"}
 results = {}
 
-def _digest(answer):
+def _digest(qid, answer):
     text = str(answer).strip().lower()
-    return hashlib.sha256((SALT + text).encode()).hexdigest()[:12]
+    return hashlib.sha256((SALT + qid + text).encode()).hexdigest()[:12]
 
 def check(qid, answer):
     """Record and report whether the answer to question qid is correct."""
-    results[qid] = _digest(answer) == KEY[qid]
+    results[qid] = _digest(qid, answer) == KEY[qid]
     print(f"{qid}: {'correct' if results[qid] else 'not yet — try again'}")
 
 def show_score():
@@ -245,10 +248,10 @@ The instructor keeps a `_Key` notebook in `solutions/` holding the plain answers
 
 ```python
 answers = {"q1": "c", "q2": "b", "q7": 52.4}
-print({q: _digest(a) for q, a in answers.items()})
+print({q: _digest(q, a) for q, a in answers.items()})
 ```
 
-Changing `SALT` or any answer means regenerating the key.
+The question ID is part of the hash, so two questions with the same correct option still get different hashes. Changing `SALT`, a question ID or any answer means regenerating the key.
 
 ---
 
