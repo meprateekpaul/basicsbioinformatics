@@ -1,0 +1,2 @@
+#Sequence   GC content
+NM_000518.5   0.51

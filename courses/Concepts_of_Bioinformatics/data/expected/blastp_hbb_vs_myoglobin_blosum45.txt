@@ -1,0 +1,19 @@
+blastp 2.17.0+: NP_000509.1 vs the 13-protein human globin database, -matrix BLOSUM45 -evalue 10 -max_hsps 1 (myoglobin hit only)
+
+>NP_005359.1 myoglobin isoform 1 [Homo sapiens]
+Length=154
+
+ Score = 45.8 bits (145),  Expect = 3e-11, Method: Compositional matrix adjust.
+ Identities = 37/145 (26%), Positives = 61/145 (42%), Gaps = 2/145 (1%)
+
+Query  4    LTPEEKSAVTALWGKVNVDEV--GGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            L+  E   V  +WGKV  D    G E L RL+  +P T   F+ F  L + D +  +  +
+Sbjct  3    LSDGEWQLVLNVWGKVEADIPGHGQEVLIRLFKGHPETLEKFDKFKHLKSEDEMKASEDL  62
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            K HG  VL A+   L    + +     L++ H  K  +  + + ++   ++ VL      
+Sbjct  63   KKHGATVLTALGGILKKKGHHEAEIKPLAQSHATKHKIPVKYLEFISECIIQVLQSKHPG  122
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKY  146
+            +F    Q A  K +      +A  Y
+Sbjct  123  DFGADAQGAMNKALELFRKDMASNY  147

@@ -1,0 +1,12 @@
+{
+  "count": "1",
+  "idlist": [
+    "1401724401"
+  ],
+  "query": "HBB[GENE] AND Homo sapiens[ORGN] AND biomol_mrna[PROP] AND RefSeq[FILT]",
+  "accessionversion": "NM_000518.5",
+  "description": "Homo sapiens hemoglobin subunit beta (HBB), mRNA",
+  "length": 628,
+  "source": "NCBI E-utilities esearch (db=nucleotide, retmax=5) + esummary",
+  "date_fetched": "2026-12-11"
+}
